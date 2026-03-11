@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EmailIntegrationSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableEngageForOutlook>false</enableEngageForOutlook>
+	<enableGmailIntegration>true</enableGmailIntegration>
+	<enableInboxMobileIntune>false</enableInboxMobileIntune>
+	<enableOutlookIntegration>false</enableOutlookIntegration>
+	<enableContactAndEventSync>false</enableContactAndEventSync>
+	<enableContextualEverywhere>true</enableContextualEverywhere>
+	<enableProductivityFeatures>false</enableProductivityFeatures>
+	<orgIsSyncingEventsOutbound>false</orgIsSyncingEventsOutbound>
+	<enableEmailTrackingInMobile>true</enableEmailTrackingInMobile>
+	<shouldUseTrustedDomainsList>true</shouldUseTrustedDomainsList>
+	<isLayoutCustomizationAllowed>false</isLayoutCustomizationAllowed>
+	<enableExtensionHostUnrestricted>true</enableExtensionHostUnrestricted>
+	<enableInboxInternalEmailTracking>false</enableInboxInternalEmailTracking>
+	<doesGmailStayConnectedToSalesforce>true</doesGmailStayConnectedToSalesforce>
+	<doesEmailLogAsEmailMessageInOutlook>true</doesEmailLogAsEmailMessageInOutlook>
+	<enableSupplementalContactInfoInMobile>false</enableSupplementalContactInfoInMobile>
+</EmailIntegrationSettings>

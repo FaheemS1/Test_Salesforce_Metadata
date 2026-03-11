@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OrderSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableOrders>true</enableOrders>
+	<enableOrderEvents>false</enableOrderEvents>
+	<enableZeroQuantity>false</enableZeroQuantity>
+	<enableReductionOrders>false</enableReductionOrders>
+	<enableNegativeQuantity>false</enableNegativeQuantity>
+</OrderSettings>

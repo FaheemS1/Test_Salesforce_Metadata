@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<div>
+		<_id>LightningContainer</_id>
+		<_style>width:100%;height:300px;</_style>
+	</div>
+	<div>
+		<_class>slds-scope</_class>
+		<apex:form>
+			<_id>form</_id>
+			<div>
+				<_id>spinner</_id>
+				<div>
+					<p>
+						<_style>transform: translate(-32%, -50%) rotate(-90deg);width: 320px;text-align: center;</_style>
+Please wait while loading					</p>
+					<div>
+						<_class>slds-spinner__dot-a</_class>
+					</div>
+					<div>
+						<_class>slds-spinner__dot-b</_class>
+					</div>
+					<_role>status</_role>
+					<_class>slds-spinner slds-spinner--large slds-spinner--brand</_class>
+				</div>
+				<_class>slds-spinner_container slds-is-relative</_class>
+			</div>
+			<_style>height: 300px;</_style>
+		</apex:form>
+	</div>
+	<script>$Lightning.use("CHANNEL_ORDERS:COA_DeleteServiceOrder", function() {
+            $Lightning.createComponent("CHANNEL_ORDERS:COA_ServiceOrderDeleteWarning", {strParentId: '{!CHANNEL_ORDERS__Service_Order__c.Id}'},
+            "LightningContainer",
+            function(cmp) {
+                if(cmp != 'undefined'){
+                    setTimeout(function(){ document.getElementById('spinner').className += ' slds-hide' },0);
+                }
+            });
+        });</script>
+	<apex:slds></apex:slds>
+	<_standardController>CHANNEL_ORDERS__Service_Order__c</_standardController>
+	<apex:includeLightning></apex:includeLightning>
+</apex:page>

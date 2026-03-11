@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<_action>{!redirectToServiceOrder}</_action>
+	<_extensions>CHANNEL_ORDERS.COA_CustomerRedirectController</_extensions>
+	<_standardController>CHANNEL_ORDERS__Customer__c</_standardController>
+</apex:page>

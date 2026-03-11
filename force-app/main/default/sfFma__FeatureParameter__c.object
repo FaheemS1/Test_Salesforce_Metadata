@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<label>Feature Parameter</label>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<fields>
+		<type>Picklist</type>
+		<label>Data Flow Direction</label>
+		<fullName>sfFma__DataFlowDirection__c</fullName>
+		<required>true</required>
+		<valueSet>
+			<restricted>true</restricted>
+			<valueSetDefinition>
+				<value>
+					<label>LMO to Subscriber</label>
+					<default>false</default>
+					<fullName>LMO to Subscriber</fullName>
+				</value>
+				<value>
+					<label>Subscriber to LMO</label>
+					<default>false</default>
+					<fullName>Subscriber to LMO</fullName>
+				</value>
+				<value>
+					<label>Provisioned</label>
+					<default>false</default>
+					<fullName>Provisioned</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<description>Determines whether data flows from the ISV to the subscriber (Feature Setting) or from the subscriber to the ISV (Usage Metric</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Picklist</type>
+		<label>Data Type</label>
+		<fullName>sfFma__DataType__c</fullName>
+		<required>true</required>
+		<valueSet>
+			<restricted>true</restricted>
+			<valueSetDefinition>
+				<value>
+					<label>Boolean</label>
+					<default>false</default>
+					<fullName>Boolean</fullName>
+				</value>
+				<value>
+					<label>Integer</label>
+					<default>false</default>
+					<fullName>Integer</fullName>
+				</value>
+				<value>
+					<label>Date</label>
+					<default>false</default>
+					<fullName>Date</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<description>Data type of the Feature Parameter.</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Full Name</label>
+		<length>255</length>
+		<unique>false</unique>
+		<fullName>sfFma__FullName__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Name of the Feature Parameter</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Introduced in Package Version</label>
+		<length>50</length>
+		<unique>false</unique>
+		<fullName>sfFma__IntroducedInPackageVersion__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>The version of the package in which this feature parameter was first introduced</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Namespace Prefix</label>
+		<length>18</length>
+		<unique>false</unique>
+		<fullName>sfFma__Namespace_Prefix__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Namespace prefix of the Feature Parameter.</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>MasterDetail</type>
+		<label>Package</label>
+		<fullName>sfFma__Package__c</fullName>
+		<deprecated>false</deprecated>
+		<referenceTo>sfLma__Package__c</referenceTo>
+		<trackTrending>false</trackTrending>
+		<relationshipName>Feature_Parameters</relationshipName>
+		<relationshipLabel>Feature Parameters</relationshipLabel>
+		<relationshipOrder>0</relationshipOrder>
+		<writeRequiresMasterRead>false</writeRequiresMasterRead>
+		<reparentableMasterDetail>false</reparentableMasterDetail>
+	</fields>
+	<listViews>
+		<label>All</label>
+		<fullName>sfFma__All</fullName>
+		<filterScope>Everything</filterScope>
+	</listViews>
+	<nameField>
+		<type>AutoNumber</type>
+		<label>Feature Parameter Name</label>
+		<displayFormat>FP-{0000}</displayFormat>
+	</nameField>
+	<deprecated>false</deprecated>
+	<visibility>Public</visibility>
+	<description>A custom object for storing feature parameters.  A new record is created of this object for every feature parameter that is ADDED as part of an uploaded package version. This record is automatically created upon the first package install of that package version.</description>
+	<enableFeeds>false</enableFeeds>
+	<pluralLabel>Feature Parameters</pluralLabel>
+	<enableSearch>true</enableSearch>
+	<sharingModel>ControlledByParent</sharingModel>
+	<enableBulkApi>false</enableBulkApi>
+	<enableHistory>false</enableHistory>
+	<enableReports>true</enableReports>
+	<enableSharing>false</enableSharing>
+	<searchLayouts></searchLayouts>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<enableLicensing>false</enableLicensing>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__DataFlowDirectionUpdatePrevention</fullName>
+		<description>Data Flow Direction can only be updated by the Feature Management App.</description>
+		<errorMessage>This value is set by the installed package and cannot be changed. Click undo or cancel to continue.</errorMessage>
+		<errorDisplayField>sfFma__DataFlowDirection__c</errorDisplayField>
+		<errorConditionFormula>AND(  ISCHANGED( sfFma__DataFlowDirection__c ),
+ $User.Id &lt;&gt;  CreatedById 
+)</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__DataTypeUpdatePrevention</fullName>
+		<description>Data Type can only be created or updated by the Feature Management App.</description>
+		<errorMessage>This value is set by the installed package and cannot be changed. Click undo or cancel to continue.</errorMessage>
+		<errorDisplayField>sfFma__DataType__c</errorDisplayField>
+		<errorConditionFormula>AND( ISCHANGED( sfFma__DataType__c ),
+ $User.Id &lt;&gt;  CreatedById )</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__FullNameUpdatePrevention</fullName>
+		<description>Feature Parameter Full Name can only be updated by the Feature Management App.</description>
+		<errorMessage>This value is set by the installed package and cannot be changed. Click undo or cancel to continue.</errorMessage>
+		<errorDisplayField>sfFma__FullName__c</errorDisplayField>
+		<errorConditionFormula>AND( ISCHANGED( sfFma__FullName__c ),
+ $User.Id &lt;&gt;  CreatedById )</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__ProvisionedDateTypePrevention</fullName>
+		<description>"Provisioned" feature parameter should not be of "Date" datatype.</description>
+		<errorMessage>Provisioned feature parameter is not supported for Date data type.</errorMessage>
+		<errorDisplayField>sfFma__DataType__c</errorDisplayField>
+		<errorConditionFormula>AND( ISPICKVAL( sfFma__DataFlowDirection__c, "Provisioned" ),
+        ISPICKVAL( sfFma__DataType__c, "Date" ) )</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__XSS_Prevention_FullName</fullName>
+		<description>Prevent malicious code from being introduced into our text fields.</description>
+		<errorMessage>Full Name must be in the format of &lt;namespace&gt;__&lt;developer name&gt;</errorMessage>
+		<errorDisplayField>sfFma__FullName__c</errorDisplayField>
+		<errorConditionFormula>NOT(REGEX(sfFma__FullName__c , "\\w+__\\w+"))</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__XSS_Prevention_Namespace</fullName>
+		<description>Prevent malicious code from being stored in the Namespace Prefix text field.</description>
+		<errorMessage>Namespace prefix must only contain alpha numeric characters and/or underscores.</errorMessage>
+		<errorDisplayField>sfFma__Namespace_Prefix__c</errorDisplayField>
+		<errorConditionFormula>NOT(REGEX(sfFma__Namespace_Prefix__c , "\\w+"))</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>sfFma__XSS_Prevention_Version</fullName>
+		<description>Prevent malicious code from being stored in the Introduced in Package Version field.</description>
+		<errorMessage>Version number strings must be in the format of &lt;major version&gt;.&lt;minor version&gt;</errorMessage>
+		<errorDisplayField>sfFma__IntroducedInPackageVersion__c</errorDisplayField>
+		<errorConditionFormula>NOT(REGEX(sfFma__IntroducedInPackageVersion__c, "^(\\w{15,18}|\\d+\\.\\d+)$"))</errorConditionFormula>
+	</validationRules>
+	<deploymentStatus>Deployed</deploymentStatus>
+	<enableActivities>false</enableActivities>
+	<enableStreamingApi>false</enableStreamingApi>
+	<allowInChatterGroups>false</allowInChatterGroups>
+	<externalSharingModel>ControlledByParent</externalSharingModel>
+	<compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+</CustomObject>

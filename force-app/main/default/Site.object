@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableFeeds>true</enableFeeds>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+</CustomObject>

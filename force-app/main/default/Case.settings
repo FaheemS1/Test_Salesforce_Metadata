@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CaseSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<webToCase>
+		<enableWebToCase>false</enableWebToCase>
+	</webToCase>
+	<emailToCase>
+		<enableEmailToCase>false</enableEmailToCase>
+	</emailToCase>
+	<enableCaseFeed>false</enableCaseFeed>
+	<rtaCaseComment>false</rtaCaseComment>
+	<enableCaseSwarming>false</enableCaseSwarming>
+	<escalateCaseBefore>false</escalateCaseBefore>
+	<caseFeedItemSettings>
+		<feedItemType>EmailMessageEvent</feedItemType>
+		<displayFormat>Default</displayFormat>
+		<characterLimit>400</characterLimit>
+	</caseFeedItemSettings>
+	<caseMergeInLightning>false</caseMergeInLightning>
+	<visibleInCssCheckbox>false</visibleInCssCheckbox>
+	<useSystemEmailAddress>true</useSystemEmailAddress>
+	<caseFeedReadUnreadLtng>false</caseFeedReadUnreadLtng>
+	<enableSolutionCategory>false</enableSolutionCategory>
+	<notifyDefaultCaseOwner>false</notifyDefaultCaseOwner>
+	<defaultCaseFeedLayoutOn>false</defaultCaseFeedLayoutOn>
+	<enableMultiLangSolution>false</enableMultiLangSolution>
+	<enableSuggestedSolutions>true</enableSuggestedSolutions>
+	<notifyOwnerOnCaseComment>false</notifyOwnerOnCaseComment>
+	<enableCollapseEmailThread>false</enableCollapseEmailThread>
+	<enableMultiLangSolnSrchCSS>false</enableMultiLangSolnSrchCSS>
+	<enableMultiLangSolnSrchPKB>false</enableMultiLangSolnSrchPKB>
+	<enableSolutionShortSummary>true</enableSolutionShortSummary>
+	<notifyContactOnCaseComment>false</notifyContactOnCaseComment>
+	<closeCaseThroughStatusChange>false</closeCaseThroughStatusChange>
+	<enableSolutionInlineCategory>true</enableSolutionInlineCategory>
+	<notifyOwnerOnCaseOwnerChange>false</notifyOwnerOnCaseOwnerChange>
+	<enableEscalateQfiToCaseInternal>false</enableEscalateQfiToCaseInternal>
+	<enableEarlyEscalationRuleTriggers>false</enableEarlyEscalationRuleTriggers>
+	<showEmailAttachmentsInCaseAttachmentsRL>true</showEmailAttachmentsInCaseAttachmentsRL>
+</CaseSettings>

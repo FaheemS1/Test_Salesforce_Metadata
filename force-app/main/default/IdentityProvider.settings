@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<IdentityProviderSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<_xmlns:xsi>http://www.w3.org/2001/XMLSchema-instance</_xmlns:xsi>
+	<certificateName>
+		<_xsi:nil>true</_xsi:nil>
+	</certificateName>
+	<enableIdentityProvider>true</enableIdentityProvider>
+</IdentityProviderSettings>

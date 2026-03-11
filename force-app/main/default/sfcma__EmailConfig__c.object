@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<label>Email Configuration</label>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Auto-Renewal Reminder</label>
+		<fullName>sfcma__CustomerAutoRenewal__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send a reminder email 5 days before a customer's subscription is auto-renewed and billed.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Cancellation Confirmation</label>
+		<fullName>sfcma__CustomerCancellationConfirmation__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send an email to the customer after a cancellation request has been processed.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Free Trial Signup</label>
+		<fullName>sfcma__CustomerFreeTrialSignup__c</fullName>
+		<deprecated>false</deprecated>
+		<description>When a prospective customer signs up for a free trial, send an email introducing your company.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer License Changes</label>
+		<fullName>sfcma__CustomerLicenseChanges__c</fullName>
+		<deprecated>false</deprecated>
+		<description>When seats are added or removed from a customer's license, send an email confirming the changes.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Payment Confirmation</label>
+		<fullName>sfcma__CustomerPaymentConfirmation__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send an email to the customer after a payment is processed.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Payment Declined</label>
+		<fullName>sfcma__CustomerPaymentDeclined__c</fullName>
+		<deprecated>false</deprecated>
+		<description>If a customer's credit card is declined, send an email alerting the customer.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Purchase Confirmation</label>
+		<fullName>sfcma__CustomerPurchaseConfirmation__c</fullName>
+		<deprecated>false</deprecated>
+		<description>When a customer buys your offering, send a thank you email confirming the purchase.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Refund Notification</label>
+		<fullName>sfcma__CustomerRefundNotification__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send an email to the customer after a refund has been processed.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Customer Trial Expiring Soon</label>
+		<fullName>sfcma__CustomerTrialExpiringSoon__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send a reminder email 1 day before a prospective customer's trial expires that explains how to purchase your offering.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Logo for Email Notifications</label>
+		<length>18</length>
+		<unique>false</unique>
+		<fullName>sfcma__LogoEmailNotifications__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Logo for Email Notifications</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Cancellation Confirmation</label>
+		<fullName>sfcma__PartnerCancellationConfirmation__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email confirming that a customer's cancellation request has been processed.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Can't Connect to Stripe</label>
+		<fullName>sfcma__PartnerCantConnectStripe__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when the AppExchange can't connect to your Stripe account.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Free Trial Expired</label>
+		<fullName>sfcma__PartnerFreeTrialExpired__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email if a free trial expires, but the prospective customer hasn't started a subscription.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Free Trial Signup</label>
+		<fullName>sfcma__PartnerFreeTrialSignup__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when a prospective customer signs up for a free trial.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner License Changes</label>
+		<fullName>sfcma__PartnerLicenseChanges__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when seats are added or removed from a customer's license.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Purchase Confirmation</label>
+		<fullName>sfcma__PartnerPurchaseConfirmation__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when a customer buys your offering.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Trial Expiring Soon</label>
+		<fullName>sfcma__PartnerTrialExpiringSoon__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Send a reminder email 1 day before a prospective customer's trial expires that explains how to purchase your offering.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner License Discrepancy</label>
+		<fullName>sfcma__Partner_License_Discrepancy__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when a customer uses more seats than allowed by their license.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Partner Payment Declined</label>
+		<fullName>sfcma__Partner_Payment_Declined__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Receive an email when a customer's credit card is declined.</description>
+		<defaultValue>false</defaultValue>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Scheduled Notifications Job Id</label>
+		<length>18</length>
+		<unique>false</unique>
+		<fullName>sfcma__ScheduledJobId__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>The Id of the scheduled apex job (CronTrigger) used for scheduled notification sending.</description>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<visibility>Public</visibility>
+	<description>Custom Setting for tracking of what email notifications are enabled, and if they’re enabled for the partner and/or the customer</description>
+	<enableFeeds>false</enableFeeds>
+	<customSettingsType>Hierarchy</customSettingsType>
+</CustomObject>

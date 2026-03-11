@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RealTimeEventSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<realTimeEvents>
+		<isEnabled>false</isEnabled>
+		<entityName>LogoutEventStream</entityName>
+	</realTimeEvents>
+</RealTimeEventSettings>

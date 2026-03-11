@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<fields>
+		<type>MasterDetail</type>
+		<fullName>EnvironmentHubId</fullName>
+	</fields>
+	<fields>
+		<type>Lookup</type>
+		<fullName>EnvironmentHubMemberId</fullName>
+	</fields>
+	<fields>
+		<fullName>FailureReason</fullName>
+	</fields>
+	<fields>
+		<fullName>InviteeUserName</fullName>
+	</fields>
+	<fields>
+		<fullName>IsExpired</fullName>
+	</fields>
+	<fields>
+		<fullName>IsSandbox</fullName>
+	</fields>
+	<fields>
+		<fullName>ShouldAddRelatedOrgs</fullName>
+	</fields>
+	<fields>
+		<fullName>Status</fullName>
+	</fields>
+	<enableFeeds>false</enableFeeds>
+	<sharingModel>ControlledByParent</sharingModel>
+	<externalSharingModel>ControlledByParent</externalSharingModel>
+	<compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+</CustomObject>

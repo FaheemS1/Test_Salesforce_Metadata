@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EmailAdministrationSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableHtmlEmail>false</enableHtmlEmail>
+	<enableComplianceBcc>false</enableComplianceBcc>
+	<enableSendViaGmailPref>false</enableSendViaGmailPref>
+	<enableEmailToSalesforce>false</enableEmailToSalesforce>
+	<enableEmailSpfCompliance>true</enableEmailSpfCompliance>
+	<sendTextOnlySystemEmails>false</sendTextOnlySystemEmails>
+	<enableHandleBouncedEmails>true</enableHandleBouncedEmails>
+	<enableResendBouncedEmails>false</enableResendBouncedEmails>
+	<enableSendViaExchangePref>false</enableSendViaExchangePref>
+	<sendMassEmailNotification>true</sendMassEmailNotification>
+	<enableEnhancedEmailEnabled>true</enableEnhancedEmailEnabled>
+	<enableRestrictTlsToDomains>false</enableRestrictTlsToDomains>
+	<enableEmailWorkflowApproval>false</enableEmailWorkflowApproval>
+	<enableEmailConsentManagement>false</enableEmailConsentManagement>
+	<enableListEmailLogActivities>true</enableListEmailLogActivities>
+	<enableEmailSenderIdCompliance>false</enableEmailSenderIdCompliance>
+	<enableVerifyEmailDomainByDkim>false</enableVerifyEmailDomainByDkim>
+	<enableEmailTrackingIPBlocklist>false</enableEmailTrackingIPBlocklist>
+	<enableUseOrgFootersForExtTrans>false</enableUseOrgFootersForExtTrans>
+	<enableInternationalEmailAddresses>false</enableInternationalEmailAddresses>
+	<sendEmailsEvenWhenAutomationUpdatesSameRecord>false</sendEmailsEvenWhenAutomationUpdatesSameRecord>
+</EmailAdministrationSettings>

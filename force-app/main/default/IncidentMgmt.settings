@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<IncidentMgmtSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableIncidentMgmt>true</enableIncidentMgmt>
+	<enableITSMChangeMgmt>false</enableITSMChangeMgmt>
+	<enableRiskAssessment>false</enableRiskAssessment>
+	<enableEmailToIncident>false</enableEmailToIncident>
+	<enableITSMProblemMgmt>false</enableITSMProblemMgmt>
+	<enableChatToIncidentAi>false</enableChatToIncidentAi>
+	<enableITSMIncidentMgmt>false</enableITSMIncidentMgmt>
+	<enableEmailToIncidentAi>false</enableEmailToIncidentAi>
+	<enableAlertBroadcastType>false</enableAlertBroadcastType>
+	<enableEmailBroadcastType>false</enableEmailBroadcastType>
+	<enableITSMMajorIncParent>false</enableITSMMajorIncParent>
+	<enableProblemValidations>false</enableProblemValidations>
+	<enableSlackBroadcastType>false</enableSlackBroadcastType>
+	<enableIncidentValidations>false</enableIncidentValidations>
+	<enableAutoCreationOfProblem>false</enableAutoCreationOfProblem>
+	<enableSiteBannerBroadcastType>false</enableSiteBannerBroadcastType>
+	<enableChangeRequestValidations>false</enableChangeRequestValidations>
+	<enableSaveE2IncidentAttachment>false</enableSaveE2IncidentAttachment>
+	<enableDedupE2IncidentAttachment>false</enableDedupE2IncidentAttachment>
+	<enableAutoClosureOfChildIncident>false</enableAutoClosureOfChildIncident>
+</IncidentMgmtSettings>

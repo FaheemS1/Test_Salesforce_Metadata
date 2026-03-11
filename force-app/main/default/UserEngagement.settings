@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserEngagementSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<suggestedForYou>true</suggestedForYou>
+	<canUseAdoptionApps>false</canUseAdoptionApps>
+	<optimizerAppEnabled>false</optimizerAppEnabled>
+	<enableIBILOptOutTasks>false</enableIBILOptOutTasks>
+	<isSmartNudgesDisabled>false</isSmartNudgesDisabled>
+	<enableHelpMenuShowHelp>true</enableHelpMenuShowHelp>
+	<enableIBILOptOutEvents>false</enableIBILOptOutEvents>
+	<enableIBILOptOutReports>false</enableIBILOptOutReports>
+	<enableScheduledSwitcher>true</enableScheduledSwitcher>
+	<isAutoTransitionDelayed>false</isAutoTransitionDelayed>
+	<isLEXWelcomeMatDisabled>false</isLEXWelcomeMatDisabled>
+	<enableHelpMenuShowSearch>true</enableHelpMenuShowSearch>
+	<enableHelpMenuShowNewUser>true</enableHelpMenuShowNewUser>
+	<enableHelpMenuShowSupport>true</enableHelpMenuShowSupport>
+	<enableHelpMenuShowFeedback>true</enableHelpMenuShowFeedback>
+	<enableHelpMenuShowShortcut>true</enableHelpMenuShowShortcut>
+	<enableIBILOptOutDashboards>false</enableIBILOptOutDashboards>
+	<enableOrgUserAssistEnabled>true</enableOrgUserAssistEnabled>
+	<isCrucNotificationDisabled>false</isCrucNotificationDisabled>
+	<enableHelpMenuShowTrailhead>true</enableHelpMenuShowTrailhead>
+	<enableOrchestrationInSandbox>false</enableOrchestrationInSandbox>
+	<doesScheduledSwitcherRunDaily>false</doesScheduledSwitcherRunDaily>
+	<enableCustomHelpGlobalSection>false</enableCustomHelpGlobalSection>
+	<enableHelpMenuShowSfdcContent>true</enableHelpMenuShowSfdcContent>
+	<enableShowSalesforceUserAssist>true</enableShowSalesforceUserAssist>
+	<enableSfdcProductFeedbackSurvey>true</enableSfdcProductFeedbackSurvey>
+	<enableLexToClassicFeedbackEnable>false</enableLexToClassicFeedbackEnable>
+	<isMeetTheAssistantDisabledInClassic>false</isMeetTheAssistantDisabledInClassic>
+	<isCustomProfileAutoTransitionDelayed>false</isCustomProfileAutoTransitionDelayed>
+	<isMeetTheAssistantDisabledInLightning>false</isMeetTheAssistantDisabledInLightning>
+</UserEngagementSettings>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MyDomainSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<useEdge>true</useEdge>
+	<myDomainName>ivedha</myDomainName>
+	<myDomainSuffix>MySalesforce</myDomainSuffix>
+	<domainPartition>none</domainPartition>
+	<logRedirections>false</logRedirections>
+	<doesWarnOnRedirect>false</doesWarnOnRedirect>
+	<redirectPriorMyDomain>true</redirectPriorMyDomain>
+	<enableEdgeDuringRollout>true</enableEdgeDuringRollout>
+	<enableLegacyRedirections>false</enableLegacyRedirections>
+	<redirectForceComSiteUrls>true</redirectForceComSiteUrls>
+	<doesWarnOnForceComRedirect>false</doesWarnOnForceComRedirect>
+	<enableExtendedRedirections>false</enableExtendedRedirections>
+	<areLgcyRdirMaintainedWntr26>false</areLgcyRdirMaintainedWntr26>
+	<canOnlyLoginWithMyDomainUrl>false</canOnlyLoginWithMyDomainUrl>
+	<useEnhancedDomainsInSandbox>true</useEnhancedDomainsInSandbox>
+	<areLegacyRedirectsMaintained>false</areLegacyRedirectsMaintained>
+	<doesApiLoginRequireOrgDomain>false</doesApiLoginRequireOrgDomain>
+	<instancedUrlRedirectHandling>NoRedirect</instancedUrlRedirectHandling>
+	<isInstancedApiTrafficBlocked>true</isInstancedApiTrafficBlocked>
+	<isFirstPartyCookieUseRequired>false</isFirstPartyCookieUseRequired>
+	<onboardCustomerSpecificSuffix>false</onboardCustomerSpecificSuffix>
+	<useStabilizedMyDomainHostnames>true</useStabilizedMyDomainHostnames>
+	<enableCrossDomainPreviewCookies>true</enableCrossDomainPreviewCookies>
+	<enableNativeBrowserForAuthOnIos>false</enableNativeBrowserForAuthOnIos>
+	<enableNativeBrowserForAuthOnAndroid>false</enableNativeBrowserForAuthOnAndroid>
+	<enableShareBrowserSessionIOSForAuth>false</enableShareBrowserSessionIOSForAuth>
+	<useStabilizedSandboxMyDomainHostnames>true</useStabilizedSandboxMyDomainHostnames>
+	<enableShareBrowserSessionAndroidForAuth>false</enableShareBrowserSessionAndroidForAuth>
+	<use3rdPartyCookieBlockingCompatibleHostnames>true</use3rdPartyCookieBlockingCompatibleHostnames>
+</MyDomainSettings>

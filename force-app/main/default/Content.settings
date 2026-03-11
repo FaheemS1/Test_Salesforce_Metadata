@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableContent>false</enableContent>
+	<enableJPGPreviews>false</enableJPGPreviews>
+	<enableLWCFileUpload>true</enableLWCFileUpload>
+	<enableChatterFileLink>true</enableChatterFileLink>
+	<enableCMSC2CConnections>true</enableCMSC2CConnections>
+	<enableContentAutoAssign>false</enableContentAutoAssign>
+	<skipContentAssetTriggers>false</skipContentAssetTriggers>
+	<enableContentDistribution>true</enableContentDistribution>
+	<enableLibraryManagedFiles>false</enableLibraryManagedFiles>
+	<enableFileShareSetByRecord>false</enableFileShareSetByRecord>
+	<enableLWCFileUploadInFlows>false</enableLWCFileUploadInFlows>
+	<enableFileIngestToDataCloud>true</enableFileIngestToDataCloud>
+	<enableContentWorkspaceAccess>true</enableContentWorkspaceAccess>
+	<enableContentDistPwOptionsBit1>true</enableContentDistPwOptionsBit1>
+	<enableContentDistPwOptionsBit2>true</enableContentDistPwOptionsBit2>
+	<enableDeleteFileInContentPacks>false</enableDeleteFileInContentPacks>
+	<enableUploadFilesOnAttachments>false</enableUploadFilesOnAttachments>
+	<enableContentDistForPortalUsers>false</enableContentDistForPortalUsers>
+	<enableFilesUsrShareNetRestricted>false</enableFilesUsrShareNetRestricted>
+	<enableSiteGuestUserToUploadFiles>false</enableSiteGuestUserToUploadFiles>
+	<skipContentAssetTriggersOnDeploy>true</skipContentAssetTriggersOnDeploy>
+	<enableContentSupportMultiLanguage>false</enableContentSupportMultiLanguage>
+	<setValidContentTypeForAtchDocDownload>false</setValidContentTypeForAtchDocDownload>
+</ContentSettings>

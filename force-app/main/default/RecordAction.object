@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<fields>
+		<fullName>ActionDefinition</fullName>
+	</fields>
+	<fields>
+		<fullName>ActionType</fullName>
+	</fields>
+	<fields>
+		<fullName>FlowDefinition</fullName>
+	</fields>
+	<fields>
+		<type>Lookup</type>
+		<fullName>FlowInterviewId</fullName>
+	</fields>
+	<fields>
+		<fullName>IsMandatory</fullName>
+	</fields>
+	<fields>
+		<fullName>IsUiRemoveHidden</fullName>
+	</fields>
+	<fields>
+		<fullName>Order</fullName>
+	</fields>
+	<fields>
+		<fullName>Pinned</fullName>
+	</fields>
+	<fields>
+		<type>Lookup</type>
+		<fullName>RecordId</fullName>
+	</fields>
+	<fields>
+		<fullName>Status</fullName>
+	</fields>
+	<enableFeeds>false</enableFeeds>
+	<sharingModel>ReadWrite</sharingModel>
+	<externalSharingModel>ReadWrite</externalSharingModel>
+</CustomObject>

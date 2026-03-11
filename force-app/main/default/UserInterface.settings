@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserInterfaceSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableSldsV2>false</enableSldsV2>
+	<multiColumnSort>false</multiColumnSort>
+	<enableInlineEdit>true</enableInlineEdit>
+	<enableQuickCreate>true</enableQuickCreate>
+	<multiColumnSortLv>true</multiColumnSortLv>
+	<multiColumnSortRl>true</multiColumnSortRl>
+	<enableHoverDetails>true</enableHoverDetails>
+	<enableTabOrganizer>true</enableTabOrganizer>
+	<dynamicMruActionsOff>false</dynamicMruActionsOff>
+	<enablePersonalCanvas>true</enablePersonalCanvas>
+	<alternateAlohaListView>true</alternateAlohaListView>
+	<enableAsyncRelatedLists>false</enableAsyncRelatedLists>
+	<enableRelatedListHovers>true</enableRelatedListHovers>
+	<enableCollapsibleSideBar>false</enableCollapsibleSideBar>
+	<enableDeleteFieldHistory>false</enableDeleteFieldHistory>
+	<enablePrintableListViews>true</enablePrintableListViews>
+	<enableCollapsibleSections>true</enableCollapsibleSections>
+	<enableNewPageLayoutEditor>true</enableNewPageLayoutEditor>
+	<enableCustomObjectTruncate>false</enableCustomObjectTruncate>
+	<enableProfileCustomTabsets>true</enableProfileCustomTabsets>
+	<enableCustomeSideBarOnAllPages>false</enableCustomeSideBarOnAllPages>
+	<enableClickjackUserPageHeaderless>false</enableClickjackUserPageHeaderless>
+	<enableExternalObjectAsyncRelatedLists>true</enableExternalObjectAsyncRelatedLists>
+</UserInterfaceSettings>

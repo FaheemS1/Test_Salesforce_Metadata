@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<div>
+		<_class>coa slds</_class>
+		<apex:form>
+			<div>
+				<apex:pageMessages>
+					<_id>pageMsgs</_id>
+				</apex:pageMessages>
+			</div>
+			<div>
+				<div>
+					<div>
+						<div>
+							<_class>slds-align--absolute-center</_class>
+							<apex:outputText>
+								<_value>{!$Label.CHANNEL_ORDERS__COA_ConfirmRecallAction}</_value>
+							</apex:outputText>
+						</div>
+						<_class>slds-modal__content slds-p-right--x-large slds-p-left--x-large slds-p-bottom--x-large slds-p-top--large</_class>
+					</div>
+					<_class>slds-modal__container slds-box--border</_class>
+					<_style>width: 35%;</_style>
+					<footer>
+						<div>
+							<div>
+								<_class>slds-x-small-buttons--horizontal</_class>
+								<apex:commandButton>
+									<_value>{!$Label.CHANNEL_ORDERS__OrderUIBtn_Cancel}</_value>
+									<_action>{!doCancel}</_action>
+									<_rerender>pageMsgs</_rerender>
+									<_styleClass>slds-button slds-button--neutral</_styleClass>
+								</apex:commandButton>
+								<apex:commandButton>
+									<_value>{!$Label.CHANNEL_ORDERS__COA_CustomActionContinue}</_value>
+									<_action>{!doRecall}</_action>
+									<_rerender>pageMsgs</_rerender>
+									<_styleClass>slds-button slds-button--neutral slds-button--brand</_styleClass>
+								</apex:commandButton>
+							</div>
+							<_class>slds-align--absolute-center</_class>
+						</div>
+						<_class>slds-theme_default slds-p-bottom--medium </_class>
+					</footer>
+				</div>
+				<_class>slds-p-around--small</_class>
+			</div>
+		</apex:form>
+	</div>
+	<_extensions>CHANNEL_ORDERS.COA_RecallServiceOrderController</_extensions>
+	<_showHeader>true</_showHeader>
+	<apex:stylesheet>
+		<_value>{!URLFOR($Resource.CHANNEL_ORDERS__COA_SLDS, 'assets/styles/salesforce-lightning-design-system-vf.min.css')}</_value>
+	</apex:stylesheet>
+	<_standardController>CHANNEL_ORDERS__Service_Order__c</_standardController>
+</apex:page>

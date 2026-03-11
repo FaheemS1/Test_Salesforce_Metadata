@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpportunitySettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<pushCountEnabled>true</pushCountEnabled>
+	<promptToAddProducts>false</promptToAddProducts>
+	<enableOpportunityTeam>false</enableOpportunityTeam>
+	<enableUpdateReminders>true</enableUpdateReminders>
+	<autoActivateNewReminders>true</autoActivateNewReminders>
+	<simpleOppCreateFromEvent>false</simpleOppCreateFromEvent>
+	<enableServiceCaseInsights>false</enableServiceCaseInsights>
+	<oppAmountDealMotionEnabled>true</oppAmountDealMotionEnabled>
+	<simpleOppCreateFromContact>false</simpleOppCreateFromContact>
+	<oppCloseDateDealMotionEnabled>true</oppCloseDateDealMotionEnabled>
+	<enableFindSimilarOpportunities>false</enableFindSimilarOpportunities>
+	<enableOpportunityInsightsInMobile>false</enableOpportunityInsightsInMobile>
+	<customizableProductSchedulesEnabled>false</customizableProductSchedulesEnabled>
+	<enableOpportunityFieldHistoryTracking>false</enableOpportunityFieldHistoryTracking>
+	<doesEnforceStandardOpportunitySaveLogic>true</doesEnforceStandardOpportunitySaveLogic>
+</OpportunitySettings>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<useLanguageFallback>false</useLanguageFallback>
+	<enableCanadaIcuFormat>true</enableCanadaIcuFormat>
+	<enableEndUserLanguages>false</enableEndUserLanguages>
+	<enablePlatformLanguages>false</enablePlatformLanguages>
+	<enableICULocaleDateFormat>true</enableICULocaleDateFormat>
+	<enableTranslationWorkbench>false</enableTranslationWorkbench>
+	<enableLocalNamesForStdObjects>false</enableLocalNamesForStdObjects>
+	<enableLanguageExtensionPackage>false</enableLanguageExtensionPackage>
+	<enableLocaleInsensitiveFiltering>false</enableLocaleInsensitiveFiltering>
+</LanguageSettings>

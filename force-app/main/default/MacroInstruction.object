@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableFeeds>false</enableFeeds>
+	<sharingModel>ControlledByParent</sharingModel>
+	<externalSharingModel>ControlledByParent</externalSharingModel>
+</CustomObject>

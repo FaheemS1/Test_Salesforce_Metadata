@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<style>.SuccessStatus { color:green; font-weight:bold; line-height:162%; margin:0 0 0 35%; }
+	.FailStatus { color:red; font-weight:bold; line-height:100%; }
+	.sync_Item { width: 100%; float:left; line-height: 162%; }
+	.sync_Item input { margin:0 0 0 35%; }</style>
+	<apex:form>
+		<apex:pageBlock>
+			<_id>ContainerForm</_id>
+			<_mode>maindetail</_mode>
+			<apex:pageBlockSection>
+				<_columns>1</_columns>
+				<apex:pageBlockSectionItem>
+					<apex:outputPanel>
+						<_id>syncOutput</_id>
+						<_styleClass>sync_Item</_styleClass>
+						<apex:outputLabel>
+							<_value>{!status}</_value>
+							<script>
+								<_type>text/javascript</_type>
+if('{!bSuccess}' == 'true'){
+							            setTimeout(function(){refreshPage()},1000);
+							        }  
+							        function refreshPage(){            
+							            top.location.href = '{!JSENCODE(sUrl)}';
+							        }							</script>
+							<_rendered>{!bShowStatus}</_rendered>
+							<_styleClass>{!IF(bSuccess,'SuccessStatus','FailStatus')}</_styleClass>
+						</apex:outputLabel>
+						<apex:commandButton>
+							<_value>{!$Label.CHANNEL_ORDERS__ServiceOrderSyncConfig}</_value>
+							<_action>{!syncData}</_action>
+							<_rendered>{!!bShowStatus}</_rendered>
+						</apex:commandButton>
+					</apex:outputPanel>
+				</apex:pageBlockSectionItem>
+			</apex:pageBlockSection>
+		</apex:pageBlock>
+	</apex:form>
+	<_Extensions>CHANNEL_ORDERS.PartnerTermsSyncBtnController</_Extensions>
+	<_contentType>text/html</_contentType>
+	<_standardController>CHANNEL_ORDERS__Partner_Contract_Terms__c</_standardController>
+</apex:page>

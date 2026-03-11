@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserManagementSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableNewProfileUI>false</enableNewProfileUI>
+	<enhancedPermSetList>false</enhancedPermSetList>
+	<enhancedUserListView>false</enhancedUserListView>
+	<enableProfileFiltering>false</enableProfileFiltering>
+	<enableScrambleUserData>false</enableScrambleUserData>
+	<psaExpirationUIEnabled>true</psaExpirationUIEnabled>
+	<permsetsInFieldCreation>false</permsetsInFieldCreation>
+	<enableUserSelfDeactivate>false</enableUserSelfDeactivate>
+	<enhancedUserRoleListView>false</enhancedUserRoleListView>
+	<restrictedProfileCloning>false</restrictedProfileCloning>
+	<enableConcealPersonalInfo>true</enableConcealPersonalInfo>
+	<enableEnhancedPermsetMgmt>false</enableEnhancedPermsetMgmt>
+	<enableEnhancedProfileMgmt>true</enableEnhancedProfileMgmt>
+	<groupSummaryUIEnhancement>true</groupSummaryUIEnhancement>
+	<userAccessPoliciesEnabled>false</userAccessPoliciesEnabled>
+	<enableRestrictEmailDomains>false</enableRestrictEmailDomains>
+	<enableCanAnswerContainUsername>true</enableCanAnswerContainUsername>
+	<enableEnhcUiUserAccessPolicies>false</enableEnhcUiUserAccessPolicies>
+	<enableEnhancedConcealPersonalInfo>false</enableEnhancedConcealPersonalInfo>
+</UserManagementSettings>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ActivitiesSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<_xmlns:xsi>http://www.w3.org/2001/XMLSchema-instance</_xmlns:xsi>
+	<enableLogNote>false</enableLogNote>
+	<enableGroupTasks>true</enableGroupTasks>
+	<enableEmailTracking>true</enableEmailTracking>
+	<enableMultidayEvents>true</enableMultidayEvents>
+	<enableRecurringTasks>true</enableRecurringTasks>
+	<enableCalendarHomeLWC>true</enableCalendarHomeLWC>
+	<enableRecurringEvents>true</enableRecurringEvents>
+	<showMyTasksHoverLinks>true</showMyTasksHoverLinks>
+	<enableActivityReminders>true</enableActivityReminders>
+	<enableClickCreateEvents>false</enableClickCreateEvents>
+	<autoRelateEventAttendees>false</autoRelateEventAttendees>
+	<enableListViewScheduling>false</enableListViewScheduling>
+	<enableSimpleTaskCreateUI>true</enableSimpleTaskCreateUI>
+	<enableTimelineCompDateSort>
+		<_xsi:nil>true</_xsi:nil>
+	</enableTimelineCompDateSort>
+	<enableDragAndDropScheduling>true</enableDragAndDropScheduling>
+	<enableFlowTaskNotifsViaApex>false</enableFlowTaskNotifsViaApex>
+	<enableMLSingleClientProfile>false</enableMLSingleClientProfile>
+	<enableUserListViewCalendars>false</enableUserListViewCalendars>
+	<enableSidebarCalendarShortcut>false</enableSidebarCalendarShortcut>
+	<showCustomLogoMeetingRequests>false</showCustomLogoMeetingRequests>
+	<enableHideChildEventsPreference>false</enableHideChildEventsPreference>
+	<enableRollUpActivToContactsAcct>true</enableRollUpActivToContactsAcct>
+	<showHomePageHoverLinksForEvents>true</showHomePageHoverLinksForEvents>
+	<showEventDetailsMultiUserCalendar>false</showEventDetailsMultiUserCalendar>
+	<enableUNSTaskDelegatedToNotifications>true</enableUNSTaskDelegatedToNotifications>
+	<allowUsersToRelateMultipleContactsToTasksAndEvents>false</allowUsersToRelateMultipleContactsToTasksAndEvents>
+</ActivitiesSettings>

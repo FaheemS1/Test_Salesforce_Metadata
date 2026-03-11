@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Layout>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<miniLayout>
+		<fields>ReplyToId</fields>
+	</miniLayout>
+	<layoutSections>
+		<label>Social Post</label>
+		<style>OneColumn</style>
+		<customLabel>false</customLabel>
+		<editHeading>true</editHeading>
+		<detailHeading>false</detailHeading>
+		<layoutColumns>
+			<layoutItems>
+				<field>Name</field>
+				<behavior>Required</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>Headline</field>
+				<behavior>Required</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>Content</field>
+				<behavior>Edit</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>Posted</field>
+				<behavior>Required</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>PostUrl</field>
+				<behavior>Edit</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>ParentId</field>
+				<behavior>Edit</behavior>
+			</layoutItems>
+			<layoutItems>
+				<field>ReplyToId</field>
+				<behavior>Edit</behavior>
+			</layoutItems>
+		</layoutColumns>
+	</layoutSections>
+	<layoutSections>
+		<label>Custom Links</label>
+		<style>CustomLinks</style>
+		<customLabel>false</customLabel>
+		<editHeading>false</editHeading>
+		<detailHeading>false</detailHeading>
+		<layoutColumns></layoutColumns>
+		<layoutColumns></layoutColumns>
+		<layoutColumns></layoutColumns>
+	</layoutSections>
+	<showEmailCheckbox>false</showEmailCheckbox>
+	<showSubmitAndAttachButton>false</showSubmitAndAttachButton>
+	<showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
+</Layout>

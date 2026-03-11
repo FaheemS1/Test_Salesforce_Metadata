@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ChatterSettings>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<enableChatter>true</enableChatter>
+	<enableFeedEdit>true</enableFeedEdit>
+	<enableFeedPinning>true</enableFeedPinning>
+	<enableFeedsRichText>true</enableFeedsRichText>
+	<enableInviteCsnUsers>true</enableInviteCsnUsers>
+	<enableFeedsDraftPosts>true</enableFeedsDraftPosts>
+	<enableTodayRecsInFeed>true</enableTodayRecsInFeed>
+	<unlistedGroupsEnabled>false</unlistedGroupsEnabled>
+	<enableChatterEmoticons>false</enableChatterEmoticons>
+	<allowChatterGroupArchiving>true</allowChatterGroupArchiving>
+	<allowRecordsInChatterGroup>true</allowRecordsInChatterGroup>
+	<enableOutOfOfficeEnabledPref>false</enableOutOfOfficeEnabledPref>
+	<enableRichLinkPreviewsInFeed>true</enableRichLinkPreviewsInFeed>
+	<enableCaseFeedRelativeTimestamps>true</enableCaseFeedRelativeTimestamps>
+</ChatterSettings>

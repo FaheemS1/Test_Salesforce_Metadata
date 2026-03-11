@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Flow>
+	<label>Org Expiration Notification</label>
+	<loops>
+		<name>Get_User_Emails</name>
+		<label>Get User Emails</label>
+		<locationX>176</locationX>
+		<locationY>554</locationY>
+		<description>Loops through our list of users and adds their email to the email collection</description>
+		<iterationOrder>Asc</iterationOrder>
+		<nextValueConnector>
+			<targetReference>Add_email_to_list</targetReference>
+		</nextValueConnector>
+		<collectionReference>Get_System_Administrators</collectionReference>
+		<noMoreValuesConnector>
+			<targetReference>Send_Email</targetReference>
+		</noMoreValuesConnector>
+	</loops>
+	<start>
+		<object>MHolt__Org_Expiry_Notification__e</object>
+		<connector>
+			<targetReference>Get_Users_with_Permission</targetReference>
+		</connector>
+		<locationX>50</locationX>
+		<locationY>0</locationY>
+		<triggerType>PlatformEvent</triggerType>
+	</start>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<status>Active</status>
+	<variables>
+		<name>PermissionSetName</name>
+		<value>
+			<stringValue>Org_Expiry_Recipient</stringValue>
+		</value>
+		<isInput>false</isInput>
+		<dataType>String</dataType>
+		<isOutput>false</isOutput>
+		<description>Holds a permission set name</description>
+		<isCollection>false</isCollection>
+	</variables>
+	<variables>
+		<name>Useremails</name>
+		<isInput>false</isInput>
+		<dataType>String</dataType>
+		<isOutput>false</isOutput>
+		<description>Emails of the users to be notified</description>
+		<isCollection>true</isCollection>
+	</variables>
+	<apiVersion>49.0</apiVersion>
+	<isTemplate>true</isTemplate>
+	<actionCalls>
+		<name>Get_Users_with_Permission</name>
+		<label>Get Users with Permission</label>
+		<connector>
+			<targetReference>Get_System_Administrator_Profile</targetReference>
+		</connector>
+		<locationX>176</locationX>
+		<locationY>194</locationY>
+		<actionName>MHolt__UsersWithPermissionFlowHelper</actionName>
+		<actionType>apex</actionType>
+		<description>Calls Apex invocable method to get all users with a given permission set</description>
+		<nameSegment>MHolt__UsersWithPermissionFlowHelper</nameSegment>
+		<inputParameters>
+			<name>permissionSetNames</name>
+			<value>
+				<elementReference>PermissionSetName</elementReference>
+			</value>
+		</inputParameters>
+		<outputParameters>
+			<name>output</name>
+			<assignToReference>Useremails</assignToReference>
+		</outputParameters>
+		<flowTransactionModel>CurrentTransaction</flowTransactionModel>
+	</actionCalls>
+	<actionCalls>
+		<name>Send_Email</name>
+		<label>Send Email</label>
+		<locationX>176</locationX>
+		<locationY>890</locationY>
+		<actionName>emailSimple</actionName>
+		<actionType>emailSimple</actionType>
+		<nameSegment>emailSimple</nameSegment>
+		<inputParameters>
+			<name>emailBody</name>
+			<value>
+				<elementReference>EmailBody</elementReference>
+			</value>
+		</inputParameters>
+		<inputParameters>
+			<name>emailAddressesArray</name>
+			<value>
+				<elementReference>Useremails</elementReference>
+			</value>
+		</inputParameters>
+		<inputParameters>
+			<name>sendRichBody</name>
+			<value>
+				<booleanValue>true</booleanValue>
+			</value>
+		</inputParameters>
+		<inputParameters>
+			<name>emailSubject</name>
+			<value>
+				<stringValue>Notification of Org Expiry</stringValue>
+			</value>
+		</inputParameters>
+		<flowTransactionModel>CurrentTransaction</flowTransactionModel>
+	</actionCalls>
+	<assignments>
+		<name>Add_email_to_list</name>
+		<label>Add email to list</label>
+		<connector>
+			<targetReference>Get_User_Emails</targetReference>
+		</connector>
+		<locationX>264</locationX>
+		<locationY>674</locationY>
+		<description>Adds the email of this Sys admin to the list of users to be emailed</description>
+		<assignmentItems>
+			<value>
+				<elementReference>Get_User_Emails.Email</elementReference>
+			</value>
+			<operator>Add</operator>
+			<assignToReference>Useremails</assignToReference>
+		</assignmentItems>
+	</assignments>
+	<description>Sends a notification to given users on the scheduled dates. By default, scheduled dates are 1 week and 1 day before org expiration, but can be customised in the Org Expiration Timer component</description>
+	<processType>AutoLaunchedFlow</processType>
+	<recordLookups>
+		<name>Get_System_Administrator_Profile</name>
+		<label>Get System Administrator Profile</label>
+		<object>Profile</object>
+		<filters>
+			<field>Name</field>
+			<value>
+				<stringValue>System Administrator</stringValue>
+			</value>
+			<operator>EqualTo</operator>
+		</filters>
+		<connector>
+			<targetReference>Get_System_Administrators</targetReference>
+		</connector>
+		<locationX>176</locationX>
+		<locationY>314</locationY>
+		<description>Gets the System Administrator profile</description>
+		<filterLogic>and</filterLogic>
+		<getFirstRecordOnly>true</getFirstRecordOnly>
+		<storeOutputAutomatically>true</storeOutputAutomatically>
+		<assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+	</recordLookups>
+	<recordLookups>
+		<name>Get_System_Administrators</name>
+		<label>Get System Administrators</label>
+		<object>User</object>
+		<filters>
+			<field>ProfileId</field>
+			<value>
+				<elementReference>Get_System_Administrator_Profile.Id</elementReference>
+			</value>
+			<operator>EqualTo</operator>
+		</filters>
+		<connector>
+			<targetReference>Get_User_Emails</targetReference>
+		</connector>
+		<locationX>176</locationX>
+		<locationY>434</locationY>
+		<description>Gets users with the System Administrator Profile</description>
+		<filterLogic>and</filterLogic>
+		<queriedFields>Id</queriedFields>
+		<queriedFields>Email</queriedFields>
+		<getFirstRecordOnly>false</getFirstRecordOnly>
+		<storeOutputAutomatically>true</storeOutputAutomatically>
+		<assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+	</recordLookups>
+	<textTemplates>
+		<name>EmailBody</name>
+		<text>&lt;p&gt;Hello,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;This is an automated notification informing you that your Salesforce org with ID {!$Organization.Id} is due to expire soon, at which point, you will be unable to login to the org.&lt;/p&gt;&lt;p&gt;Once you have a signed partnership agreement with Salesforce, raise a case to activate the org and prevent future expiry.&lt;/p&gt;&lt;p&gt;If you have not yet signed a partnership agreement with Salesforce, but would like to pursue this and extend your trial period, then please also raise a case to automatically extend the lifetime of your org.&lt;/p&gt;&lt;p&gt;Cases can be raised at &lt;a href="https://help.salesforce.com/s/case-selection" rel="noopener noreferrer" target="_blank"&gt;Salesforce Help&lt;/a&gt;, under the Salesforce Partner Program Support tile. Once your org has been extended, it's wise to set this reminder of org expiry again in future using the Org Expiration Manager component within your org.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Kind regards,&lt;/p&gt;&lt;p&gt;The Salesforce Technical Evangelism Team&lt;/p&gt;</text>
+		<description>The body of the email to be sent to selected users</description>
+		<isViewedAsPlainText>false</isViewedAsPlainText>
+	</textTemplates>
+	<interviewLabel>Org Expiration Notification {!$Flow.CurrentDateTime}</interviewLabel>
+	<processMetadataValues>
+		<name>BuilderType</name>
+		<value>
+			<stringValue>LightningFlowBuilder</stringValue>
+		</value>
+	</processMetadataValues>
+	<processMetadataValues>
+		<name>CanvasMode</name>
+		<value>
+			<stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+		</value>
+	</processMetadataValues>
+	<processMetadataValues>
+		<name>OriginBuilderType</name>
+		<value>
+			<stringValue>LightningFlowBuilder</stringValue>
+		</value>
+	</processMetadataValues>
+	<areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+</Flow>

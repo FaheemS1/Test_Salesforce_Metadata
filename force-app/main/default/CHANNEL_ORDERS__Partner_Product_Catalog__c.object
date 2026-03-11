@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject>
+	<label>Partner Product Catalog</label>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<fields>
+		<type>Checkbox</type>
+		<label>Allow Auto Renew Override</label>
+		<fullName>CHANNEL_ORDERS__Allow_Auto_Renew_Override__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Enables/Disables the Partner to Override the Contract Auto Renew field value.</description>
+		<defaultValue>false</defaultValue>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Allow Cancellation Terms Override</label>
+		<fullName>CHANNEL_ORDERS__Allow_Cancellation_Terms_Override__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Enables/Disables the Partner to Override the Cancellation Terms field value.</description>
+		<defaultValue>false</defaultValue>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Allow Contract Length Override</label>
+		<fullName>CHANNEL_ORDERS__Allow_Contract_Length_Override__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Enables/Disables the Partner to Override the Contract Length field value.</description>
+		<defaultValue>false</defaultValue>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Checkbox</type>
+		<label>Allow Renewal Length Override</label>
+		<fullName>CHANNEL_ORDERS__Allow_Renewal_Length_Override__c</fullName>
+		<deprecated>false</deprecated>
+		<description>Enables/Disables the Partner to Override the Renewal Terms field value.</description>
+		<defaultValue>false</defaultValue>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Application</label>
+		<length>80</length>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Application__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Name of the Application record for this Product Catalog.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Billing Frequency</label>
+		<scale>0</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Billing_Frequency__c</fullName>
+		<required>false</required>
+		<precision>5</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Controls the frequency in which this Product is Billed, unit is Months.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Cancellation Terms (Days)</label>
+		<scale>0</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Cancellation_Terms__c</fullName>
+		<required>false</required>
+		<precision>5</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Controls the Cancellation time for this Product, unit is Days.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Picklist</type>
+		<label>Contract Auto Renew</label>
+		<fullName>CHANNEL_ORDERS__Contract_Auto_Renew__c</fullName>
+		<required>false</required>
+		<valueSet>
+			<valueSetDefinition>
+				<value>
+					<label>Yes</label>
+					<default>false</default>
+					<fullName>Yes</fullName>
+				</value>
+				<value>
+					<label>No</label>
+					<default>false</default>
+					<fullName>No</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<description>Controls if a contract for this product is Auto Renewed or not.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Contract Length</label>
+		<scale>0</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Contract_Length__c</fullName>
+		<required>false</required>
+		<precision>5</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Controls the length of a contract for this Product, unit is Months.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Custom Unit</label>
+		<length>255</length>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Custom_Unit__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Represents the custom unit value when Pricing Unit is set to 'Custom'.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Percent</type>
+		<label>Derived Price Products Fee %</label>
+		<scale>2</scale>
+		<fullName>CHANNEL_ORDERS__Derived_Price_Products_Fee__c</fullName>
+		<required>false</required>
+		<precision>18</precision>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<inlineHelpText>Denotes the partner’s percent of net pricing, which is calculated as a percentage of contributing license fees (where applicable)</inlineHelpText>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Fixed Price</label>
+		<scale>2</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Fixed_Price__c</fullName>
+		<required>false</required>
+		<precision>18</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Floor Price</label>
+		<scale>2</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Floor_Price__c</fullName>
+		<required>false</required>
+		<precision>18</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Percent</type>
+		<label>PNR %</label>
+		<scale>2</scale>
+		<fullName>CHANNEL_ORDERS__PNR__c</fullName>
+		<required>false</required>
+		<precision>18</precision>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Partner Application Name</label>
+		<length>255</length>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Partner_Application_Name__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Lookup</type>
+		<label>Partner Contract Terms</label>
+		<fullName>CHANNEL_ORDERS__Partner_Contract_Terms__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<referenceTo>CHANNEL_ORDERS__Partner_Contract_Terms__c</referenceTo>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<deleteConstraint>SetNull</deleteConstraint>
+		<relationshipName>Partner_Product_Catalog</relationshipName>
+		<relationshipLabel>Partner Product Catalog</relationshipLabel>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Partner Price Book Entry Id</label>
+		<unique>false</unique>
+		<formula>CHANNEL_ORDERS__Standard_Partner_Pricebook_Entry__r.CHANNEL_ORDERS__Pricebook_Entry_Id__c</formula>
+		<fullName>CHANNEL_ORDERS__Partner_Price_Book_Entry_Id__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Price Book Entry Id reference on Org62</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<inlineHelpText>Product Name of Price Book Entry on Org62</inlineHelpText>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Partner Product Name</label>
+		<unique>false</unique>
+		<formula>CHANNEL_ORDERS__Standard_Partner_Pricebook_Entry__r.CHANNEL_ORDERS__Product_Name__c</formula>
+		<fullName>CHANNEL_ORDERS__Partner_Product_Name__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Product Name of Price Book Entry on Org62</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<inlineHelpText>Product Name of Price Book Entry on Org62</inlineHelpText>
+	</fields>
+	<fields>
+		<type>Picklist</type>
+		<label>Pricing Type</label>
+		<fullName>CHANNEL_ORDERS__Pricing_Type__c</fullName>
+		<required>false</required>
+		<valueSet>
+			<valueSetDefinition>
+				<value>
+					<label>PNR</label>
+					<default>false</default>
+					<fullName>PNR</fullName>
+				</value>
+				<value>
+					<label>FIXED</label>
+					<default>false</default>
+					<fullName>FIXED</fullName>
+				</value>
+				<value>
+					<label>LIST</label>
+					<default>false</default>
+					<fullName>LIST</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Picklist</type>
+		<label>Pricing Unit</label>
+		<fullName>CHANNEL_ORDERS__Pricing_Unit__c</fullName>
+		<required>false</required>
+		<valueSet>
+			<valueSetDefinition>
+				<value>
+					<label>User</label>
+					<default>false</default>
+					<fullName>User</fullName>
+				</value>
+				<value>
+					<label>Org</label>
+					<default>false</default>
+					<fullName>Org</fullName>
+				</value>
+				<value>
+					<label>Custom</label>
+					<default>false</default>
+					<fullName>Custom</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<description>Represents the unit used by the Partner to sell this product.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>TextArea</type>
+		<label>Product Description</label>
+		<fullName>CHANNEL_ORDERS__Product_Description__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Product ID</label>
+		<length>30</length>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Product_ID__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>LongTextArea</type>
+		<label>Product Special Terms</label>
+		<length>32000</length>
+		<fullName>CHANNEL_ORDERS__Product_Special_Terms__c</fullName>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<visibleLines>10</visibleLines>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Quantity Minimum</label>
+		<scale>0</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Quantity_Minimum__c</fullName>
+		<required>false</required>
+		<precision>18</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>This field will store the minimum quantity that a product have</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<inlineHelpText>While placing an order, quantity should be greater than or equal to minimum quantity specified for a given product.</inlineHelpText>
+	</fields>
+	<fields>
+		<type>Number</type>
+		<label>Renewal Terms (Months)</label>
+		<scale>0</scale>
+		<unique>false</unique>
+		<fullName>CHANNEL_ORDERS__Renewal_Terms__c</fullName>
+		<required>false</required>
+		<precision>5</precision>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<description>Represents the length of a renewed contract for this product, unit is Months.</description>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>LongTextArea</type>
+		<label>Special Instructions</label>
+		<length>32000</length>
+		<fullName>CHANNEL_ORDERS__Special_Instructions__c</fullName>
+		<deprecated>false</deprecated>
+		<trackHistory>false</trackHistory>
+		<visibleLines>10</visibleLines>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Lookup</type>
+		<label>Standard Partner Pricebook Entry</label>
+		<fullName>CHANNEL_ORDERS__Standard_Partner_Pricebook_Entry__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<description>The standard partner pricebook entry.</description>
+		<referenceTo>CHANNEL_ORDERS__Partner_Pricebook_Entry__c</referenceTo>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<deleteConstraint>SetNull</deleteConstraint>
+		<relationshipName>Partner_Product_Catalog</relationshipName>
+		<relationshipLabel>Partner Product Catalog</relationshipLabel>
+	</fields>
+	<fields>
+		<type>Picklist</type>
+		<label>Status</label>
+		<fullName>CHANNEL_ORDERS__Status__c</fullName>
+		<required>false</required>
+		<valueSet>
+			<valueSetDefinition>
+				<value>
+					<label>Active</label>
+					<default>false</default>
+					<fullName>Active</fullName>
+				</value>
+				<value>
+					<label>Inactive</label>
+					<default>false</default>
+					<fullName>Inactive</fullName>
+				</value>
+				<value>
+					<label>Retired (Add-ons Only)</label>
+					<default>false</default>
+					<fullName>Retired (Add-ons Only)</fullName>
+				</value>
+				<sorted>false</sorted>
+			</valueSetDefinition>
+		</valueSet>
+		<deprecated>false</deprecated>
+		<trackHistory>true</trackHistory>
+		<trackTrending>false</trackTrending>
+	</fields>
+	<fields>
+		<type>Text</type>
+		<label>Unit Price</label>
+		<unique>false</unique>
+		<formula>IF(OR(TEXT(CHANNEL_ORDERS__Pricing_Type__c) == 'FIXED', TEXT(CHANNEL_ORDERS__Pricing_Type__c) == 'Fixed Price - Normalized Monthly Pricing') ,  TEXT(CHANNEL_ORDERS__Fixed_Price__c), $Label.CHANNEL_ORDERS__COA_unitPrice_multiple)</formula>
+		<fullName>CHANNEL_ORDERS__Unit_Price_Formula__c</fullName>
+		<required>false</required>
+		<deprecated>false</deprecated>
+		<externalId>false</externalId>
+		<trackHistory>false</trackHistory>
+		<trackTrending>false</trackTrending>
+		<formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+	</fields>
+	<listViews>
+		<label>All</label>
+		<columns>NAME</columns>
+		<columns>CHANNEL_ORDERS__Partner_Contract_Terms__c</columns>
+		<columns>CREATED_DATE</columns>
+		<fullName>CHANNEL_ORDERS__All</fullName>
+		<filterScope>Everything</filterScope>
+	</listViews>
+	<listViews>
+		<label>COA Product View</label>
+		<columns>NAME</columns>
+		<columns>CHANNEL_ORDERS__Unit_Price_Formula__c</columns>
+		<columns>CHANNEL_ORDERS__Pricing_Unit__c</columns>
+		<columns>CHANNEL_ORDERS__Partner_Product_Name__c</columns>
+		<columns>CHANNEL_ORDERS__Partner_Price_Book_Entry_Id__c</columns>
+		<fullName>CHANNEL_ORDERS__COA_Product_View</fullName>
+		<filterScope>Everything</filterScope>
+	</listViews>
+	<nameField>
+		<type>Text</type>
+		<label>Product Name</label>
+		<trackHistory>false</trackHistory>
+	</nameField>
+	<deprecated>false</deprecated>
+	<visibility>Public</visibility>
+	<enableFeeds>false</enableFeeds>
+	<pluralLabel>Partner Product Catalog</pluralLabel>
+	<enableSearch>true</enableSearch>
+	<sharingModel>ReadWrite</sharingModel>
+	<enableBulkApi>true</enableBulkApi>
+	<enableHistory>true</enableHistory>
+	<enableReports>true</enableReports>
+	<enableSharing>true</enableSharing>
+	<searchLayouts>
+		<lookupDialogsAdditionalFields>CHANNEL_ORDERS__Partner_Contract_Terms__c</lookupDialogsAdditionalFields>
+		<lookupDialogsAdditionalFields>CHANNEL_ORDERS__Pricing_Type__c</lookupDialogsAdditionalFields>
+		<lookupDialogsAdditionalFields>CHANNEL_ORDERS__PNR__c</lookupDialogsAdditionalFields>
+		<lookupDialogsAdditionalFields>CHANNEL_ORDERS__Fixed_Price__c</lookupDialogsAdditionalFields>
+	</searchLayouts>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Accept</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>CancelEdit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Clone</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Delete</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Edit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>List</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>New</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>SaveEdit</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>Tab</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Large</formFactor>
+	</actionOverrides>
+	<actionOverrides>
+		<type>Default</type>
+		<actionName>View</actionName>
+		<formFactor>Small</formFactor>
+	</actionOverrides>
+	<enableLicensing>false</enableLicensing>
+	<validationRules>
+		<active>true</active>
+		<fullName>CHANNEL_ORDERS__Fixed_Price_is_required</fullName>
+		<errorMessage>Fixed Price is required if Pricing Type = FIXED OR Fixed Price - Normalized Monthly Pricing</errorMessage>
+		<errorDisplayField>CHANNEL_ORDERS__Fixed_Price__c</errorDisplayField>
+		<errorConditionFormula>AND( OR(ISPICKVAL( CHANNEL_ORDERS__Pricing_Type__c ,"FIXED"), ISPICKVAL( CHANNEL_ORDERS__Pricing_Type__c ,"Fixed Price - Normalized Monthly Pricing")),ISNULL( CHANNEL_ORDERS__Fixed_Price__c ) )</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>CHANNEL_ORDERS__Fixed_Price_should_be_blank</fullName>
+		<errorMessage>Fixed Price must be blank if Pricing Type = PNR</errorMessage>
+		<errorDisplayField>CHANNEL_ORDERS__Fixed_Price__c</errorDisplayField>
+		<errorConditionFormula>AND( ISPICKVAL(CHANNEL_ORDERS__Pricing_Type__c ,"PNR"),not(ISNULL( CHANNEL_ORDERS__Fixed_Price__c) ))</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>CHANNEL_ORDERS__Floor_price_is_required</fullName>
+		<errorMessage>Floor Price is required if Pricing Type = PNR</errorMessage>
+		<errorDisplayField>CHANNEL_ORDERS__Floor_Price__c</errorDisplayField>
+		<errorConditionFormula>AND( ISPICKVAL(CHANNEL_ORDERS__Pricing_Type__c ,"PNR"),ISNULL( CHANNEL_ORDERS__Floor_Price__c ))</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>CHANNEL_ORDERS__PNR_percent_is_required</fullName>
+		<errorMessage>PNR % is required if Pricing Type = PNR</errorMessage>
+		<errorDisplayField>CHANNEL_ORDERS__PNR__c</errorDisplayField>
+		<errorConditionFormula>AND( ISPICKVAL(CHANNEL_ORDERS__Pricing_Type__c ,"PNR"),ISNULL( CHANNEL_ORDERS__PNR__c ))</errorConditionFormula>
+	</validationRules>
+	<validationRules>
+		<active>true</active>
+		<fullName>CHANNEL_ORDERS__PNR_percent_should_be_blank</fullName>
+		<errorMessage>PNR % must be blank if Pricing Type = FIXED OR Fixed Price - Normalized Monthly Pricing</errorMessage>
+		<errorDisplayField>CHANNEL_ORDERS__PNR__c</errorDisplayField>
+		<errorConditionFormula>AND( OR(ISPICKVAL( CHANNEL_ORDERS__Pricing_Type__c ,"FIXED"), ISPICKVAL( CHANNEL_ORDERS__Pricing_Type__c ,"Fixed Price - Normalized Monthly Pricing")),not(ISNULL( CHANNEL_ORDERS__PNR__c) ))</errorConditionFormula>
+	</validationRules>
+	<deploymentStatus>Deployed</deploymentStatus>
+	<enableActivities>false</enableActivities>
+	<enableStreamingApi>true</enableStreamingApi>
+	<allowInChatterGroups>false</allowInChatterGroups>
+	<externalSharingModel>Private</externalSharingModel>
+	<compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+</CustomObject>

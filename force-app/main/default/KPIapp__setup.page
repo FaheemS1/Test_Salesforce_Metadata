@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<div>
+		<_id>lightning</_id>
+		<div>
+			<_id>spinner</_id>
+			<div>
+				<div>
+					<_class>slds-spinner__dot-a</_class>
+				</div>
+				<div>
+					<_class>slds-spinner__dot-b</_class>
+				</div>
+				<span>
+					<_class>slds-assistive-text</_class>
+Loading				</span>
+				<_role>status</_role>
+				<_class>slds-spinner slds-spinner_medium</_class>
+			</div>
+		</div>
+		<_class>slds-is-relative</_class>
+	</div>
+	<style>
+		<_type>text/css</_type>
+#lightning {
+            height: 100%;
+            min-height: 100vh;
+            background-color: #f9f9fa;
+        }
+        .noSidebarCell #lightning {
+            height: auto;
+            min-height: 0;
+            background-color: white;
+        }
+        .noSidebarCell #lightning #spinner {
+            min-height: 20rem;
+        }
+        .bodyDiv .outerNoSidebar,
+        .noSidebarCell,
+        .sidebarCell .fixed {
+            padding: 0;
+        }
+        #auraErrorMessage {
+            display: none;
+        }
+        lightning-primitive-bubble {
+            top: 0;
+        }	</style>
+	<_title>Setup</_title>
+	<script>
+		<_type>text/javascript</_type>
+$Lightning.use('{!JSENCODE(namespace)}:lightningOut', function () {
+            document.getElementById('lightning').style.display = 'block';
+            $Lightning.createComponent('{!JSENCODE(namespace)}:setup', {
+                isClassic: {!'Theme3' == $User.UIThemeDisplayed}
+            }, 'lightning', function (component, status, errorMessage) {
+                document.getElementById('spinner').style.display = 'none';
+                if ('SUCCESS' != status) {
+                    console.log('***********' + errorMessage);
+                }
+            });
+        });	</script>
+	<_sidebar>false</_sidebar>
+	<apex:slds></apex:slds>
+	<_controller>KPIapp.constants</_controller>
+	<_showHeader>true</_showHeader>
+	<apex:includeLightning></apex:includeLightning>
+</apex:page>

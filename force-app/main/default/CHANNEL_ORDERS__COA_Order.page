@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<html>
+		<body>
+			<div>
+				<div>
+					<_id>spinnerDiv</_id>
+					<div>
+						<div>
+							<_class>slds-text-heading--label</_class>
+{!$Label.CHANNEL_ORDERS__loading}...						</div>
+						<img>
+							<_src>/resource/CHANNEL_ORDERS__COA_SLDS/assets/images/spinners/slds_spinner_brand.gif</_src>
+						</img>
+						<_class>slds-spinner--large</_class>
+					</div>
+					<_class>centerSpinner</_class>
+				</div>
+				<div>
+					<_id>lightning</_id>
+					<_style>display: none;</_style>
+				</div>
+				<_class>coa slds</_class>
+			</div>
+			<style>
+				<_type>text/css</_type>
+.centerSpinner {
+                    z-index: 999;
+                    height: 4em;
+                    width: 4em;
+                    overflow: visible;
+                    margin: auto;
+                    top: 0;
+                    left: 0;
+                    bottom: 0;
+                    right: 0;
+                    padding: 15%;
+                }			</style>
+			<script>$Lightning.use("CHANNEL_ORDERS:OrderContainer", function() {
+                    var orderId = '{!JSENCODE($CurrentPage.parameters.Id)}';
+                    var customerId = '{!JSENCODE($CurrentPage.parameters.customerId)}';
+                    var uiThemeDisplayed = '{!JSENCODE($User.UiThemeDisplayed)}';
+                    var serviceOrderPrefix = '{!JSENCODE($ObjectType.Service_Order__c.keyPrefix)}';
+                    var openFrom = '{!JSENCODE($CurrentPage.parameters.openFrom)}';
+                    var returnToOrderList = '{!JSENCODE($CurrentPage.parameters.returnToOrderList)}';
+                    $Lightning.createComponent("CHANNEL_ORDERS:orderModalContainer",
+                    {
+                        serviceOrderId: orderId,
+                        customerId: customerId,
+                        uiThemeDisplayed: uiThemeDisplayed,
+                        serviceOrderPrefix: serviceOrderPrefix,
+                        openFrom: openFrom,
+                        returnToOrderList: returnToOrderList
+                    },
+                    "lightning",
+                    function(){
+                        document.getElementById('spinnerDiv').style.display = 'none';
+                        document.getElementById('lightning').style.display = 'block';
+                    });
+                });</script>
+			<apex:slds></apex:slds>
+			<apex:stylesheet>
+				<_value>{!URLFOR($Resource.CHANNEL_ORDERS__COA_SLDS, 'assets/styles/salesforce-lightning-design-system-vf.min.css')}</_value>
+			</apex:stylesheet>
+			<apex:includeLightning></apex:includeLightning>
+		</body>
+		<_lang>en</_lang>
+	</html>
+	<_sidebar>false</_sidebar>
+	<_showHeader>true</_showHeader>
+	<_standardController>CHANNEL_ORDERS__Service_Order__c</_standardController>
+	<_standardStyleSheets>false</_standardStyleSheets>
+</apex:page>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<_action>{!redirect}</_action>
+	<_sidebar>false</_sidebar>
+	<_controller>CHANNEL_ORDERS.ServiceOrderSubmitController</_controller>
+</apex:page>

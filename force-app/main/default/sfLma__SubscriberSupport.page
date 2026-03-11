@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apex:page>
+	<script>function srcUp(url) { window.open(url, '_blank'); }</script>
+	<apex:include>
+		<_pageName>{!URLFOR('/partnerbt/lmo/subOrgLogin.apexp')}</_pageName>
+	</apex:include>
+</apex:page>

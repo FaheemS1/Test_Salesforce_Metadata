@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomApplication>
+	<tabs>standard-CmsAuthorHome</tabs>
+	<tabs>standard-CmsChannel</tabs>
+	<tabs>standard-CmsWorkspaces</tabs>
+	<tabs>standard-CmsExperiences</tabs>
+	<label>Salesforce CMS</label>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<uiType>Lightning</uiType>
+	<navType>Console</navType>
+	<formFactors>Large</formFactors>
+	<workspaceConfig>
+		<mappings>
+			<tab>standard-CmsAuthorHome</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-CmsChannel</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-CmsExperiences</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-CmsWorkspaces</tab>
+		</mappings>
+	</workspaceConfig>
+	<isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+	<isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+	<isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+	<isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+</CustomApplication>

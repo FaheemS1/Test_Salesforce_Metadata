@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomApplication>
+	<tabs>standard-Case</tabs>
+	<tabs>standard-Contact</tabs>
+	<tabs>standard-Account</tabs>
+	<tabs>standard-report</tabs>
+	<tabs>standard-Dashboard</tabs>
+	<tabs>standard-home</tabs>
+	<tabs>standard-Incident</tabs>
+	<tabs>standard-Problem</tabs>
+	<tabs>standard-ChangeRequest</tabs>
+	<label>Service Console</label>
+	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
+	<uiType>Lightning</uiType>
+	<navType>Console</navType>
+	<utilityBar>LightningService_UtilityBar</utilityBar>
+	<formFactors>Small</formFactors>
+	<formFactors>Large</formFactors>
+	<setupExperience>service</setupExperience>
+	<workspaceConfig>
+		<mappings>
+			<tab>standard-Account</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-Case</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-ChangeRequest</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-Contact</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-Dashboard</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-Incident</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-Problem</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-home</tab>
+		</mappings>
+		<mappings>
+			<tab>standard-report</tab>
+		</mappings>
+	</workspaceConfig>
+	<isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+	<isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+	<isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+	<isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+</CustomApplication>
