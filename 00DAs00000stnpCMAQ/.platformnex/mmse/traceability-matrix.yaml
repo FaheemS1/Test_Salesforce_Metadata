@@ -1,14 +1,14 @@
 version: 1
-generatedAt: '2026-03-23T16:55:46.236Z'
+generatedAt: '2026-03-23T17:44:54.294Z'
 orgId: 00DAs00000stnpCMAQ
 repository: ivedha-tech/salesforce-metadata
 branch: develop
 summary:
-  totalRequirements: 9
+  totalRequirements: 12
   verified: 0
-  pendingVerification: 9
+  pendingVerification: 12
   validated: 0
-  pendingValidation: 9
+  pendingValidation: 12
 records:
   - id: fa19841c-9e20-4a6a-9633-2f0d40350e1c
     requirementId: REQ-MMSE-001
@@ -97,6 +97,40 @@ records:
     componentType: ValidationRule
     validationRule: MMSE_Score_Range_Validation_Rule
     testCaseId: TC-003
+    deploymentVersion: v1.0.0
+    verificationStatus: Pending
+    validationStatus: Pending
+  - id: 0186802f-6aeb-4970-a5f3-7d82632dbad0
+    requirementId: REQ-MMSE-009
+    requirementDescription: System SHALL preserve a complete historical record of every MMSE assessment for each patient.
+    metadataComponent: MMSE_Assessment_History__c
+    componentType: CustomObject
+    validationRule: MMSE_Assessment_Retention_Rule
+    testCaseId: TC-01
+    deploymentVersion: v1.0.0
+    verificationStatus: Pending
+    validationStatus: Pending
+  - id: bdce3f93-42a7-4f83-932c-8663aefa2736
+    requirementId: REQ-MMSE-010
+    requirementDescription: >-
+      System SHALL automatically compare each new MMSE total score with the most recent previous score and trigger an
+      alert when the score decreases by 4 or more points.
+    metadataComponent: MMSE_Total_Score_Alert__c
+    componentType: CustomField
+    validationRule: MMSE_Score_Decrease_Alert_Rule
+    testCaseId: TC-02
+    deploymentVersion: v1.0.0
+    verificationStatus: Pending
+    validationStatus: Pending
+  - id: d7a2f8f3-3195-4011-a646-21091c277066
+    requirementId: REQ-MMSE-014
+    requirementDescription: >-
+      System SHALL validate that the total MMSE score remains between 0 and 30 and reject any submission with incomplete
+      required score fields.
+    metadataComponent: MMSE_Score__c
+    componentType: CustomField
+    validationRule: MMSE_Score_Validation_Rule
+    testCaseId: TC-03
     deploymentVersion: v1.0.0
     verificationStatus: Pending
     validationStatus: Pending
