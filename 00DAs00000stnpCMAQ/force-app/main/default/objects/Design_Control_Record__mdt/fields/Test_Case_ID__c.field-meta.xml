@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Test_Case_ID__c</fullName>
+    <description>Manual or automated test case identifier proving verification coverage.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Test Case ID</label>
+    <length>50</length>
+    <type>Text</type>
+</CustomField>
