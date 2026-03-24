@@ -20,7 +20,7 @@
     </values>
     <values>
         <field>Validation_Rule__c</field>
-        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">MMSEScoreRangeRule_0_to_30</value>
+        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">MMSE_Score_Range_Rule</value>
     </values>
     <values>
         <field>Test_Case_ID__c</field>
