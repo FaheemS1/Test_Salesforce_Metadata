@@ -12,7 +12,7 @@
     </values>
     <values>
         <field>Metadata_Component__c</field>
-        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">MMSE_Data_Access_Permission_Set</value>
+        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">PermissionSet_Clinical_Staff_Access</value>
     </values>
     <values>
         <field>Component_Type__c</field>
@@ -20,11 +20,11 @@
     </values>
     <values>
         <field>Validation_Rule__c</field>
-        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">MMSE_Data_Access_Rule</value>
+        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">AccessControlRule_MMSE_Data_Access</value>
     </values>
     <values>
         <field>Test_Case_ID__c</field>
-        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">TC-08</value>
+        <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">TC-01</value>
     </values>
     <values>
         <field>Deployment_Version__c</field>
