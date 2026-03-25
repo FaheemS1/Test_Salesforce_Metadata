@@ -1,176 +1,42 @@
 version: 1
-generatedAt: '2026-03-25T09:44:04.096Z'
-orgId: 00DAs00000stnpCMAQ
+generatedAt: '2026-03-25T10:42:26.186Z'
+orgId: 00Dau000009ndz7EAA
 repository: ivedha-tech/salesforce-metadata
 branch: develop
 summary:
-  totalRequirements: 16
+  totalRequirements: 3
   verified: 0
-  pendingVerification: 16
+  pendingVerification: 3
   validated: 0
-  pendingValidation: 16
+  pendingValidation: 3
 records:
-  - id: 6fb87090-25c3-4450-ba18-15923bfa2361
+  - id: 056b8ee6-8a0c-462e-9ff8-af4c0f5db6e0
     requirementId: REQ-MMSE-001
     requirementDescription: System SHALL store the assessment date and time for each MMSE assessment.
     metadataComponent: MMSE_Assessment__c.Assessment_Date_Time__c
     componentType: CustomField
-    validationRule: MMSE_Assessment_Date_Time_Format
-    testCaseId: TC-001
+    validationRule: ISO8601TimestampFormatValidationRule
+    testCaseId: TC-01
     deploymentVersion: v1.0.0
     verificationStatus: Pending
     validationStatus: Pending
-  - id: a4b0df4a-b497-4e69-bec2-4fcc2df74bf3
-    requirementId: REQ-MMSE-001
-    requirementDescription: System SHALL store the assessment date and time for each MMSE assessment.
-    metadataComponent: MMSE_Assessment__c.Assessment_Date_Time__c
-    componentType: CustomField
-    validationRule: MMSE_Assessment_Date_Time_Format
-    testCaseId: TC-001
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: f73341b3-41a9-428d-8922-4935909a7bb0
-    requirementId: REQ-MMSE-002
-    requirementDescription: System SHALL retain all MMSE assessment records for a minimum of 7 years.
-    metadataComponent: MMSE_Assessment_Record_Retention__c
-    componentType: CustomObject
-    validationRule: MMSE_Assessment_Retention_Period
-    testCaseId: TC-002
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: dd0818a4-ae26-48f2-aa15-72c5033c2764
-    requirementId: REQ-MMSE-002
-    requirementDescription: System SHALL retain all MMSE assessment records for a minimum of 7 years.
-    metadataComponent: MMSE_Assessment_Record_Retention__c
-    componentType: CustomObject
-    validationRule: MMSE_Assessment_Retention_Period
-    testCaseId: TC-002
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 93bcec75-e082-4099-ae63-ca8098efcddf
+  - id: d8e80ff0-8162-495b-8cf2-cdaf9c6e7887
     requirementId: REQ-MMSE-003
-    requirementDescription: >-
-      System SHALL trigger an alert when a new MMSE total score decreases by 4 or more points compared to the most
-      recent previous score.
-    metadataComponent: MMSE_Score_Alert__c
-    componentType: CustomObject
-    validationRule: MMSE_Score_Decrease_Alert
-    testCaseId: TC-003
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 8fa4d19a-d972-4b6c-904d-95196be25cdd
-    requirementId: REQ-MMSE-003
-    requirementDescription: >-
-      System SHALL trigger an alert when a new MMSE total score decreases by 4 or more points compared to the most
-      recent previous score.
-    metadataComponent: MMSE_Score_Alert__c
-    componentType: CustomObject
-    validationRule: MMSE_Score_Decrease_Alert
-    testCaseId: TC-003
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 59e9bda8-57b4-49c3-9a3e-0421d573a2b3
-    requirementId: REQ-MMSE-004
-    requirementDescription: System SHALL make submitted MMSE assessments read-only immediately after submission.
-    metadataComponent: MMSE_Assessment__c.Read_Only_After_Submission__c
-    componentType: CustomField
-    validationRule: MMSE_Assessment_Read_Only
-    testCaseId: TC-004
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 5822fa88-ecc4-43d7-93dd-6d5af2ab1fdc
-    requirementId: REQ-MMSE-004
-    requirementDescription: System SHALL make submitted MMSE assessments read-only immediately after submission.
-    metadataComponent: MMSE_Assessment__c.Read_Only_After_Submission__c
-    componentType: CustomField
-    validationRule: MMSE_Assessment_Read_Only
-    testCaseId: TC-004
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 4a1a6064-d1bf-4b81-9ef5-444485e94421
-    requirementId: REQ-MMSE-005
-    requirementDescription: System SHALL capture an audit trail for every create, edit, and submit action related to MMSE assessments.
-    metadataComponent: MMSE_Assessment_Audit_Trail__c
-    componentType: CustomObject
-    validationRule: MMSE_Audit_Trail_Validation
-    testCaseId: TC-005
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 7720a50e-0c17-44ee-8377-28ca12daac27
-    requirementId: REQ-MMSE-005
-    requirementDescription: System SHALL capture an audit trail for every create, edit, and submit action related to MMSE assessments.
-    metadataComponent: MMSE_Assessment_Audit_Trail__c
-    componentType: CustomObject
-    validationRule: MMSE_Audit_Trail_Validation
-    testCaseId: TC-005
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: d419d193-2e34-4ccb-a4b7-6d2e4e9997dc
-    requirementId: REQ-MMSE-006
-    requirementDescription: System SHALL restrict access to MMSE data to authorized clinical staff only.
-    metadataComponent: MMSE_Data_Access_Permission_Set
-    componentType: PermissionSet
-    validationRule: MMSE_Data_Access_Restriction
-    testCaseId: TC-006
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: de57c59c-27ee-437c-bd6c-11aa18298ec9
-    requirementId: REQ-MMSE-006
-    requirementDescription: System SHALL restrict access to MMSE data to authorized clinical staff only.
-    metadataComponent: MMSE_Data_Access_Permission_Set
-    componentType: PermissionSet
-    validationRule: MMSE_Data_Access_Restriction
-    testCaseId: TC-006
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 2f8c322a-5b12-41ba-b7f0-716d86a00269
-    requirementId: REQ-MMSE-007
-    requirementDescription: System SHALL require authenticated access for every view or update action on MMSE data.
-    metadataComponent: MMSE_Authenticated_Access__c
-    componentType: CustomObject
-    validationRule: MMSE_Authenticated_Access_Rule
-    testCaseId: TC-007
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: dc790449-fa07-419a-a163-711aacbca847
-    requirementId: REQ-MMSE-007
-    requirementDescription: System SHALL require authenticated access for every view or update action on MMSE data.
-    metadataComponent: MMSE_Authenticated_Access__c
-    componentType: CustomObject
-    validationRule: MMSE_Authenticated_Access_Rule
-    testCaseId: TC-007
-    deploymentVersion: v1.0.0
-    verificationStatus: Pending
-    validationStatus: Pending
-  - id: 89b23017-6756-4800-a702-6af17a68e358
-    requirementId: REQ-MMSE-008
-    requirementDescription: System SHALL validate that the total MMSE score remains between 0 and 30 for every submission.
-    metadataComponent: MMSE_Total_Score_Validation__c
+    requirementDescription: System SHALL trigger an alert if the MMSE score decreases by 4 or more points.
+    metadataComponent: MMSE_Assessment__c
     componentType: ValidationRule
-    validationRule: MMSE_Total_Score_Range_Validation
-    testCaseId: TC-008
+    validationRule: MMSE_Score_Decrease_Alert
+    testCaseId: TC-02
     deploymentVersion: v1.0.0
     verificationStatus: Pending
     validationStatus: Pending
-  - id: 78f50ca6-2f33-417c-a379-78d68465c5a6
+  - id: 77f76b9f-fc19-4c73-9f00-2e58b77876d4
     requirementId: REQ-MMSE-008
-    requirementDescription: System SHALL validate that the total MMSE score remains between 0 and 30 for every submission.
-    metadataComponent: MMSE_Total_Score_Validation__c
+    requirementDescription: System SHALL validate that the total MMSE score remains between 0 and 30.
+    metadataComponent: MMSE_Assessment__c.Total_MMSE_Score__c
     componentType: ValidationRule
-    validationRule: MMSE_Total_Score_Range_Validation
-    testCaseId: TC-008
+    validationRule: TotalMMSEScoreValidationRule
+    testCaseId: TC-03
     deploymentVersion: v1.0.0
     verificationStatus: Pending
     validationStatus: Pending
