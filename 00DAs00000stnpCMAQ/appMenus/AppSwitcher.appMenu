@@ -109,10 +109,6 @@
         <type>CustomApplication</type>
     </appMenuItems>
     <appMenuItems>
-        <name>standard__Integration</name>
-        <type>CustomApplication</type>
-    </appMenuItems>
-    <appMenuItems>
         <name>HUB_0tyeanrtbrhbxiq4wgnn</name>
         <type>ConnectedApp</type>
     </appMenuItems>
