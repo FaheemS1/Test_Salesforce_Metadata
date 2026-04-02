@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_Flow_Flow_MMSE_Score_Alert</fullName>
+    <label>REQ-MMSE-024</label>
+    <requirementId>REQ-MMSE-024</requirementId>
+    <requirementDescription>System SHALL trigger an alert when the MMSE score decreases by 4 or more points.</requirementDescription>
+    <componentType>Flow</componentType>
+    <manifestType>Flow</manifestType>
+    <sourceFolder>flows</sourceFolder>
+    <metadataComponent>Flow_MMSE_Score_Alert</metadataComponent>
+    <sourceMember>Flow_MMSE_Score_Alert</sourceMember>
+    <validationRule>Score_Decrease_Alert_Rule</validationRule>
+    <testCaseId>TC-03</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>

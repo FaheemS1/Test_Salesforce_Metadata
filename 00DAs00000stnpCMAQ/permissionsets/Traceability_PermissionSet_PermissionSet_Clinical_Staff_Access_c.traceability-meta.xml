@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_PermissionSet_PermissionSet_Clinical_Staff_Access_c</fullName>
+    <label>REQ-MMSE-006</label>
+    <requirementId>REQ-MMSE-006</requirementId>
+    <requirementDescription>System SHALL restrict access to MMSE data to authorized clinical staff only.</requirementDescription>
+    <componentType>PermissionSet</componentType>
+    <manifestType>PermissionSet</manifestType>
+    <sourceFolder>permissionsets</sourceFolder>
+    <metadataComponent>PermissionSet_Clinical_Staff_Access__c</metadataComponent>
+    <sourceMember>PermissionSet_Clinical_Staff_Access__c</sourceMember>
+    <validationRule>Access_Restriction_Rule</validationRule>
+    <testCaseId>TC-002</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>

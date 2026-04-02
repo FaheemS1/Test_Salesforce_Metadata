@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_ValidationRule_Authenticated_Access_Rule</fullName>
+    <label>REQ-MMSE-020</label>
+    <requirementId>REQ-MMSE-020</requirementId>
+    <requirementDescription>System SHALL require authenticated access for every view or update action on MMSE data.</requirementDescription>
+    <componentType>ValidationRule</componentType>
+    <manifestType>ValidationRule</manifestType>
+    <sourceFolder>objects</sourceFolder>
+    <metadataComponent>ValidationRule_Authenticated_Access</metadataComponent>
+    <sourceMember>Authenticated_Access_Rule</sourceMember>
+    <validationRule>Authenticated_Access_Rule</validationRule>
+    <testCaseId>TC-02</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>

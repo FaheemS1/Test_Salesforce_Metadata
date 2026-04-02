@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_ValidationRule_ValidationRule_MMSE_Score_Range</fullName>
+    <label>REQ-MMSE-028</label>
+    <requirementId>REQ-MMSE-028</requirementId>
+    <requirementDescription>System SHALL validate that the total MMSE score remains between 0 and 30.</requirementDescription>
+    <componentType>ValidationRule</componentType>
+    <manifestType>ValidationRule</manifestType>
+    <sourceFolder>objects</sourceFolder>
+    <metadataComponent>ValidationRule_MMSE_Score_Range</metadataComponent>
+    <sourceMember>ValidationRule_MMSE_Score_Range</sourceMember>
+    <validationRule>ValidationRule_MMSE_Score_Range</validationRule>
+    <testCaseId>TC-03</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_CustomObject_CustomObject_MMSE_Assessment_c_2</fullName>
+    <label>REQ-MMSE-022</label>
+    <requirementId>REQ-MMSE-022</requirementId>
+    <requirementDescription>System SHALL allow clinicians to create an MMSE assessment for a patient using a unique patient identifier.</requirementDescription>
+    <componentType>CustomObject</componentType>
+    <manifestType>CustomObject</manifestType>
+    <sourceFolder>objects</sourceFolder>
+    <metadataComponent>CustomObject_MMSE_Assessment__c</metadataComponent>
+    <sourceMember>CustomObject_MMSE_Assessment__c</sourceMember>
+    <validationRule>ValidationRule_MMSE_Assessment_Unique_Identifier</validationRule>
+    <testCaseId>TC-01</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>

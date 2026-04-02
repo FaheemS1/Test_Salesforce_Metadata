@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TraceabilityMapping xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Traceability_ValidationRule_MMSE_Score_Decrease_Alert_Rule</fullName>
+    <label>REQ-MMSE-003</label>
+    <requirementId>REQ-MMSE-003</requirementId>
+    <requirementDescription>System SHALL trigger an alert if the MMSE total score decreases by 4 or more points.</requirementDescription>
+    <componentType>ValidationRule</componentType>
+    <manifestType>ValidationRule</manifestType>
+    <sourceFolder>objects</sourceFolder>
+    <metadataComponent>ValidationRule_MMSE_Score_Decrease_Alert__c</metadataComponent>
+    <sourceMember>MMSE_Score_Decrease_Alert_Rule</sourceMember>
+    <validationRule>MMSE_Score_Decrease_Alert_Rule</validationRule>
+    <testCaseId>TC-001</testCaseId>
+    <deploymentVersion>v1.0.0</deploymentVersion>
+    <verificationStatus>Pending</verificationStatus>
+    <validationStatus>Pending</validationStatus>
+</TraceabilityMapping>
