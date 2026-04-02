@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-008",
+  "requirementDescription": "System SHALL validate that the total MMSE score remains between 0 and 30.",
+  "metadataComponent": "ValidationRule_MMSE_Score_Range__c",
+  "componentType": "ValidationRule",
+  "manifestType": "ValidationRule",
+  "sourceFolder": "objects",
+  "sourceMember": "MMSE_Score_Range_Validation_Rule",
+  "validationRule": "MMSE_Score_Range_Validation_Rule",
+  "testCaseId": "TC-003",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-014",
+  "requirementDescription": "System SHALL validate that the total MMSE score remains between 0 and 30 and reject any submission with incomplete required score fields.",
+  "metadataComponent": "MMSE_Score__c",
+  "componentType": "CustomField",
+  "manifestType": "CustomField",
+  "sourceFolder": "objects",
+  "sourceMember": "MMSE_Score__c",
+  "validationRule": "MMSE_Score_Validation_Rule",
+  "testCaseId": "TC-03",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

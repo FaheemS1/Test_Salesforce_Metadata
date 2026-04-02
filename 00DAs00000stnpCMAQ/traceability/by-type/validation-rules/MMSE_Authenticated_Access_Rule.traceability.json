@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-020",
+  "requirementDescription": "System SHALL require authenticated access for every view or update action on MMSE data.",
+  "metadataComponent": "CustomValidationRule_MMSE_Authenticated_Access__c",
+  "componentType": "ValidationRule",
+  "manifestType": "ValidationRule",
+  "sourceFolder": "objects",
+  "sourceMember": "MMSE_Authenticated_Access_Rule",
+  "validationRule": "MMSE_Authenticated_Access_Rule",
+  "testCaseId": "TC-02",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

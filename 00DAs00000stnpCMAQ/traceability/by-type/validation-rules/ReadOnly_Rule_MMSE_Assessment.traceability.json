@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-004",
+  "requirementDescription": "System SHALL make every submitted MMSE assessment read-only immediately after submission.",
+  "metadataComponent": "ValidationRule_MMSE_Assessment_ReadOnly__c",
+  "componentType": "ValidationRule",
+  "manifestType": "ValidationRule",
+  "sourceFolder": "objects",
+  "sourceMember": "ReadOnly_Rule_MMSE_Assessment",
+  "validationRule": "ReadOnly_Rule_MMSE_Assessment",
+  "testCaseId": "TC-02",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

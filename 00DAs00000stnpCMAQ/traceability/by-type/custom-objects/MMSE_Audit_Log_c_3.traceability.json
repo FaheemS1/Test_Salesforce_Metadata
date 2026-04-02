@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-018",
+  "requirementDescription": "System SHALL capture an audit trail for every create, edit, and submit action of MMSE assessments.",
+  "metadataComponent": "MMSE_Audit_Log__c",
+  "componentType": "CustomObject",
+  "manifestType": "CustomObject",
+  "sourceFolder": "objects",
+  "sourceMember": "MMSE_Audit_Log__c",
+  "validationRule": "MMSE_Audit_Trail_Rule",
+  "testCaseId": "TC-07",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

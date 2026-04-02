@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-015",
+  "requirementDescription": "System SHALL preserve a complete historical record of every MMSE assessment for each patient.",
+  "metadataComponent": "MMSE_Historical_Record__c",
+  "componentType": "CustomObject",
+  "manifestType": "CustomObject",
+  "sourceFolder": "objects",
+  "sourceMember": "MMSE_Historical_Record__c",
+  "validationRule": "MMSE_Historical_Record_Rule",
+  "testCaseId": "TC-04",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

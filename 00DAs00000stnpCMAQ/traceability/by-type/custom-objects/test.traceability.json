@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-001",
+  "requirementDescription": "test",
+  "metadataComponent": "test",
+  "componentType": "CustomObject",
+  "manifestType": "CustomObject",
+  "sourceFolder": "objects",
+  "sourceMember": "test",
+  "validationRule": "test",
+  "testCaseId": "TC-01",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

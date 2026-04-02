@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-013",
+  "requirementDescription": "System SHALL restrict access to MMSE data to authorized clinical staff only through role-based access control and require authenticated access for every view or update action.",
+  "metadataComponent": "MMSE_Data_Access_Permission_Set",
+  "componentType": "PermissionSet",
+  "manifestType": "PermissionSet",
+  "sourceFolder": "permissionsets",
+  "sourceMember": "MMSE_Data_Access_Permission_Set",
+  "validationRule": "MMSE_Data_Access_Rule",
+  "testCaseId": "TC-03",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

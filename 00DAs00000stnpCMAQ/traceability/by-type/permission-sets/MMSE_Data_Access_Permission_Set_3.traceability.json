@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-019",
+  "requirementDescription": "System SHALL restrict access to MMSE data to authorized clinical staff only.",
+  "metadataComponent": "MMSE_Data_Access_Permission_Set",
+  "componentType": "PermissionSet",
+  "manifestType": "PermissionSet",
+  "sourceFolder": "permissionsets",
+  "sourceMember": "MMSE_Data_Access_Permission_Set",
+  "validationRule": "MMSE_Data_Access_Rule",
+  "testCaseId": "TC-08",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}

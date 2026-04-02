@@ -1,0 +1,15 @@
+{
+  "requirementId": "REQ-MMSE-007",
+  "requirementDescription": "System SHALL require authenticated access for every view or update action on MMSE data.",
+  "metadataComponent": "PermissionSet_Authenticated_Access",
+  "componentType": "PermissionSet",
+  "manifestType": "PermissionSet",
+  "sourceFolder": "permissionsets",
+  "sourceMember": "PermissionSet_Authenticated_Access",
+  "validationRule": "VR-001_Authenticated_Access",
+  "testCaseId": "TC-02",
+  "deploymentVersion": "v1.0.0",
+  "deploymentId": null,
+  "verificationStatus": "Pending",
+  "validationStatus": "Pending"
+}
