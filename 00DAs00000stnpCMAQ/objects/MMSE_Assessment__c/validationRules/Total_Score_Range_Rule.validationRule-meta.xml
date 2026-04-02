@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Generated MMSE traceability validation rule artifact for Total_Score_Range_Rule.</description>
+    <errorConditionFormula>false</errorConditionFormula>
+    <errorDisplayField>Name</errorDisplayField>
+    <errorMessage>Total Score Range Rule placeholder validation message.</errorMessage>
+</ValidationRule>
