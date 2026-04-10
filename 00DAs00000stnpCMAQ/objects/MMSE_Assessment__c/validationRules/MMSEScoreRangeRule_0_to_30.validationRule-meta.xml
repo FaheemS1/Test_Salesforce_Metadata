@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <active>true</active>
-    <description>Generated MMSE traceability validation rule artifact for MMSEScoreRangeRule_0_to_30.</description>
+    <description>Generated validation rule placeholder for MMSEScoreRangeRule_0_to_30.</description>
     <errorConditionFormula>false</errorConditionFormula>
     <errorDisplayField>Name</errorDisplayField>
-    <errorMessage>MMSEScoreRangeRule 0 to 30 placeholder validation message.</errorMessage>
+    <errorMessage>MMSEScoreRangeRule_0_to_30 placeholder validation message.</errorMessage>
 </ValidationRule>

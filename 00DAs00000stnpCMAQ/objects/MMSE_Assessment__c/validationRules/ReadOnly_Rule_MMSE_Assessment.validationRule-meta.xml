@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <active>true</active>
-    <description>Generated MMSE traceability validation rule artifact for ReadOnly_Rule_MMSE_Assessment.</description>
+    <description>Generated validation rule placeholder for ReadOnly_Rule_MMSE_Assessment.</description>
     <errorConditionFormula>false</errorConditionFormula>
     <errorDisplayField>Name</errorDisplayField>
-    <errorMessage>ReadOnly Rule MMSE Assessment placeholder validation message.</errorMessage>
+    <errorMessage>ReadOnly_Rule_MMSE_Assessment placeholder validation message.</errorMessage>
 </ValidationRule>

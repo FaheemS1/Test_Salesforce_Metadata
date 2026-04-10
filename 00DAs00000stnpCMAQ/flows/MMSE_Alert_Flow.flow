@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>64.0</apiVersion>
-    <interviewLabel>MMSE Alert Flow {!$Flow.CurrentDateTime}</interviewLabel>
-    <label>MMSE Alert Flow</label>
+    <interviewLabel>MMSE_Alert_Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>MMSE_Alert_Flow</label>
     <processType>Flow</processType>
     <status>Draft</status>
 </Flow>
