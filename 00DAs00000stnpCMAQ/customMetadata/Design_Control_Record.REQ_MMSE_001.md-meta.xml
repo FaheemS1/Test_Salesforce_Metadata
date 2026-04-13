@@ -9,19 +9,19 @@
     </values>
     <values>
         <field>Requirement_Description__c</field>
-        <value xsi:type="xsd:string">test</value>
+        <value xsi:type="xsd:string">System SHALL store the assessment date and time in ISO 8601 timestamp format.</value>
     </values>
     <values>
         <field>Metadata_Component__c</field>
-        <value xsi:type="xsd:string">test</value>
+        <value xsi:type="xsd:string">Patient_Assessment__c.Assessment_Date_Time_Format</value>
     </values>
     <values>
         <field>Component_Type__c</field>
-        <value xsi:type="xsd:string">CustomObject</value>
+        <value xsi:type="xsd:string">CustomField</value>
     </values>
     <values>
         <field>Validation_Rule__c</field>
-        <value xsi:type="xsd:string">test</value>
+        <value xsi:type="xsd:string">ISO8601Format</value>
     </values>
     <values>
         <field>Test_Case_ID__c</field>
