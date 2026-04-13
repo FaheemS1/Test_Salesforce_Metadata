@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Generated validation rule placeholder for Data_Access_Control_Rule.</description>
+    <errorConditionFormula>false</errorConditionFormula>
+    <errorDisplayField>Name</errorDisplayField>
+    <errorMessage>Data_Access_Control_Rule placeholder validation message.</errorMessage>
+</ValidationRule>
