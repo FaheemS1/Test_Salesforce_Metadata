@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSEAuditTrail__c</fullName>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <label>MMSE Audit Trail</label>
+    <nameField>
+        <label>MMSE Audit Trail Name</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>MMSE Audit Trails</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>
