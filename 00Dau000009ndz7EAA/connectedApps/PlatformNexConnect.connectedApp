@@ -8,7 +8,8 @@ http://localhost:5006/auth/salesforce/callback
 https://ivedha.my.salesforce.com/services/authcallback/
 https://login.salesforce.com/services/authcallback/
 https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback
-https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback</callbackUrl>
+https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
+https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback</callbackUrl>
         <consumerKey>3MVG9ecDCcZXF8nQZ4PtrDTFM2QJ377Bl.5yjL6ECrm8aRhLsOz57hzSJ8Dwiz7djSu026EJQ6CqG9so34ba6</consumerKey>
         <isAdminApproved>false</isAdminApproved>
         <isClientCredentialEnabled>false</isClientCredentialEnabled>
