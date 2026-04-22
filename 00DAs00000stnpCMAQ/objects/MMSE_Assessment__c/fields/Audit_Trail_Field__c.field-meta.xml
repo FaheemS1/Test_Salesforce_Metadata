@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Audit_Trail_Field__c</fullName>
+    <label>Audit Trail Field</label>
+    <type>Text</type>
+    <description>Audit trail field to capture user ID, timestamp, changed field, old value, and new value</description>
+</CustomField>
