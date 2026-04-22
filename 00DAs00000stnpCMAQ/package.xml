@@ -754,7 +754,6 @@
         <members>standard__EnvironmentHub</members>
         <members>standard__FlowsApp</members>
         <members>standard__LightningBolt</members>
-        <members>standard__LightningInstrumentation</members>
         <members>standard__LightningSales</members>
         <members>standard__LightningSalesConsole</members>
         <members>standard__LightningService</members>
@@ -854,9 +853,6 @@
         <members>Entitlement</members>
         <members>EntitlementContact</members>
         <members>EntityMilestone</members>
-        <members>EnvironmentHubInvitation</members>
-        <members>EnvironmentHubMember</members>
-        <members>EnvironmentHubMemberRel</members>
         <members>Event</members>
         <members>ExchangeUserMapping</members>
         <members>ExpressionFilter</members>
@@ -925,7 +921,6 @@
         <members>SocialPersona</members>
         <members>SocialPost</members>
         <members>Solution</members>
-        <members>SsoUserMapping</members>
         <members>StreamActivityAccess</members>
         <members>StreamingChannel</members>
         <members>TableauHostMapping</members>
@@ -1149,7 +1144,6 @@
         <members>MHolt</members>
         <members>sfFma</members>
         <members>sfLma</members>
-        <members>sf_com_apps</members>
         <members>sfcma</members>
         <name>InstalledPackage</name>
     </types>
@@ -1195,9 +1189,6 @@
         <members>EmailMessage-Email Message Layout</members>
         <members>Entitlement-Entitlement Layout</members>
         <members>EntityMilestone-Object Milestone Layout</members>
-        <members>EnvironmentHubInvitation-Hub Invitation Layout</members>
-        <members>EnvironmentHubMember-Hub Member Layout</members>
-        <members>EnvironmentHubMemberRel-Environment Hub Member Relationship Layout</members>
         <members>Event-Event Layout</members>
         <members>FeedItem-Feed Item Layout</members>
         <members>Global-Global Layout</members>
@@ -1228,7 +1219,6 @@
         <members>SocialPersona-Social Persona Layout</members>
         <members>SocialPost-Social Post Layout</members>
         <members>Solution-Solution Layout</members>
-        <members>SsoUserMapping-Single Sign-On User Mapping Layout</members>
         <members>Task-Task Layout</members>
         <members>User-User Layout</members>
         <members>UserAlt-User Profile Layout</members>
@@ -1579,7 +1569,6 @@
         <members>Contact</members>
         <members>ContentDocument</members>
         <members>Contract</members>
-        <members>EnvironmentHubMember</members>
         <members>Event</members>
         <members>Incident</members>
         <members>KPIapp__Error_Log__c</members>
