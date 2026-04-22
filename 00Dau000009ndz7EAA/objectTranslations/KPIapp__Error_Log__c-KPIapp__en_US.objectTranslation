@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Error Log</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Error Logs</value>
+    </caseValues>
+    <fields>
+        <label><!-- Dump --></label>
+        <name>KPIapp__Dump__c</name>
+    </fields>
+    <fields>
+        <label><!-- Location --></label>
+        <name>KPIapp__Location__c</name>
+    </fields>
+    <fields>
+        <label><!-- Message --></label>
+        <name>KPIapp__Message__c</name>
+    </fields>
+    <fields>
+        <label><!-- Type --></label>
+        <name>KPIapp__Type__c</name>
+    </fields>
+    <startsWith>Vowel</startsWith>
+</CustomObjectTranslation>
