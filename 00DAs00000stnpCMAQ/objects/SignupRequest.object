@@ -48,6 +48,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>IsTso</fullName>
+        <trackHistory>true</trackHistory>
+    </fields>
+    <fields>
         <fullName>LastName</fullName>
         <trackHistory>false</trackHistory>
     </fields>

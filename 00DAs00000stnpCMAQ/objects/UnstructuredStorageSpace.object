@@ -157,5 +157,5 @@
     <fields>
         <fullName>StorageTierType</fullName>
     </fields>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>Read</sharingModel>
 </CustomObject>
