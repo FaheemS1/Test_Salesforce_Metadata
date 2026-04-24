@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Partner Settings</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Partner Settings</value>
+    </caseValues>
+    <fields>
+        <label><!-- Announcement Banner Url --></label>
+        <name>KPIapp__Announcement_Banner_Url__c</name>
+    </fields>
+    <fields>
+        <label><!-- Connected App Id --></label>
+        <name>KPIapp__Connected_App_Id__c</name>
+    </fields>
+    <fields>
+        <label><!-- Connected App Secret --></label>
+        <name>KPIapp__Connected_App_Secret__c</name>
+    </fields>
+    <fields>
+        <label><!-- Integration Id --></label>
+        <name>KPIapp__Integration_Id__c</name>
+    </fields>
+    <fields>
+        <label><!-- Partner Community Url --></label>
+        <name>KPIapp__Partner_Community_Url__c</name>
+    </fields>
+    <fields>
+        <label><!-- Publisher Org Domain --></label>
+        <name>KPIapp__Publisher_Org_Domain__c</name>
+    </fields>
+    <fields>
+        <label><!-- Use Instance Url --></label>
+        <name>KPIapp__Use_Instance_Url__c</name>
+    </fields>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
