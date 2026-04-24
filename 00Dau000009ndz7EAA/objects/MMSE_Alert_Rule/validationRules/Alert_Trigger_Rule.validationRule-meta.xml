@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Alert Trigger Rule</description>
+    <errorConditionFormula>New_Score__c < Previous_Score__c - 4</errorConditionFormula>
+    <errorDisplayField>Score__c</errorDisplayField>
+    <errorMessage>Alert triggered: New score is 4 or more points lower than the previous score</errorMessage>
+</ValidationRule>
