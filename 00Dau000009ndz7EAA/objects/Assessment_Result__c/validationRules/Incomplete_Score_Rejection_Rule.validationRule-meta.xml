@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assessment_Result__c.Incomplete_Score_Rejection_Rule</fullName>
+    <active>true</active>
+    <description>Validation rule to reject submissions with incomplete required score fields</description>
+    <errorConditionFormula>ISBLANK(Required_Score_Field__c)</errorConditionFormula>
+    <errorDisplayField>Required_Score_Field__c</errorDisplayField>
+    <errorMessage>Submission rejected due to incomplete required score fields</errorMessage>
+</ValidationRule>

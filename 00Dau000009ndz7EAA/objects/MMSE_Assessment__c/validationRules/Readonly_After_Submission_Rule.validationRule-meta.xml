@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validation rule to make MMSE assessments read-only after submission</description>
+    <errorConditionFormula>Submitted__c = true</errorConditionFormula>
+    <errorDisplayField>Submitted__c</errorDisplayField>
+    <errorMessage>MMSE assessments cannot be modified after submission</errorMessage>
+</ValidationRule>
