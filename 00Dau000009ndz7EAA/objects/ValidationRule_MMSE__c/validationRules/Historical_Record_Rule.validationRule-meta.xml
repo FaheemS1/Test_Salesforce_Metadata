@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validation rule to ensure preservation of historical records</description>
+    <errorConditionFormula>ISBLANK(Patient_History__c)</errorConditionFormula>
+    <errorDisplayField>Historical_Record_Error__c</errorDisplayField>
+    <errorMessage>Historical record preservation required</errorMessage>
+</ValidationRule>
