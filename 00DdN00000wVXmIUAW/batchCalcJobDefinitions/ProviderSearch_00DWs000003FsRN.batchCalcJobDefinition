@@ -10991,7 +10991,7 @@
         <storageType>sObject</storageType>
         <targetObjectName>CareProviderSearchableField</targetObjectName>
         <writebackSequence>1</writebackSequence>
-        <writebackUser>005dN00000AcW4MQAV</writebackUser>
+        <writebackUser>005dN00000B2vOsQAJ</writebackUser>
     </writebacks>
     <writebacks>
         <canWrtbckToNonEditableFields>false</canWrtbckToNonEditableFields>
@@ -11054,6 +11054,6 @@
         <storageType>sObject</storageType>
         <targetObjectName>ProviderSearchSyncLog</targetObjectName>
         <writebackSequence>2</writebackSequence>
-        <writebackUser>005dN00000AcW4MQAV</writebackUser>
+        <writebackUser>005dN00000B2vOsQAJ</writebackUser>
     </writebacks>
 </BatchCalcJobDefinition>

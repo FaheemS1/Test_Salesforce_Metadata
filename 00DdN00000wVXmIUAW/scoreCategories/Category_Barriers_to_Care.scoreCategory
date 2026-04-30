@@ -5,7 +5,7 @@
     <developerName>Category_Barriers_to_Care</developerName>
     <iconUrl>https://healthicons.org/icons/svg/filled/symbols/health.svg</iconUrl>
     <masterLabel>Barriers to Care</masterLabel>
-    <parentCategoryId>0gzdN0000005YPI</parentCategoryId>
+    <parentCategoryId>0gzdN0000005kdM</parentCategoryId>
     <scoreCategoryCalcInsights>
         <insightDateFieldName xsi:nil="true"/>
         <insightName>Care_Barrier_Score__cio</insightName>

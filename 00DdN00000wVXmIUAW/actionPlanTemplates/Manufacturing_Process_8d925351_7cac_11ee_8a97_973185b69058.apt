@@ -3,36 +3,36 @@
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
-            <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgthQAD</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYTQA5</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>2</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>RecordAction</itemEntityType>
-        <name>Manufacturing Complete</name>
-        <uniqueName>Manufacturing_Complete_a77b7876_7cac_11ee_8a97_a7751370f3c3</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYTQA5</valueLiteral>
+            <valueLiteral>0gddN00000D9epyQAB</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgtjQAD</valueLiteral>
+            <valueLiteral>300dN00000NBlx9QAD</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>1</displayOrder>
         <isRequired>false</isRequired>
         <itemEntityType>RecordAction</itemEntityType>
         <name>Manufacturing Started</name>
         <uniqueName>Manufacturing_Started_9ed607c4_7cac_11ee_8a97_57f269144f47</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000NBlx7QAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000D9epyQAB</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>2</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Manufacturing Complete</name>
+        <uniqueName>Manufacturing_Complete_a77b7876_7cac_11ee_8a97_a7751370f3c3</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanType>Retail</actionPlanType>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>

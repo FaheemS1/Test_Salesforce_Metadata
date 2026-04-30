@@ -4,12 +4,29 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgtgQAD</valueLiteral>
+            <valueLiteral>300dN00000NBlwyQAD</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
+            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>3</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Pre-apheresis medical preparation</name>
+        <uniqueName>Pre_apheresis_medical_preparation_33261391_1b24_11ee_86c1_b3780a5c7fdd</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000NBlx6QAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>1</displayOrder>
         <isRequired>false</isRequired>
@@ -21,35 +38,18 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgtVQAT</valueLiteral>
+            <valueLiteral>300dN00000NBlwvQAD</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
+            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>2</displayOrder>
         <isRequired>false</isRequired>
         <itemEntityType>RecordAction</itemEntityType>
         <name>Upload Serology Reports</name>
         <uniqueName>Upload_Serology_Reports_2935d3ff_1b24_11ee_86c1_15b395ec359b</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgtYQAT</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>3</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>RecordAction</itemEntityType>
-        <name>Pre-apheresis medical preparation</name>
-        <uniqueName>Pre_apheresis_medical_preparation_33261391_1b24_11ee_86c1_b3780a5c7fdd</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanType>Retail</actionPlanType>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>

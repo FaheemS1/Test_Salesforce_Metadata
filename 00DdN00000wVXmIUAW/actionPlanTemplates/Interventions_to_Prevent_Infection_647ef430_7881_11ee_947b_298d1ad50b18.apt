@@ -4,6 +4,42 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
+            <valueLiteral>Cleaning the Wound</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>High</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 1</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Description</name>
+            <valueLiteral>Thoroughly clean the wound and surrounding skin with mild soap and water to remove dirt, debris, and bacteria. Use a gentle stream of water or a saline solution to irrigate the wound and ensure that no foreign particles remain.</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>false</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 1 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <isRequired>true</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Cleaning the Wound</name>
+        <uniqueName>Cleaning_the_Wound_8b593e9d_7881_11ee_947b_23876cb7f48f</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
             <valueLiteral>Disinfectant the Wound Area</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
@@ -71,42 +107,6 @@
         <itemEntityType>Task</itemEntityType>
         <name>Appropriate Wound Dressing</name>
         <uniqueName>Appropriate_Wound_Dressing_e4076c2b_7881_11ee_947b_7bb5bf938959</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
-            <valueLiteral>Cleaning the Wound</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>High</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 1</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Description</name>
-            <valueLiteral>Thoroughly clean the wound and surrounding skin with mild soap and water to remove dirt, debris, and bacteria. Use a gentle stream of water or a saline solution to irrigate the wound and ensure that no foreign particles remain.</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>false</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 1 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <isRequired>true</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Cleaning the Wound</name>
-        <uniqueName>Cleaning_the_Wound_8b593e9d_7881_11ee_947b_23876cb7f48f</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanTemplateItemDependencies>
         <creationType>OnPreviousItemCompleted</creationType>

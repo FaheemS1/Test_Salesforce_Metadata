@@ -9,7 +9,7 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>AssessmentTask</itemEntityType>
             <name>AssessmentTaskDefinitionId</name>
-            <valueLiteral>0Z4dN0000009x45SAA</valueLiteral>
+            <valueLiteral>0Z4dN000000ASxVSAW</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>1</displayOrder>
         <isRequired>true</isRequired>

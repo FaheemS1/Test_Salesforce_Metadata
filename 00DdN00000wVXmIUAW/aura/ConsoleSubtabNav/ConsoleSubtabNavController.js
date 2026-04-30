@@ -2,7 +2,7 @@
     openTab : function(component, event, helper) {
         var workspaceAPI = component.find("workspace");
         workspaceAPI.openTab({
-            url: '#/sObject/001dN00000qT9FaIAC/view',
+            url: '#/sObject/001dN00000rpxjLIAC/view',
             focus: true
         });
     },
@@ -10,20 +10,20 @@
         var workspaceAPI = component.find("workspace");
         console.log("workspaceID@@"+workspaceAPI); 
         workspaceAPI.openTab({
-            //lightning/app/c__Care_CoordinationApp/r/Account/001dN00000qSybEIAF/view
+            //lightning/app/c__Care_CoordinationApp/r/Account/001dN00000rpxh3IAF/view
             pageReference: {
                 type: 'standard__recordPage',
             	attributes: {
                 	objectApiName: 'Account',
                 	actionName: 'view',
-                	recordId: '001dN00000qSybEIAF'
+                	recordId: '001dN00000rpxh3IAF'
             	},
             	state: {
                 	filterName: ""
             	}
                 //type: 'standard__webPage',
             	//attributes: {
-                //	url: '/lightning/r/Account/001dN00000qSybEIAF/view'
+                //	url: '/lightning/r/Account/001dN00000rpxh3IAF/view'
             	//}
             },
             focus: true
@@ -49,7 +49,7 @@
                 
             	workspaceAPI.openSubtab ({
                     parentTabId: 'ctab1',
-                    recordId : 'CareGdN000000CDcb1UptwPIAF',
+                    recordId : 'CareGdN000000Cg9x1UptwPIAF',
                     focus: true
                 }).then(function(response) {
                     workspaceAPI.openSubtab ({

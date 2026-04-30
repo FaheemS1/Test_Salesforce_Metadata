@@ -30,20 +30,20 @@
         cmp.find("navService").navigate({ 
             type: "standard__webPage", 
             attributes: { 
-                url: 'https://medtech1.my.salesforce.com/flow/Mark_Product_for_Order?ProductId=01tdN000007gY4mIAI&&LocationId=131dN0000013rSTIAC'
+                url: 'https://medtech1.my.salesforce.com/flow/Mark_Product_for_Order?ProductId=01tdN000007y3XAIAI&&LocationId=131dN0000017IW9IAC'
             } 
         });
         var urlEvent = $A.get("e.force:navigateToURL");
         urlEvent.setParams({
-            "url": "/flow/Mark_Product_for_Order?ProductId=01tdN000007gY4mIAI&&LocationId=131dN0000013rSTIAC"
+            "url": "/flow/Mark_Product_for_Order?ProductId=01tdN000007y3XAIAI&&LocationId=131dN0000017IW9IAC"
         });
         urlEvent.fire();*/
         var urlEvent = $A.get("e.force:navigateToURL");
         urlEvent.setParams({
-            "url": "/flow/Mark_Product_for_Order?ProductId=01tdN000007gY4mIAI&&LocationId=131dN0000013rSTIAC"
+            "url": "/flow/Mark_Product_for_Order?ProductId=01tdN000007y3XAIAI&&LocationId=131dN0000017IW9IAC"
         });
         //urlEvent.fire();
-        location.replace("/flow/Mark_Product_for_Order?ProductId=01tdN000007gY4mIAI&&LocationId=131dN0000013rSTIAC&retURL="+cmp.get("v.VisitId"))
+        location.replace("/flow/Mark_Product_for_Order?ProductId=01tdN000007y3XAIAI&&LocationId=131dN0000017IW9IAC&retURL="+cmp.get("v.VisitId"))
     },
     
     handleInvokeFlow : function(component, event, helper) {

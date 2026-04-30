@@ -10,7 +10,7 @@ https://login.salesforce.com/services/authcallback/
 https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback</callbackUrl>
-        <consumerKey>3MVG9GBhY6wQjl2s.NQN4T7D4wLsevwD8tu3fIftIWr9qotKAOsdIdxK9gTVQcF3cLQxd4BZH1qTfxrBb0vD1</consumerKey>
+        <consumerKey>3MVG9GBhY6wQjl2u7y78GDIRE.RNoQVALlsdn3DzKTHn2lu7zzQk12B4KdWCy3k1o5a6bSqhGNcq0jfINlAvO</consumerKey>
         <isAdminApproved>false</isAdminApproved>
         <isClientCredentialEnabled>false</isClientCredentialEnabled>
         <isCodeCredentialEnabled>false</isCodeCredentialEnabled>

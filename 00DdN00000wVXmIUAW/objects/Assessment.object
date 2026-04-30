@@ -238,9 +238,7 @@
     </fields>
     <fields>
         <fullName>Type</fullName>
-        <businessOwnerUser>chamil.madusanka-jthj@force.com</businessOwnerUser>
         <businessStatus>Active</businessStatus>
-        <securityClassification>Public</securityClassification>
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
