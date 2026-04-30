@@ -301,7 +301,7 @@
         <collection>false</collection>
         <dataType>Text</dataType>
         <input>true</input>
-        <lookupName>NeedAssessmentRuleGroupPlanConditions</lookupName>
+        <lookupName>NeedAssessmentRuleIndividualPlanConditions</lookupName>
         <lookupType>DecisionMatrix</lookupType>
         <name>City</name>
         <output>false</output>
@@ -372,7 +372,7 @@
         <collection>false</collection>
         <dataType>Text</dataType>
         <input>true</input>
-        <lookupName>NeedAssessmentRuleIndividualPlanConditions</lookupName>
+        <lookupName>NeedAssessmentRuleGroupPlanConditions</lookupName>
         <lookupType>DecisionMatrix</lookupType>
         <name>PlanName</name>
         <output>false</output>
@@ -393,7 +393,7 @@
         <collection>false</collection>
         <dataType>Text</dataType>
         <input>true</input>
-        <lookupName>NeedAssessmentRuleIndividualPlanConditions</lookupName>
+        <lookupName>NeedAssessmentRuleGroupPlanConditions</lookupName>
         <lookupType>DecisionMatrix</lookupType>
         <name>RequestType</name>
         <output>false</output>
@@ -423,7 +423,7 @@
         <collection>false</collection>
         <dataType>Text</dataType>
         <input>true</input>
-        <lookupName>NeedAssessmentRuleGroupPlanConditions</lookupName>
+        <lookupName>NeedAssessmentRuleIndividualPlanConditions</lookupName>
         <lookupType>DecisionMatrix</lookupType>
         <name>State</name>
         <output>false</output>

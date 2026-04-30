@@ -501,7 +501,7 @@
                 <name>LookUpId</name>
                 <output>false</output>
                 <type>Literal</type>
-                <value>0lDdN000000H3jCUAS</value>
+                <value>0lDdN000000GdaEUAS</value>
             </parameters>
         </customElement>
         <description>Attribute-Based Price</description>
@@ -620,7 +620,7 @@
                 <name>LookUpId</name>
                 <output>false</output>
                 <type>Literal</type>
-                <value>0lDdN000000H3j9UAC</value>
+                <value>0lDdN000000GdaBUAS</value>
             </parameters>
         </customElement>
         <description>List Price</description>

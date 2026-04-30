@@ -3,36 +3,36 @@
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
-            <name>FlowDefinition</name>
-            <valueLiteral>300dN00000NBlxFQAT</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>2</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>RecordAction</itemEntityType>
-        <name>Record Apheresis Collection</name>
-        <uniqueName>Record_Apheresis_Collection_670d8169_7c9a_11ee_a884_c7e9bb7833c1</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
+            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>FlowDefinition</name>
-            <valueLiteral>300dN00000NBlwzQAD</valueLiteral>
+            <valueLiteral>300dN00000MHgtZQAT</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>1</displayOrder>
         <isRequired>false</isRequired>
         <itemEntityType>RecordAction</itemEntityType>
         <name>Collection of peripheral blood stem cells</name>
         <uniqueName>Collection_of_peripheral_blood_stem_cells_326101b0_7c9a_11ee_a884_a3f955288289</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000MHgtpQAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>2</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Record Apheresis Collection</name>
+        <uniqueName>Record_Apheresis_Collection_670d8169_7c9a_11ee_a884_c7e9bb7833c1</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanType>Retail</actionPlanType>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>

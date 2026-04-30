@@ -12,6 +12,20 @@
     <omniDataTransformItem>
         <disabled>false</disabled>
         <filterGroup>0.0</filterGroup>
+        <globalKey>emailExtractRaptorCustom7697</globalKey>
+        <inputFieldName>Case:ContactEmail</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>emailExtractRaptor</name>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>Case:emailId</outputFieldName>
+        <outputObjectName>json</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
         <filterOperator>=</filterOperator>
         <filterValue>CaseId</filterValue>
         <globalKey>emailExtractRaptorCustom3056</globalKey>
@@ -22,20 +36,6 @@
         <name>emailExtractRaptor</name>
         <outputCreationSequence>0.0</outputCreationSequence>
         <outputFieldName>Case</outputFieldName>
-        <outputObjectName>json</outputObjectName>
-        <requiredForUpsert>false</requiredForUpsert>
-        <upsertKey>false</upsertKey>
-    </omniDataTransformItem>
-    <omniDataTransformItem>
-        <disabled>false</disabled>
-        <filterGroup>0.0</filterGroup>
-        <globalKey>emailExtractRaptorCustom7697</globalKey>
-        <inputFieldName>Case:ContactEmail</inputFieldName>
-        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
-        <linkedObjectSequence>0.0</linkedObjectSequence>
-        <name>emailExtractRaptor</name>
-        <outputCreationSequence>1.0</outputCreationSequence>
-        <outputFieldName>Case:emailId</outputFieldName>
         <outputObjectName>json</outputObjectName>
         <requiredForUpsert>false</requiredForUpsert>
         <upsertKey>false</upsertKey>

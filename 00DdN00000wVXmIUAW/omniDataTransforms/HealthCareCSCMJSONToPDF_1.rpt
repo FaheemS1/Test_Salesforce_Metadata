@@ -69,20 +69,6 @@
     <omniDataTransformItem>
         <disabled>false</disabled>
         <filterGroup>0.0</filterGroup>
-        <globalKey>HealthCareCSCMJSONToPDFCustom3541</globalKey>
-        <inputFieldName>WarningSigns</inputFieldName>
-        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
-        <linkedObjectSequence>0.0</linkedObjectSequence>
-        <name>HealthCareCSCMJSONToPDF</name>
-        <outputCreationSequence>1.0</outputCreationSequence>
-        <outputFieldName>warningSign</outputFieldName>
-        <outputObjectName>json</outputObjectName>
-        <requiredForUpsert>false</requiredForUpsert>
-        <upsertKey>false</upsertKey>
-    </omniDataTransformItem>
-    <omniDataTransformItem>
-        <disabled>false</disabled>
-        <filterGroup>0.0</filterGroup>
         <globalKey>HealthCareCSCMJSONToPDFCustom1030</globalKey>
         <inputFieldName>CopingStrategies</inputFieldName>
         <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
@@ -90,6 +76,20 @@
         <name>HealthCareCSCMJSONToPDF</name>
         <outputCreationSequence>1.0</outputCreationSequence>
         <outputFieldName>copingStrategies</outputFieldName>
+        <outputObjectName>json</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>HealthCareCSCMJSONToPDFCustom3541</globalKey>
+        <inputFieldName>WarningSigns</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>HealthCareCSCMJSONToPDF</name>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>warningSign</outputFieldName>
         <outputObjectName>json</outputObjectName>
         <requiredForUpsert>false</requiredForUpsert>
         <upsertKey>false</upsertKey>

@@ -4,110 +4,43 @@
         <bulkEnabled>true</bulkEnabled>
         <bypassTriggers>true</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Adds geocodes for Address</description>
-        <developerName>Lead_Geo_Clean_Rule_for_Address</developerName>
+        <description>Adds geocodes for Mailing Address</description>
+        <developerName>Contact_Geo_Clean_Rule_for_Mailing_Address</developerName>
         <fieldMappings>
-            <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Lead_Geo_Clean_Rule_for_AddressInputMapping</developerName>
+            <SObjectType>Contact</SObjectType>
+            <developerName>Contact_Geo_Clean_Rule_for_Mailing_AddressOutputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>Lead</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>AddressLine1</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>Lead</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>City</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>Lead</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>PostalCode</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>Lead</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>State</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>Lead</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Country</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <masterLabel>LeadInputMapping</masterLabel>
-        </fieldMappings>
-        <fieldMappings>
-            <SObjectType>Lead</SObjectType>
-            <developerName>Lead_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>Lead</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>GeoAccuracyNum</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>GeocodeAccuracy</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Lead</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Latitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Latitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Lead</SObjectType>
+                <SObjectType>Contact</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Longitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
-                <fieldName>Longitude</fieldName>
+                <fieldName>MailingLongitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>LeadOutputMapping</masterLabel>
+            <fieldMappingRows>
+                <SObjectType>Contact</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>GeoAccuracyNum</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>MailingGeocodeAccuracy</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>Contact</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Latitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>MailingLatitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>ContactOutputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Lead Address</masterLabel>
-        <matchRule>DatacloudAddressMatchRule</matchRule>
-        <sourceSobjectType>DatacloudAddress</sourceSobjectType>
-        <status>Inactive</status>
-        <targetSobjectType>Lead</targetSobjectType>
-    </cleanRules>
-    <cleanRules>
-        <bulkEnabled>true</bulkEnabled>
-        <bypassTriggers>true</bypassTriggers>
-        <bypassWorkflow>true</bypassWorkflow>
-        <description>Adds geocodes for Mailing Address</description>
-        <developerName>Contact_Geo_Clean_Rule_for_Mailing_Address</developerName>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
             <developerName>Contact_Geo_Clean_Rule_for_Mailing_AddressInputMapping</developerName>
@@ -163,41 +96,6 @@
             </fieldMappingRows>
             <masterLabel>ContactInputMapping</masterLabel>
         </fieldMappings>
-        <fieldMappings>
-            <SObjectType>Contact</SObjectType>
-            <developerName>Contact_Geo_Clean_Rule_for_Mailing_AddressOutputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>Contact</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Longitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>MailingLongitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Contact</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>GeoAccuracyNum</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>MailingGeocodeAccuracy</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Contact</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Latitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>MailingLatitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <masterLabel>ContactOutputMapping</masterLabel>
-        </fieldMappings>
         <masterLabel>Geocodes for Contact Mailing Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
@@ -206,25 +104,15 @@
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
-        <bypassTriggers>false</bypassTriggers>
+        <bypassTriggers>true</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Resource Absence</description>
-        <developerName>ResourceAbsence_Geo_Clean_Rule_for_Address</developerName>
+        <description>Adds geocodes for Address</description>
+        <developerName>Lead_Geo_Clean_Rule_for_Address</developerName>
         <fieldMappings>
-            <SObjectType>ResourceAbsence</SObjectType>
-            <developerName>ResourceAbsence_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <SObjectType>Lead</SObjectType>
+            <developerName>Lead_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>ResourceAbsence</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Longitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Longitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>ResourceAbsence</SObjectType>
+                <SObjectType>Lead</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>GeoAccuracyNum</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -234,7 +122,7 @@
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>ResourceAbsence</SObjectType>
+                <SObjectType>Lead</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Latitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -243,16 +131,26 @@
                 <fieldName>Latitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ResourceAbsenceGeoOutputMapping</masterLabel>
+            <fieldMappingRows>
+                <SObjectType>Lead</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Longitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Longitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>LeadOutputMapping</masterLabel>
         </fieldMappings>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for Resource Absence AddressInputMapping</developerName>
+            <developerName>Lead_Geo_Clean_Rule_for_AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
+                    <dataServiceObjectName>Lead</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -262,7 +160,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
+                    <dataServiceObjectName>Lead</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -272,7 +170,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
+                    <dataServiceObjectName>Lead</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -282,7 +180,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
+                    <dataServiceObjectName>Lead</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>State</fieldName>
@@ -292,34 +190,34 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
+                    <dataServiceObjectName>Lead</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ResourceAbsenceGeoInputMapping</masterLabel>
+            <masterLabel>LeadInputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Resource Absence Address</masterLabel>
+        <masterLabel>Geocodes for Lead Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
-        <status>Active</status>
-        <targetSobjectType>ResourceAbsence</targetSobjectType>
+        <status>Inactive</status>
+        <targetSobjectType>Lead</targetSobjectType>
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
-        <bypassTriggers>false</bypassTriggers>
+        <bypassTriggers>true</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Service Territory</description>
-        <developerName>ServiceTerritory_Geo_Clean_Rule_for_Address</developerName>
+        <description>Adds geocodes for Shipping Address</description>
+        <developerName>Account_Geo_Clean_Rule_for_Shipping_Address</developerName>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for Service Territory AddressInputMapping</developerName>
+            <developerName>Account_Geo_Clean_Rule_for_Shipping_AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
+                    <dataServiceField>ShippingStreet</dataServiceField>
+                    <dataServiceObjectName>Account</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -328,8 +226,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
+                    <dataServiceField>ShippingCity</dataServiceField>
+                    <dataServiceObjectName>Account</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -338,8 +236,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
+                    <dataServiceField>ShippingPostalCode</dataServiceField>
+                    <dataServiceObjectName>Account</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -348,8 +246,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
+                    <dataServiceField>ShippingState</dataServiceField>
+                    <dataServiceObjectName>Account</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>State</fieldName>
@@ -358,55 +256,55 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
+                    <dataServiceField>ShippingCountry</dataServiceField>
+                    <dataServiceObjectName>Account</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ServiceTerritoryGeoInputMapping</masterLabel>
+            <masterLabel>AccountShippingInputMapping</masterLabel>
         </fieldMappings>
         <fieldMappings>
-            <SObjectType>ServiceTerritory</SObjectType>
-            <developerName>ServiceTerritory_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <SObjectType>Account</SObjectType>
+            <developerName>Account_Geo_Clean_Rule_for_Shipping_AddressOutputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>ServiceTerritory</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>GeoAccuracyNum</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>GeocodeAccuracy</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>ServiceTerritory</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Latitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Latitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>ServiceTerritory</SObjectType>
+                <SObjectType>Account</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Longitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
-                <fieldName>Longitude</fieldName>
+                <fieldName>ShippingLongitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ServiceTerritoryGeoOutputMapping</masterLabel>
+            <fieldMappingRows>
+                <SObjectType>Account</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>GeoAccuracyNum</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>ShippingGeocodeAccuracy</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>Account</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Latitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>ShippingLatitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>AccountShippingOutputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Service Territory Address</masterLabel>
+        <masterLabel>Geocodes for Account Shipping Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
-        <status>Active</status>
-        <targetSobjectType>ServiceTerritory</targetSobjectType>
+        <status>Inactive</status>
+        <targetSobjectType>Account</targetSobjectType>
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
@@ -514,16 +412,16 @@
         <bulkEnabled>true</bulkEnabled>
         <bypassTriggers>false</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Work Order Line Item</description>
-        <developerName>WorkOrderLineItem_Geo_Clean_Rule_for_Address</developerName>
+        <description>Integrates geocodes with the Address field on Service Territory Member</description>
+        <developerName>ServiceTerritoryMember_Geo_Clean_Rule_for_Address</developerName>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for Work Order Line Item AddressInputMapping</developerName>
+            <developerName>Geocodes for Service Territory Member AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -533,7 +431,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -543,7 +441,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -553,7 +451,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>State</fieldName>
@@ -563,19 +461,19 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>WorkOrderLineItemGeoInputMapping</masterLabel>
+            <masterLabel>ServiceTerritoryMemberGeoInputMapping</masterLabel>
         </fieldMappings>
         <fieldMappings>
-            <SObjectType>WorkOrderLineItem</SObjectType>
-            <developerName>WorkOrderLineItem_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <SObjectType>ServiceTerritoryMember</SObjectType>
+            <developerName>ServiceTerritoryMember_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>WorkOrderLineItem</SObjectType>
+                <SObjectType>ServiceTerritoryMember</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>GeoAccuracyNum</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -585,7 +483,7 @@
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>WorkOrderLineItem</SObjectType>
+                <SObjectType>ServiceTerritoryMember</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Latitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -595,7 +493,7 @@
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>WorkOrderLineItem</SObjectType>
+                <SObjectType>ServiceTerritoryMember</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Longitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -604,115 +502,13 @@
                 <fieldName>Longitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>WorkOrderLineItemGeoOutputMapping</masterLabel>
+            <masterLabel>ServiceTerritoryMemberGeoOutputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Work Order Line Item Address</masterLabel>
+        <masterLabel>Geocodes for Service Territory Member Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
         <status>Active</status>
-        <targetSobjectType>WorkOrderLineItem</targetSobjectType>
-    </cleanRules>
-    <cleanRules>
-        <bulkEnabled>true</bulkEnabled>
-        <bypassTriggers>false</bypassTriggers>
-        <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Address</description>
-        <developerName>Address_Geo_Clean_Rule_for_Address</developerName>
-        <fieldMappings>
-            <SObjectType>Address</SObjectType>
-            <developerName>Address_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>Address</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>GeoAccuracyNum</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>GeocodeAccuracy</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Address</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Latitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Latitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>Address</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Longitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Longitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <masterLabel>AddressGeoOutputMapping</masterLabel>
-        </fieldMappings>
-        <fieldMappings>
-            <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for the Address field of AddressInputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>Address</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>AddressLine1</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>Address</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>City</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>Address</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>PostalCode</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>Address</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>State</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>Address</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Country</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <masterLabel>AddressGeoInputMapping</masterLabel>
-        </fieldMappings>
-        <masterLabel>Geocodes for the Address field of Address</masterLabel>
-        <matchRule>DatacloudAddressMatchRule</matchRule>
-        <sourceSobjectType>DatacloudAddress</sourceSobjectType>
-        <status>Active</status>
-        <targetSobjectType>Address</targetSobjectType>
+        <targetSobjectType>ServiceTerritoryMember</targetSobjectType>
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
@@ -820,16 +616,16 @@
         <bulkEnabled>true</bulkEnabled>
         <bypassTriggers>false</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Service Territory Member</description>
-        <developerName>ServiceTerritoryMember_Geo_Clean_Rule_for_Address</developerName>
+        <description>Integrates geocodes with the Address field on Service Territory</description>
+        <developerName>ServiceTerritory_Geo_Clean_Rule_for_Address</developerName>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for Service Territory Member AddressInputMapping</developerName>
+            <developerName>Geocodes for Service Territory AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -839,7 +635,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -849,7 +645,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -859,7 +655,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>State</fieldName>
@@ -869,19 +665,19 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>ServiceTerritoryMember</dataServiceObjectName>
+                    <dataServiceObjectName>ServiceTerritory</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ServiceTerritoryMemberGeoInputMapping</masterLabel>
+            <masterLabel>ServiceTerritoryGeoInputMapping</masterLabel>
         </fieldMappings>
         <fieldMappings>
-            <SObjectType>ServiceTerritoryMember</SObjectType>
-            <developerName>ServiceTerritoryMember_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <SObjectType>ServiceTerritory</SObjectType>
+            <developerName>ServiceTerritory_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>ServiceTerritoryMember</SObjectType>
+                <SObjectType>ServiceTerritory</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>GeoAccuracyNum</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -891,7 +687,7 @@
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>ServiceTerritoryMember</SObjectType>
+                <SObjectType>ServiceTerritory</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Latitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -901,7 +697,7 @@
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>ServiceTerritoryMember</SObjectType>
+                <SObjectType>ServiceTerritory</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Longitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
@@ -910,28 +706,63 @@
                 <fieldName>Longitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>ServiceTerritoryMemberGeoOutputMapping</masterLabel>
+            <masterLabel>ServiceTerritoryGeoOutputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Service Territory Member Address</masterLabel>
+        <masterLabel>Geocodes for Service Territory Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
         <status>Active</status>
-        <targetSobjectType>ServiceTerritoryMember</targetSobjectType>
+        <targetSobjectType>ServiceTerritory</targetSobjectType>
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
-        <bypassTriggers>true</bypassTriggers>
+        <bypassTriggers>false</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Adds geocodes for Shipping Address</description>
-        <developerName>Account_Geo_Clean_Rule_for_Shipping_Address</developerName>
+        <description>Integrates geocodes with the Address field on Resource Absence</description>
+        <developerName>ResourceAbsence_Geo_Clean_Rule_for_Address</developerName>
+        <fieldMappings>
+            <SObjectType>ResourceAbsence</SObjectType>
+            <developerName>ResourceAbsence_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <fieldMappingRows>
+                <SObjectType>ResourceAbsence</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Longitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Longitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>ResourceAbsence</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>GeoAccuracyNum</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>GeocodeAccuracy</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>ResourceAbsence</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Latitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Latitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>ResourceAbsenceGeoOutputMapping</masterLabel>
+        </fieldMappings>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Account_Geo_Clean_Rule_for_Shipping_AddressInputMapping</developerName>
+            <developerName>Geocodes for Resource Absence AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>ShippingStreet</dataServiceField>
-                    <dataServiceObjectName>Account</dataServiceObjectName>
+                    <dataServiceField>Street</dataServiceField>
+                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -940,8 +771,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>ShippingCity</dataServiceField>
-                    <dataServiceObjectName>Account</dataServiceObjectName>
+                    <dataServiceField>City</dataServiceField>
+                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -950,8 +781,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>ShippingPostalCode</dataServiceField>
-                    <dataServiceObjectName>Account</dataServiceObjectName>
+                    <dataServiceField>PostalCode</dataServiceField>
+                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -960,8 +791,8 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>ShippingState</dataServiceField>
-                    <dataServiceObjectName>Account</dataServiceObjectName>
+                    <dataServiceField>State</dataServiceField>
+                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>State</fieldName>
@@ -970,55 +801,122 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>ShippingCountry</dataServiceField>
-                    <dataServiceObjectName>Account</dataServiceObjectName>
+                    <dataServiceField>Country</dataServiceField>
+                    <dataServiceObjectName>ResourceAbsence</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>AccountShippingInputMapping</masterLabel>
+            <masterLabel>ResourceAbsenceGeoInputMapping</masterLabel>
         </fieldMappings>
+        <masterLabel>Geocodes for Resource Absence Address</masterLabel>
+        <matchRule>DatacloudAddressMatchRule</matchRule>
+        <sourceSobjectType>DatacloudAddress</sourceSobjectType>
+        <status>Active</status>
+        <targetSobjectType>ResourceAbsence</targetSobjectType>
+    </cleanRules>
+    <cleanRules>
+        <bulkEnabled>true</bulkEnabled>
+        <bypassTriggers>false</bypassTriggers>
+        <bypassWorkflow>true</bypassWorkflow>
+        <description>Integrates geocodes with the Address field on Work Order</description>
+        <developerName>WorkOrder_Geo_Clean_Rule_for_Address</developerName>
         <fieldMappings>
-            <SObjectType>Account</SObjectType>
-            <developerName>Account_Geo_Clean_Rule_for_Shipping_AddressOutputMapping</developerName>
+            <SObjectType>DatacloudAddress</SObjectType>
+            <developerName>Geocodes for Work Order AddressInputMapping</developerName>
             <fieldMappingRows>
-                <SObjectType>Account</SObjectType>
+                <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
-                    <dataServiceField>Longitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <dataServiceField>State</dataServiceField>
+                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
-                <fieldName>ShippingLongitude</fieldName>
+                <fieldName>State</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>Account</SObjectType>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Street</dataServiceField>
+                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>AddressLine1</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>City</dataServiceField>
+                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>City</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>PostalCode</dataServiceField>
+                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>PostalCode</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Country</dataServiceField>
+                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Country</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>WorkOrderGeoInputMapping</masterLabel>
+        </fieldMappings>
+        <fieldMappings>
+            <SObjectType>WorkOrder</SObjectType>
+            <developerName>WorkOrder_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <fieldMappingRows>
+                <SObjectType>WorkOrder</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>GeoAccuracyNum</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
-                <fieldName>ShippingGeocodeAccuracy</fieldName>
+                <fieldName>GeocodeAccuracy</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
             <fieldMappingRows>
-                <SObjectType>Account</SObjectType>
+                <SObjectType>WorkOrder</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Latitude</dataServiceField>
                     <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
-                <fieldName>ShippingLatitude</fieldName>
+                <fieldName>Latitude</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>AccountShippingOutputMapping</masterLabel>
+            <fieldMappingRows>
+                <SObjectType>WorkOrder</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Longitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Longitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>WorkOrderGeoOutputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Account Shipping Address</masterLabel>
+        <masterLabel>Geocodes for Work Order Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
-        <status>Inactive</status>
-        <targetSobjectType>Account</targetSobjectType>
+        <status>Active</status>
+        <targetSobjectType>WorkOrder</targetSobjectType>
     </cleanRules>
     <cleanRules>
         <bulkEnabled>true</bulkEnabled>
@@ -1126,61 +1024,16 @@
         <bulkEnabled>true</bulkEnabled>
         <bypassTriggers>false</bypassTriggers>
         <bypassWorkflow>true</bypassWorkflow>
-        <description>Integrates geocodes with the Address field on Work Order</description>
-        <developerName>WorkOrder_Geo_Clean_Rule_for_Address</developerName>
-        <fieldMappings>
-            <SObjectType>WorkOrder</SObjectType>
-            <developerName>WorkOrder_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>WorkOrder</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>GeoAccuracyNum</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>GeocodeAccuracy</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>WorkOrder</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Latitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Latitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <fieldMappingRows>
-                <SObjectType>WorkOrder</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>Longitude</dataServiceField>
-                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>Longitude</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
-            <masterLabel>WorkOrderGeoOutputMapping</masterLabel>
-        </fieldMappings>
+        <description>Integrates geocodes with the Address field on Address</description>
+        <developerName>Address_Geo_Clean_Rule_for_Address</developerName>
         <fieldMappings>
             <SObjectType>DatacloudAddress</SObjectType>
-            <developerName>Geocodes for Work Order AddressInputMapping</developerName>
-            <fieldMappingRows>
-                <SObjectType>DatacloudAddress</SObjectType>
-                <fieldMappingFields>
-                    <dataServiceField>State</dataServiceField>
-                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
-                    <priority>1</priority>
-                </fieldMappingFields>
-                <fieldName>State</fieldName>
-                <mappingOperation>Autofill</mappingOperation>
-            </fieldMappingRows>
+            <developerName>Geocodes for the Address field of AddressInputMapping</developerName>
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>Street</dataServiceField>
-                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <dataServiceObjectName>Address</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>AddressLine1</fieldName>
@@ -1190,7 +1043,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>City</dataServiceField>
-                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <dataServiceObjectName>Address</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>City</fieldName>
@@ -1200,7 +1053,7 @@
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
                     <dataServiceField>PostalCode</dataServiceField>
-                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <dataServiceObjectName>Address</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>PostalCode</fieldName>
@@ -1209,20 +1062,167 @@
             <fieldMappingRows>
                 <SObjectType>DatacloudAddress</SObjectType>
                 <fieldMappingFields>
+                    <dataServiceField>State</dataServiceField>
+                    <dataServiceObjectName>Address</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>State</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
                     <dataServiceField>Country</dataServiceField>
-                    <dataServiceObjectName>WorkOrder</dataServiceObjectName>
+                    <dataServiceObjectName>Address</dataServiceObjectName>
                     <priority>1</priority>
                 </fieldMappingFields>
                 <fieldName>Country</fieldName>
                 <mappingOperation>Autofill</mappingOperation>
             </fieldMappingRows>
-            <masterLabel>WorkOrderGeoInputMapping</masterLabel>
+            <masterLabel>AddressGeoInputMapping</masterLabel>
         </fieldMappings>
-        <masterLabel>Geocodes for Work Order Address</masterLabel>
+        <fieldMappings>
+            <SObjectType>Address</SObjectType>
+            <developerName>Address_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <fieldMappingRows>
+                <SObjectType>Address</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>GeoAccuracyNum</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>GeocodeAccuracy</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>Address</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Latitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Latitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>Address</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Longitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Longitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>AddressGeoOutputMapping</masterLabel>
+        </fieldMappings>
+        <masterLabel>Geocodes for the Address field of Address</masterLabel>
         <matchRule>DatacloudAddressMatchRule</matchRule>
         <sourceSobjectType>DatacloudAddress</sourceSobjectType>
         <status>Active</status>
-        <targetSobjectType>WorkOrder</targetSobjectType>
+        <targetSobjectType>Address</targetSobjectType>
+    </cleanRules>
+    <cleanRules>
+        <bulkEnabled>true</bulkEnabled>
+        <bypassTriggers>false</bypassTriggers>
+        <bypassWorkflow>true</bypassWorkflow>
+        <description>Integrates geocodes with the Address field on Work Order Line Item</description>
+        <developerName>WorkOrderLineItem_Geo_Clean_Rule_for_Address</developerName>
+        <fieldMappings>
+            <SObjectType>WorkOrderLineItem</SObjectType>
+            <developerName>WorkOrderLineItem_Geo_Clean_Rule_for_AddressOutputMapping</developerName>
+            <fieldMappingRows>
+                <SObjectType>WorkOrderLineItem</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>GeoAccuracyNum</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>GeocodeAccuracy</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>WorkOrderLineItem</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Latitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Latitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>WorkOrderLineItem</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Longitude</dataServiceField>
+                    <dataServiceObjectName>DatacloudAddress</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Longitude</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>WorkOrderLineItemGeoOutputMapping</masterLabel>
+        </fieldMappings>
+        <fieldMappings>
+            <SObjectType>DatacloudAddress</SObjectType>
+            <developerName>Geocodes for Work Order Line Item AddressInputMapping</developerName>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Street</dataServiceField>
+                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>AddressLine1</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>City</dataServiceField>
+                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>City</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>PostalCode</dataServiceField>
+                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>PostalCode</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>State</dataServiceField>
+                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>State</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <fieldMappingRows>
+                <SObjectType>DatacloudAddress</SObjectType>
+                <fieldMappingFields>
+                    <dataServiceField>Country</dataServiceField>
+                    <dataServiceObjectName>WorkOrderLineItem</dataServiceObjectName>
+                    <priority>1</priority>
+                </fieldMappingFields>
+                <fieldName>Country</fieldName>
+                <mappingOperation>Autofill</mappingOperation>
+            </fieldMappingRows>
+            <masterLabel>WorkOrderLineItemGeoInputMapping</masterLabel>
+        </fieldMappings>
+        <masterLabel>Geocodes for Work Order Line Item Address</masterLabel>
+        <matchRule>DatacloudAddressMatchRule</matchRule>
+        <sourceSobjectType>DatacloudAddress</sourceSobjectType>
+        <status>Active</status>
+        <targetSobjectType>WorkOrderLineItem</targetSobjectType>
     </cleanRules>
     <description>Geocoding</description>
     <masterLabel>Geocoding</masterLabel>

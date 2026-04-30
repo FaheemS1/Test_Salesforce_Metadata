@@ -4,35 +4,35 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>FlowDefinition</name>
-            <valueLiteral>300dN00000NBlwhQAD</valueLiteral>
+            <valueLiteral>300dN00000MHgtaQAD</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
             <itemEntityType>RecordAction</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>1</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>RecordAction</itemEntityType>
-        <name>Processing and storage of collected cells</name>
-        <uniqueName>Processing_and_storage_of_collected_cells_006d7f92_1b25_11ee_86c1_1518eef56223</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>FlowDefinition</name>
-            <valueLiteral>300dN00000NBlx0QAD</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
+            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>2</displayOrder>
         <isRequired>false</isRequired>
         <itemEntityType>RecordAction</itemEntityType>
         <name>Generate and Print Labels</name>
         <uniqueName>Generate_and_Print_Labels_0ca3b89d_1b25_11ee_86c1_f172729c9f92</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000MHgtHQAT</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000CZMYSQA5</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>1</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Processing and storage of collected cells</name>
+        <uniqueName>Processing_and_storage_of_collected_cells_006d7f92_1b25_11ee_86c1_1518eef56223</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanType>Retail</actionPlanType>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>

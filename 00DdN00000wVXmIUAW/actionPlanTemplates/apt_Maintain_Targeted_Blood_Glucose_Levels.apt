@@ -3,37 +3,6 @@
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
-            <valueLiteral>Take prescribed diabetes medication as directed</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>High</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 5</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>FALSE</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 5 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <isRequired>false</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Take prescribed diabetes medication as directed</name>
-        <uniqueName>Take_prescribed_diabetes_medication_as_dire_00c5b0af89_5e30_f9f1_4e29_009c830804</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
             <name>Priority</name>
             <valueLiteral>Normal</valueLiteral>
         </actionPlanTemplateItemValue>
@@ -92,6 +61,37 @@
         <itemEntityType>Task</itemEntityType>
         <name>Monitor blood glucose levels using a glucometer regularly as advised by healthcare provider.</name>
         <uniqueName>Monitor_blood_glucose_levels_using_a_glucom_000cb0b21f_e13f_0e3a_37ee_00f7fe05c8</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
+            <valueLiteral>Take prescribed diabetes medication as directed</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>High</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 5</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>FALSE</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 5 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Take prescribed diabetes medication as directed</name>
+        <uniqueName>Take_prescribed_diabetes_medication_as_dire_00c5b0af89_5e30_f9f1_4e29_009c830804</uniqueName>
     </actionPlanTemplateItem>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
     <name>Maintain Targeted Blood Glucose Levels</name>

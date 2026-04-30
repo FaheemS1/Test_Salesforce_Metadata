@@ -5,7 +5,7 @@
     <developerName>Category_CMS_HCC</developerName>
     <iconUrl>https://healthicons.org/icons/svg/filled/symbols/health.svg</iconUrl>
     <masterLabel>CMS HCC</masterLabel>
-    <parentCategoryId>0gzdN0000005kdL</parentCategoryId>
+    <parentCategoryId>0gzdN0000005YPH</parentCategoryId>
     <scoreCategoryCalcInsights>
         <insightDateFieldName xsi:nil="true"/>
         <insightName>CMS_HCC_Score__cio</insightName>

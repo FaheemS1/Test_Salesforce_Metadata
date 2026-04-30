@@ -434,7 +434,7 @@
         <collection>false</collection>
         <dataType>Text</dataType>
         <input>true</input>
-        <lookupName>NeedAssessmentRuleGroupPlanConditions</lookupName>
+        <lookupName>NeedAssessmentRuleIndividualPlanConditions</lookupName>
         <lookupType>DecisionMatrix</lookupType>
         <name>State</name>
         <output>false</output>

@@ -87,7 +87,7 @@
                 <name>LookUpId</name>
                 <output>false</output>
                 <type>Literal</type>
-                <value>0lDdN000000H3jGUAS</value>
+                <value>0lDdN000000GdaIUAS</value>
             </parameters>
         </customElement>
         <description>Asset Discovery</description>
@@ -213,7 +213,7 @@
                 <name>LookUpId</name>
                 <output>false</output>
                 <type>Literal</type>
-                <value>0lDdN000000H3jEUAS</value>
+                <value>0lDdN000000GdaGUAS</value>
             </parameters>
         </customElement>
         <description>Fetch Pricing Rules</description>

@@ -35,6 +35,37 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
+            <valueLiteral>Provide resources and refer the patient to support groups or educational programs.</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>Normal</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 8</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>FALSE</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 8 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Provide resources and refer the patient to support groups or educational programs.</name>
+        <uniqueName>Provide_resources_and_refer_the_patient_to_00cb62c66f_19f5_a211_681c_00423409f0</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
             <valueLiteral>Promote self-care behaviors like foot care, regular eye examinations, and stress management.</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
@@ -92,37 +123,6 @@
         <itemEntityType>Task</itemEntityType>
         <name>Educate the patient about the signs and management of hypo- and hyperglycemia.</name>
         <uniqueName>Educate_the_patient_about_the_signs_and_man_0077e16665_f038_d038_610b_0035f9a6ee</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
-            <valueLiteral>Provide resources and refer the patient to support groups or educational programs.</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>Normal</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 8</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>FALSE</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 8 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <isRequired>false</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Provide resources and refer the patient to support groups or educational programs.</name>
-        <uniqueName>Provide_resources_and_refer_the_patient_to_00cb62c66f_19f5_a211_681c_00423409f0</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
