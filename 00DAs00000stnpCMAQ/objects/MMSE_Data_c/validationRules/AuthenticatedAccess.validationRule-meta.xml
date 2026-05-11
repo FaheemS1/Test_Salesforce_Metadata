@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validation rule to enforce authenticated access</description>
+    <errorConditionFormula>NOT($Permission.ReadMMSEData) || NOT($Permission.EditMMSEData)</errorConditionFormula>
+    <errorDisplayField>User</errorDisplayField>
+    <errorMessage>Unauthorized access to MMSE data</errorMessage>
+</ValidationRule>
