@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSE_Score_Comparison_Rule.MMSE_Score_Difference_Alert</fullName>
+    <active>true</active>
+    <description>Validation rule to trigger an alert when the MMSE score decreases by 4 or more points</description>
+    <errorConditionFormula>(NEW_SCORE__c - PRIOR_SCORE__c) &lt; -4</errorConditionFormula>
+    <errorDisplayField>MMSE_Score__c</errorDisplayField>
+    <errorMessage>MMSE Score decreased by 4 or more points</errorMessage>
+</ValidationRule>

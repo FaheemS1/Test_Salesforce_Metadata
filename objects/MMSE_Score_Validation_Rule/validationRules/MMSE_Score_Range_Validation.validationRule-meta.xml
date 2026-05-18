@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSE_Score_Validation_Rule.MMSE_Score_Range_Validation</fullName>
+    <active>true</active>
+    <description>Validation rule to enforce MMSE score range between 0 and 30</description>
+    <errorConditionFormula>AND(MMSE_Score__c &lt; 0, MMSE_Score__c &gt; 30)</errorConditionFormula>
+    <errorDisplayField>MMSE_Score__c</errorDisplayField>
+    <errorMessage>MMSE Score must be between 0 and 30</errorMessage>
+</ValidationRule>
