@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IntegrationProviderDef xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <developerName>Nppes_Service</developerName>
+    <fileBasedApexClass>healthcloudext.NppesService</fileBasedApexClass>
+    <providerLabel>Nppes Service</providerLabel>
+    <type>Apex</type>
+</IntegrationProviderDef>

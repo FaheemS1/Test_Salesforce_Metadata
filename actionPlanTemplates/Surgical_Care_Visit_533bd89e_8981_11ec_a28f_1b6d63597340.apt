@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>healthcloud__CreateOrder</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <isRequired>true</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Order Authorization</name>
+        <uniqueName>Order_Authorization_bd6a4f84_8981_11ec_a28f_9bff36f5c8c0</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>healthcloud__PatientRegistration</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Patient Registration</name>
+        <uniqueName>Patient_Registration_aee6f21a_8981_11ec_a28f_75119115d361</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <description>Action plan specific to a surgical case visit</description>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>Surgical Care Visit</name>
+    <status>Final</status>
+    <targetEntityType>Visit</targetEntityType>
+    <uniqueName>Surgical_Care_Visit_533bd89e_8981_11ec_a28f_1b6d63597340</uniqueName>
+</ActionPlanTemplate>
