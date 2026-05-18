@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>MMSE_Assessment_Flow</fullName>
-    <description>Flow to make MMSE assessments read-only after submission</description>
-    <label>MMSE Assessment Flow</label>
-    <processType>AutoLaunchedFlow</processType>
-    <status>Active</status>
-</Flow>
