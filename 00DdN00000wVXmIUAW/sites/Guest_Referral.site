@@ -24,8 +24,8 @@
     <referrerPolicyOriginWhenCrossOrigin>true</referrerPolicyOriginWhenCrossOrigin>
     <selfRegPage>CommunitiesSelfReg</selfRegPage>
     <serverIsDown>SNA_Guest_Referral1_sf_default_cdn_fv3GS</serverIsDown>
-    <siteAdmin>chamil.madusanka-jthj@force.com</siteAdmin>
-    <siteGuestRecordDefaultOwner>chamil.madusanka-jthj@force.com</siteGuestRecordDefaultOwner>
+    <siteAdmin>dinuka.dulanjana_rhx3gyoni6qo4qu8@ivedha.com</siteAdmin>
+    <siteGuestRecordDefaultOwner>dinuka.dulanjana_rhx3gyoni6qo4qu8@ivedha.com</siteGuestRecordDefaultOwner>
     <siteType>ChatterNetwork</siteType>
     <urlPathPrefix>guestreferral</urlPathPrefix>
 </CustomSite>

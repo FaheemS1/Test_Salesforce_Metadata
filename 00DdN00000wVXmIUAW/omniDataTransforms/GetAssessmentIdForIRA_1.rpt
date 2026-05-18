@@ -15,10 +15,24 @@
     <omniDataTransformItem>
         <disabled>false</disabled>
         <filterGroup>0.0</filterGroup>
+        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem2</globalKey>
+        <inputFieldName>Assessment:Id</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>GetAssessmentIdForIRA</name>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>RemoteActionAssessmentId</outputFieldName>
+        <outputObjectName>json</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
         <filterOperator>=</filterOperator>
-        <filterValue>omniProcessId</filterValue>
-        <globalKey>GetAssessmentIdForIRACustom397</globalKey>
-        <inputFieldName>OmniProcessId</inputFieldName>
+        <filterValue>ContextId</filterValue>
+        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem1</globalKey>
+        <inputFieldName>CaseId</inputFieldName>
         <inputObjectName>Assessment</inputObjectName>
         <inputObjectQuerySequence>1.0</inputObjectQuerySequence>
         <linkedObjectSequence>0.0</linkedObjectSequence>
@@ -32,9 +46,10 @@
     <omniDataTransformItem>
         <disabled>false</disabled>
         <filterGroup>0.0</filterGroup>
-        <filterOperator>LIMIT</filterOperator>
-        <filterValue>1</filterValue>
-        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem0</globalKey>
+        <filterOperator>=</filterOperator>
+        <filterValue>omniProcessId</filterValue>
+        <globalKey>GetAssessmentIdForIRACustom397</globalKey>
+        <inputFieldName>OmniProcessId</inputFieldName>
         <inputObjectName>Assessment</inputObjectName>
         <inputObjectQuerySequence>1.0</inputObjectQuerySequence>
         <linkedObjectSequence>0.0</linkedObjectSequence>
@@ -64,30 +79,15 @@
     <omniDataTransformItem>
         <disabled>false</disabled>
         <filterGroup>0.0</filterGroup>
-        <filterOperator>=</filterOperator>
-        <filterValue>ContextId</filterValue>
-        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem1</globalKey>
-        <inputFieldName>CaseId</inputFieldName>
+        <filterOperator>LIMIT</filterOperator>
+        <filterValue>1</filterValue>
+        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem0</globalKey>
         <inputObjectName>Assessment</inputObjectName>
         <inputObjectQuerySequence>1.0</inputObjectQuerySequence>
         <linkedObjectSequence>0.0</linkedObjectSequence>
         <name>GetAssessmentIdForIRA</name>
         <outputCreationSequence>0.0</outputCreationSequence>
         <outputFieldName>Assessment</outputFieldName>
-        <outputObjectName>json</outputObjectName>
-        <requiredForUpsert>false</requiredForUpsert>
-        <upsertKey>false</upsertKey>
-    </omniDataTransformItem>
-    <omniDataTransformItem>
-        <disabled>false</disabled>
-        <filterGroup>0.0</filterGroup>
-        <globalKey>GetAssessmentIdForIRACustom0jIDC00000000vw2AAItem2</globalKey>
-        <inputFieldName>Assessment:Id</inputFieldName>
-        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
-        <linkedObjectSequence>0.0</linkedObjectSequence>
-        <name>GetAssessmentIdForIRA</name>
-        <outputCreationSequence>1.0</outputCreationSequence>
-        <outputFieldName>RemoteActionAssessmentId</outputFieldName>
         <outputObjectName>json</outputObjectName>
         <requiredForUpsert>false</requiredForUpsert>
         <upsertKey>false</upsertKey>

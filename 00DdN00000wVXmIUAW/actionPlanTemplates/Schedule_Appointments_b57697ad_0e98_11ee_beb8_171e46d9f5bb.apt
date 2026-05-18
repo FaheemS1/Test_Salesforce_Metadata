@@ -2,6 +2,23 @@
 <ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000NBlwfQAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000D9epzQAB</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>2</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Confirm Slots</name>
+        <uniqueName>Confirm_Slots_25971e0b_18bd_11ee_9e7d_71aaccad3745</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
             <itemEntityType>OtherComponentTask</itemEntityType>
             <name>Name</name>
             <valueLiteral>Coordinate and Schedule Appointments</valueLiteral>
@@ -14,30 +31,13 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>OtherComponentTask</itemEntityType>
             <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYTQA5</valueLiteral>
+            <valueLiteral>0gddN00000D9epyQAB</valueLiteral>
         </actionPlanTemplateItemValue>
         <displayOrder>1</displayOrder>
         <isRequired>false</isRequired>
         <itemEntityType>OtherComponentTask</itemEntityType>
         <name>Coordinate and Schedule Appointments</name>
         <uniqueName>Coordinate_and_Schedule_Appointments_c4345910_18bb_11ee_9e7d_1fa77962175f</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>FlowDefinition</name>
-            <valueLiteral>300dN00000MHgtFQAT</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>RecordAction</itemEntityType>
-            <name>ParticipantRoleId</name>
-            <valueLiteral>0gddN00000CZMYUQA5</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>2</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>RecordAction</itemEntityType>
-        <name>Confirm Slots</name>
-        <uniqueName>Confirm_Slots_25971e0b_18bd_11ee_9e7d_71aaccad3745</uniqueName>
     </actionPlanTemplateItem>
     <actionPlanType>Retail</actionPlanType>
     <description>Requests Slots for Appointments</description>

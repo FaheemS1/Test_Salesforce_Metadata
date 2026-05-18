@@ -35,38 +35,6 @@
     <actionPlanTemplateItem>
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 5</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 5 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
-            <valueLiteral>Suggest pill reminder apps</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>High</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>false</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <displayOrder>2</displayOrder>
-        <isRequired>true</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Suggest pill reminder apps</name>
-        <uniqueName>Suggest_pill_reminder_apps_0a2a508a_5eb9_11ee_b078_db9dfc9d832e</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
             <valueLiteral>Resolve patient&apos;s medication concerns and overcome barriers to ensure medication adherence.</valueLiteral>
         </actionPlanTemplateItemValue>
@@ -127,6 +95,38 @@
         <itemEntityType>Task</itemEntityType>
         <name>Provide education materials and counseling about medications</name>
         <uniqueName>Provide_education_materials_and_counseling_1e2ed3cc_5eb9_11ee_b078_c1302ddf7194</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 5</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 5 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
+            <valueLiteral>Suggest pill reminder apps</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>High</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>false</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>2</displayOrder>
+        <isRequired>true</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Suggest pill reminder apps</name>
+        <uniqueName>Suggest_pill_reminder_apps_0a2a508a_5eb9_11ee_b078_db9dfc9d832e</uniqueName>
     </actionPlanTemplateItem>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
     <name>Medication Adherence Support Program</name>

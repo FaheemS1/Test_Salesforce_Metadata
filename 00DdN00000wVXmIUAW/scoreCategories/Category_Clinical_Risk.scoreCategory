@@ -5,7 +5,7 @@
     <developerName>Category_Clinical_Risk</developerName>
     <iconUrl>https://healthicons.org/icons/svg/filled/symbols/health.svg</iconUrl>
     <masterLabel>Clinical Risk</masterLabel>
-    <parentCategoryId>0gzdN0000005YPH</parentCategoryId>
+    <parentCategoryId>0gzdN0000005kdL</parentCategoryId>
     <scoreRangeClassifications>
         <classificationName>Low</classificationName>
         <colorHexadecimalCode>#008000</colorHexadecimalCode>

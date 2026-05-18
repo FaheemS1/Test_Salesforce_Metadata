@@ -25,7 +25,7 @@ If you are able to successfully fetch the {!$Input:Case.CaseNumber} .The output 
         </inputs>
         <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
         <status>Draft</status>
-        <versionIdentifier>fE5joUhNAK2dXs9zTz7wcraqqhWTen1Ftuo17Lmc/j4=_1</versionIdentifier>
+        <versionIdentifier>otwS70hUpDWBIhXNHsHAueAxm1fP/zkvRUAKNxo2ZhE=_1</versionIdentifier>
     </templateVersions>
     <type>einstein_gpt__fieldCompletion</type>
     <visibility>Global</visibility>

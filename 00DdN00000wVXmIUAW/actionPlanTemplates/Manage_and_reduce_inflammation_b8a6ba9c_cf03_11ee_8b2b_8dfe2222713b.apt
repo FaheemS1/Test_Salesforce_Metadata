@@ -4,37 +4,6 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
-            <valueLiteral>Follow a prescribed medication regimen to control inflammation and pain.</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>High</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 30</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>false</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 30 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <isRequired>false</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Follow a prescribed medication regimen to control inflammation and pain.</name>
-        <uniqueName>Follow_a_prescribed_medication_regimen_to_c_cc5ccfac_cf03_11ee_8b2b_d392b083b515</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
             <valueLiteral>Apply ice packs to the surgical site as directed by the healthcare provider to reduce swelling and inflammation.</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
@@ -61,6 +30,37 @@
         <itemEntityType>Task</itemEntityType>
         <name>Apply ice packs to the surgical site as directed by the healthcare provider to reduce swelling and inflammation.</name>
         <uniqueName>Apply_ice_packs_to_the_surgical_site_as_dir_d3df925c_cf03_11ee_8b2b_dd191ef5a870</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
+            <valueLiteral>Follow a prescribed medication regimen to control inflammation and pain.</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>High</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 30</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>false</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 30 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Follow a prescribed medication regimen to control inflammation and pain.</name>
+        <uniqueName>Follow_a_prescribed_medication_regimen_to_c_cc5ccfac_cf03_11ee_8b2b_d392b083b515</uniqueName>
     </actionPlanTemplateItem>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
     <name>Manage and reduce inflammation</name>

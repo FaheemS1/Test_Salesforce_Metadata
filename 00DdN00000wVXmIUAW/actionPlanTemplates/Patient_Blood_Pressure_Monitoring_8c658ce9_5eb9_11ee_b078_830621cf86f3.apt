@@ -36,38 +36,6 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
-            <valueLiteral>Integrate the Blood Pressure readings from the device into Electronic Health Records</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>Normal</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 90</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>false</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 90 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <displayOrder>3</displayOrder>
-        <isRequired>false</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Integrate the Blood Pressure readings from the device into Electronic Health Records</name>
-        <uniqueName>Integrate_the_Blood_Pressure_readings_from_c53ffe08_5eb9_11ee_b078_01f2180073c1</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
             <valueLiteral>Schedule recurring Home Visits for Blood Pressure check ups</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
@@ -95,6 +63,38 @@
         <itemEntityType>Task</itemEntityType>
         <name>Schedule recurring Home Visits for Blood Pressure check ups</name>
         <uniqueName>Schedule_recurring_Home_Visits_for_Blood_Pr_a0897ebd_5eb9_11ee_b078_f7619e66c234</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
+            <valueLiteral>Integrate the Blood Pressure readings from the device into Electronic Health Records</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>Normal</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 90</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>false</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 90 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <displayOrder>3</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Integrate the Blood Pressure readings from the device into Electronic Health Records</name>
+        <uniqueName>Integrate_the_Blood_Pressure_readings_from_c53ffe08_5eb9_11ee_b078_01f2180073c1</uniqueName>
     </actionPlanTemplateItem>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
     <name>Patient Blood Pressure Monitoring</name>

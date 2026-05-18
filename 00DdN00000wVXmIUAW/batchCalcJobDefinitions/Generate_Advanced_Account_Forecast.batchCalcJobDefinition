@@ -3747,7 +3747,7 @@
         <storageType>sObject</storageType>
         <targetObjectName>AdvAcctForecastSetPartner</targetObjectName>
         <writebackSequence>1</writebackSequence>
-        <writebackUser>005dN00000AcORmQAN</writebackUser>
+        <writebackUser>005dN00000B2uYXQAZ</writebackUser>
     </writebacks>
     <writebacks>
         <canWrtbckToNonEditableFields>false</canWrtbckToNonEditableFields>
@@ -3865,6 +3865,6 @@
         <storageType>sObject</storageType>
         <targetObjectName>AdvAccountForecastFact</targetObjectName>
         <writebackSequence>2</writebackSequence>
-        <writebackUser>005dN00000AcORmQAN</writebackUser>
+        <writebackUser>005dN00000B2uYXQAZ</writebackUser>
     </writebacks>
 </BatchCalcJobDefinition>

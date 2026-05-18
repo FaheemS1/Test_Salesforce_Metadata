@@ -108,6 +108,22 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>TotalCustomerHouseholdMembers</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TotalCustomerHouseholds</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TotalDerivedHouseholdMembers</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TotalDerivedHouseholds</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>TotalNonAnonymousRecords</fullName>
         <trackHistory>false</trackHistory>
     </fields>

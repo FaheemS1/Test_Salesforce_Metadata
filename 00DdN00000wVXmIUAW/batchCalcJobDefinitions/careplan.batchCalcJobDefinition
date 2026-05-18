@@ -586,6 +586,6 @@
         <storageType>sObject</storageType>
         <targetObjectName>Case</targetObjectName>
         <writebackSequence>1</writebackSequence>
-        <writebackUser>005dN00000AcORmQAN</writebackUser>
+        <writebackUser>005dN00000B2uYXQAZ</writebackUser>
     </writebacks>
 </BatchCalcJobDefinition>

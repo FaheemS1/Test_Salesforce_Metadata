@@ -5,7 +5,7 @@
     <developerName>Category_Adherence_Score</developerName>
     <iconUrl>https://healthicons.org/icons/svg/filled/symbols/health.svg</iconUrl>
     <masterLabel>Adherence Score</masterLabel>
-    <parentCategoryId>0gzdN0000005YPF</parentCategoryId>
+    <parentCategoryId>0gzdN0000005kdJ</parentCategoryId>
     <scoreRangeClassifications>
         <classificationName>Normal</classificationName>
         <colorHexadecimalCode>#FFFF39</colorHexadecimalCode>

@@ -66,37 +66,6 @@
         <actionPlanTemplateItemValue>
             <itemEntityType>Task</itemEntityType>
             <name>Subject</name>
-            <valueLiteral>Promote moderation in alcohol consumption.</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Priority</name>
-            <valueLiteral>Normal</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ActivityDate</name>
-            <valueFormula>StartDate + 1</valueFormula>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>IsReminderSet</name>
-            <valueLiteral>FALSE</valueLiteral>
-        </actionPlanTemplateItemValue>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>ReminderDateTime</name>
-            <valueFormula>StartDate + 1 - 0 +</valueFormula>
-        </actionPlanTemplateItemValue>
-        <isRequired>false</isRequired>
-        <itemEntityType>Task</itemEntityType>
-        <name>Promote moderation in alcohol consumption.</name>
-        <uniqueName>Promote_moderation_in_alcohol_consumption_00b1b27320_c266_062d_bc28_00b60ca439</uniqueName>
-    </actionPlanTemplateItem>
-    <actionPlanTemplateItem>
-        <actionPlanTemplateItemValue>
-            <itemEntityType>Task</itemEntityType>
-            <name>Subject</name>
             <valueLiteral>Collaborate with a registered dietitian to develop a customized dietary plan.</valueLiteral>
         </actionPlanTemplateItemValue>
         <actionPlanTemplateItemValue>
@@ -123,6 +92,37 @@
         <itemEntityType>Task</itemEntityType>
         <name>Collaborate with a registered dietitian to develop a customized dietary plan.</name>
         <uniqueName>Collaborate_with_a_registered_dietitian_to_0008c80ee4_ff08_8516_707c_00c602402e</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Subject</name>
+            <valueLiteral>Promote moderation in alcohol consumption.</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>Priority</name>
+            <valueLiteral>Normal</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ActivityDate</name>
+            <valueFormula>StartDate + 1</valueFormula>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>IsReminderSet</name>
+            <valueLiteral>FALSE</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>Task</itemEntityType>
+            <name>ReminderDateTime</name>
+            <valueFormula>StartDate + 1 - 0 +</valueFormula>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>Task</itemEntityType>
+        <name>Promote moderation in alcohol consumption.</name>
+        <uniqueName>Promote_moderation_in_alcohol_consumption_00b1b27320_c266_062d_bc28_00b60ca439</uniqueName>
     </actionPlanTemplateItem>
     <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
     <name>Promote lifestyle modifications to effectively manage hypertension</name>
