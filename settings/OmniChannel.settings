@@ -3,6 +3,6 @@
     <enableOmniAutoLoginPrompt>false</enableOmniAutoLoginPrompt>
     <enableOmniChannel>true</enableOmniChannel>
     <enableOmniSecondaryRoutingPriority>true</enableOmniSecondaryRoutingPriority>
-    <enableOmniSkillsRouting>false</enableOmniSkillsRouting>
+    <enableOmniSkillsRouting>true</enableOmniSkillsRouting>
     <enableOmniStatusCapModel>false</enableOmniStatusCapModel>
 </OmniChannelSettings>
