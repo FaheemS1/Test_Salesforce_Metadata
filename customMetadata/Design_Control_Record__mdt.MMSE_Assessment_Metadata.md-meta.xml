@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <fullName>Design_Control_Record__mdt.MMSE_Assessment_Metadata</fullName>
+    <label>MMSE_Assessment_Metadata</label>
+    <protected>true</protected>
+    <values>
+        <field>Requirement_ID__c</field>
+        <value xsi:type="xsd:string">REQ-MMSE-006</value>
+    </values>
+</CustomMetadata>
