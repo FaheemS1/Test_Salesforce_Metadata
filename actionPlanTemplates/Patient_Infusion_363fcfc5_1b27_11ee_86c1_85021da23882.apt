@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300dN00000NBlwwQAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gddN00000D9epxQAB</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>1</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Patient Infusion</name>
+        <uniqueName>Patient_Infusion_6646e279_1b27_11ee_86c1_69264e45d896</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>Patient Infusion</name>
+    <status>Final</status>
+    <targetEntityType>CarePgmEnrolleeWkOrdStep</targetEntityType>
+    <uniqueName>Patient_Infusion_363fcfc5_1b27_11ee_86c1_85021da23882</uniqueName>
+</ActionPlanTemplate>
