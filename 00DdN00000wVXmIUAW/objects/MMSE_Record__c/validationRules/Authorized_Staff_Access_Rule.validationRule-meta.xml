@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <active>true</active>
-    <description>Rule to restrict access to MMSE patient records to authorized clinical staff only</description>
-    <errorConditionFormula>NOT($Permission.Authorized_Staff)</errorConditionFormula>
-    <errorDisplayField>Access_Restriction__c</errorDisplayField>
-    <errorMessage>Access to MMSE patient records restricted to authorized clinical staff only</errorMessage>
-</ValidationRule>
