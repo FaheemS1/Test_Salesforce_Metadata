@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300f600000CI722AAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gdf6000006zAtXAAU</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>2</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Confirm Patient details</name>
+        <uniqueName>Confirm_Patient_details_217d6271_7ca4_11ee_a884_a1c3a3aa1b09</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300f600000CI71yAAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gdf6000006zAtXAAU</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>1</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Receive Finished Drug Product</name>
+        <uniqueName>Receive_Finished_Drug_Product_18c490cd_7ca4_11ee_a884_cf7901ac761f</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300f600000CI71sAAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gdf6000006zAtWAAU</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <displayOrder>3</displayOrder>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Patient Infusion</name>
+        <uniqueName>Patient_Infusion_9a6365e5_7ca4_11ee_a884_339c186a4db2</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>Infusion Procedure</name>
+    <status>Final</status>
+    <targetEntityType>CarePgmEnrolleeWkOrdStep</targetEntityType>
+    <uniqueName>Infusion_Procedure_21cbd800_7ca1_11ee_a884_15f224c4b831</uniqueName>
+</ActionPlanTemplate>

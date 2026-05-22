@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ScoreCategory xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <categoryName>Barriers to Care</categoryName>
+    <description xsi:nil="true"/>
+    <developerName>Category_Barriers_to_Care</developerName>
+    <iconUrl>https://healthicons.org/icons/svg/filled/symbols/health.svg</iconUrl>
+    <masterLabel>Barriers to Care</masterLabel>
+    <parentCategoryId>0gzf6000000410m</parentCategoryId>
+    <scoreCategoryCalcInsights>
+        <insightDateFieldName xsi:nil="true"/>
+        <insightName>Care_Barrier_Score__cio</insightName>
+        <insightScoreFieldName>barrier_score__c</insightScoreFieldName>
+        <insightSubjectFieldName>patient_id__c</insightSubjectFieldName>
+    </scoreCategoryCalcInsights>
+    <scoreRangeClassifications>
+        <classificationName>Low</classificationName>
+        <colorHexadecimalCode>#008000</colorHexadecimalCode>
+        <rangeEndValue>3.0</rangeEndValue>
+        <rangeStartValue>1.0</rangeStartValue>
+    </scoreRangeClassifications>
+    <scoreRangeClassifications>
+        <classificationName>Normal</classificationName>
+        <colorHexadecimalCode>#FFFF39</colorHexadecimalCode>
+        <rangeEndValue>6.0</rangeEndValue>
+        <rangeStartValue>4.0</rangeStartValue>
+    </scoreRangeClassifications>
+    <scoreRangeClassifications>
+        <classificationName>High</classificationName>
+        <colorHexadecimalCode>#E40505</colorHexadecimalCode>
+        <rangeEndValue>10.0</rangeEndValue>
+        <rangeStartValue>7.0</rangeStartValue>
+    </scoreRangeClassifications>
+</ScoreCategory>
