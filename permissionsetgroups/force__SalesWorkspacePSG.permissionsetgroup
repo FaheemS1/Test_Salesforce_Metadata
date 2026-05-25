@@ -3,6 +3,5 @@
     <hasActivationRequired>false</hasActivationRequired>
     <label>SalesWorkspacePSG</label>
     <permissionSets>force__SalesWorkspace</permissionSets>
-    <permissionSets>force__TableauNextLimitedViewer</permissionSets>
     <status>Updated</status>
 </PermissionSetGroup>

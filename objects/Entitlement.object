@@ -140,11 +140,6 @@
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>AssetWarrantyId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>BusinessHoursId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -204,11 +199,6 @@
     <fields>
         <fullName>StatusIndicator</fullName>
         <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>SvcApptBookingWindowsId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>Type</fullName>

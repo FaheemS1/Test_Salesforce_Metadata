@@ -152,10 +152,6 @@
         <fullName>ExternalReference</fullName>
     </fields>
     <fields>
-        <fullName>FlowOrchInstRelaObjId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>Message</fullName>
     </fields>
     <fields>

@@ -11,7 +11,6 @@
     <tabs>standard-FlowRecord</tabs>
     <tabs>standard-FlowOrchestration</tabs>
     <tabs>standard-Monitor</tabs>
-    <tabs>standard-EngagementSignal</tabs>
     <tabs>standard-ActionHub</tabs>
     <tabs>standard-FlowLogs</tabs>
     <uiType>Lightning</uiType>

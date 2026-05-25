@@ -10,7 +10,7 @@ https://login.salesforce.com/services/authcallback/
 https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback</callbackUrl>
-        <consumerKey>3MVG9GBhY6wQjl2s.NQN4T7D4wLsevwD8tu3fIftIWr9qotKAOsdIdxK9gTVQcF3cLQxd4BZH1qTfxrBb0vD1</consumerKey>
+        <consumerKey>3MVG9ecDCcZXF8nQZ4PtrDTFM2QJ377Bl.5yjL6ECrm8aRhLsOz57hzSJ8Dwiz7djSu026EJQ6CqG9so34ba6</consumerKey>
         <isAdminApproved>false</isAdminApproved>
         <isClientCredentialEnabled>false</isClientCredentialEnabled>
         <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
@@ -28,7 +28,7 @@ https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/aut
         <scopes>RefreshToken</scopes>
     </oauthConfig>
     <oauthPolicy>
-        <ipRelaxation>ENFORCE</ipRelaxation>
+        <ipRelaxation>ENFORCE_RELAXREFRESH</ipRelaxation>
         <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
         <refreshTokenPolicy>infinite</refreshTokenPolicy>
     </oauthPolicy>

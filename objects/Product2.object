@@ -144,37 +144,11 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ReadWrite</externalSharingModel>
     <fields>
-        <fullName>AvailabilityDate</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>BasedOnId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>BusinessBrandId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>ConfigureDuringSale</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>DiscontinuedDate</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>DisplayUrl</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>EndOfLifeDate</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -192,43 +166,7 @@
         <type>Picklist</type>
     </fields>
     <fields>
-        <fullName>HelpText</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>IsActive</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>IsAssetizable</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>IsSerialized</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>IsSoldOnlyWithOtherProds</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>MakeName</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>ManufacturerPartNumber</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>ModelName</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>ModelYear</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>ModelYearVersion</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -245,129 +183,14 @@
         <type>Picklist</type>
     </fields>
     <fields>
-        <fullName>SpecificationType</fullName>
-    </fields>
-    <fields>
         <fullName>StockKeepingUnit</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>TaxPolicyId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>TransferRecordMode</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>Type</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>UnitOfMeasureId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>UniversalProductCode</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>UsageModelType</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <listViews>
         <fullName>AllProducts</fullName>
-        <columns>PRODUCT2.NAME</columns>
-        <columns>PRODUCT2.CUSTOMER_PRODUCT_ID</columns>
-        <columns>PRODUCT2.DESCRIPTION</columns>
-        <columns>PRODUCT2.FAMILY</columns>
-        <columns>IS_SERIALIZED</columns>
         <filterScope>Everything</filterScope>
         <label>All Products</label>
     </listViews>
-    <recordTypeTrackHistory>false</recordTypeTrackHistory>
-    <recordTypes>
-        <fullName>HomeHealthInventory</fullName>
-        <active>true</active>
-        <description>Represents a record type for categorizing the products related to travel involved in patient home healthcare visits.</description>
-        <label>Home Health Inventory</label>
-        <picklistValues>
-            <picklist>Family</picklist>
-            <values>
-                <fullName>None</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-        <picklistValues>
-            <picklist>QuantityUnitOfMeasure</picklist>
-            <values>
-                <fullName>Each</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-    </recordTypes>
-    <recordTypes>
-        <fullName>HomeHealthProduct</fullName>
-        <active>true</active>
-        <description>Represents a record type for categorizing the products used in home healthcare of patients.</description>
-        <label>Home Health Product</label>
-        <picklistValues>
-            <picklist>Family</picklist>
-            <values>
-                <fullName>None</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-        <picklistValues>
-            <picklist>QuantityUnitOfMeasure</picklist>
-            <values>
-                <fullName>Each</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-    </recordTypes>
-    <recordTypes>
-        <fullName>HomeHealthService</fullName>
-        <active>true</active>
-        <description>Represents a record type for categorizing the products related to home healthcare services availed by patients.</description>
-        <label>Home Health Service</label>
-        <picklistValues>
-            <picklist>Family</picklist>
-            <values>
-                <fullName>None</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-        <picklistValues>
-            <picklist>QuantityUnitOfMeasure</picklist>
-            <values>
-                <fullName>Each</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-    </recordTypes>
-    <recordTypes>
-        <fullName>HomeHealthTravel</fullName>
-        <active>true</active>
-        <description>Represents a record type for categorizing the products related to inventory items used in patient home healthcare.</description>
-        <label>Home Health Travel</label>
-        <picklistValues>
-            <picklist>Family</picklist>
-            <values>
-                <fullName>None</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-        <picklistValues>
-            <picklist>QuantityUnitOfMeasure</picklist>
-            <values>
-                <fullName>Each</fullName>
-                <default>false</default>
-            </values>
-        </picklistValues>
-    </recordTypes>
     <searchLayouts>
         <customTabListAdditionalFields>PRODUCT2.NAME</customTabListAdditionalFields>
         <customTabListAdditionalFields>PRODUCT2.CUSTOMER_PRODUCT_ID</customTabListAdditionalFields>

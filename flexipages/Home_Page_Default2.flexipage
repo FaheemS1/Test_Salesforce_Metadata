@@ -3,12 +3,8 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
-                <componentInstanceProperties>
-                    <name>scoreCategory</name>
-                    <value>Unified Health Score</value>
-                </componentInstanceProperties>
-                <componentName>healthcloud:healthScoreList</componentName>
-                <identifier>healthcloud_healthScoreList</identifier>
+                <componentName>home:heroChart</componentName>
+                <identifier>home_heroChart</identifier>
             </componentInstance>
         </itemInstances>
         <mode>Replace</mode>
@@ -50,6 +46,12 @@
         <type>Region</type>
     </flexiPageRegions>
     <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentName>MHolt:countdownTimer</componentName>
+                <identifier>MHolt_countdownTimer</identifier>
+            </componentInstance>
+        </itemInstances>
         <itemInstances>
             <componentInstance>
                 <componentName>home:assistant</componentName>
