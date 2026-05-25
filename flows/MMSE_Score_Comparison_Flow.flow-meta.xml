@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>MMSE_Score_Comparison_Flow</fullName>
+    <label>MMSE Score Comparison and Alert Flow</label>
+    <processType>AutolaunchedFlow</processType>
+    <status>Active</status>
+    <description>Compares new MMSE total score with previous score and triggers alert if decrease >= 4</description>
+</Flow>
