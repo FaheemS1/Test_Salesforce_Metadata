@@ -164,10 +164,6 @@
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>IsActive</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>IsDefault</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -195,10 +191,6 @@
     </fields>
     <fields>
         <fullName>PreferenceRank</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>SourceSystemIdentifier</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>

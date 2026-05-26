@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<SearchResultActionConfig xmlns="http://soap.sforce.com/2006/04/metadata">
-    <actionReference>industries_common/copyRecordsActionWrapper</actionReference>
-    <actionScope>Global</actionScope>
-    <actionType>LightningWebComponent</actionType>
-    <description>Copies data from selected search results.</description>
-    <isAiAction>false</isAiAction>
-    <masterLabel>Copy Records</masterLabel>
-</SearchResultActionConfig>

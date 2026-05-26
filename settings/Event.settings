@@ -3,7 +3,7 @@
     <enableDeleteMonitoringData>false</enableDeleteMonitoringData>
     <enableDynamicStreamingChannel>false</enableDynamicStreamingChannel>
     <enableEventLogGeneration>false</enableEventLogGeneration>
-    <enableEventLogWaveIntegration>true</enableEventLogWaveIntegration>
+    <enableEventLogWaveIntegration>false</enableEventLogWaveIntegration>
     <enableStreamingApi>true</enableStreamingApi>
     <eventLogRetentionDuration>0</eventLogRetentionDuration>
 </EventSettings>

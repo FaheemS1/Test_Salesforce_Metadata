@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <active>true</active>
-    <description>Prevent deletion or alteration of MMSE assessments before 7 years have elapsed</description>
-    <errorConditionFormula>NOT(ISBLANK(RecordType.DeveloperName)) && (TODAY() - DATEVALUE(CreatedDate)) &lt; 2555</errorConditionFormula>
-    <errorDisplayField>CreatedDate</errorDisplayField>
-    <errorMessage>MMSE assessments must be retained for at least 7 years before deletion or modification.</errorMessage>
-</ValidationRule>

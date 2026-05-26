@@ -290,23 +290,15 @@
         <fullName>AllIncidentsDefault</fullName>
         <columns>Name</columns>
         <columns>Subject</columns>
-        <columns>Description</columns>
-        <columns>Status</columns>
-        <filterScope>Everything</filterScope>
-        <label>All Incidents (Default)</label>
-    </listViews>
-    <listViews>
-        <fullName>MyIncidents</fullName>
-        <columns>Name</columns>
-        <columns>Subject</columns>
         <columns>ReportedBy</columns>
         <columns>Priority</columns>
         <columns>Status</columns>
         <columns>AssignedUser</columns>
         <columns>Category</columns>
         <columns>SubCategory</columns>
-        <filterScope>Mine</filterScope>
-        <label>My Incidents</label>
+        <columns>MajorIncidentStatus</columns>
+        <filterScope>Everything</filterScope>
+        <label>All Incidents (Default)</label>
     </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Subject</customTabListAdditionalFields>
@@ -323,24 +315,4 @@
         <searchResultsAdditionalFields>MilestoneTimer</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>Private</sharingModel>
-    <webLinks>
-        <fullName>IncidentSource</fullName>
-        <availability>online</availability>
-        <displayType>link</displayType>
-        <encodingKey>UTF-8</encodingKey>
-        <hasMenubar>false</hasMenubar>
-        <hasScrollbars>false</hasScrollbars>
-        <hasToolbar>false</hasToolbar>
-        <height>600</height>
-        <isResizable>true</isResizable>
-        <linkType>url</linkType>
-        <masterLabel>Incident Source</masterLabel>
-        <openType>newWindow</openType>
-        <position>none</position>
-        <protected>false</protected>
-        <showsLocation>false</showsLocation>
-        <showsStatus>false</showsStatus>
-        <url>/lightning/r/{!Incident.ReportedMethodIdentifier}/view</url>
-        <width>600</width>
-    </webLinks>
 </CustomObject>

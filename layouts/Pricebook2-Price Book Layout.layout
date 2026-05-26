@@ -15,10 +15,6 @@
                 <field>Description</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Edit</behavior>
-                <field>ValidFrom</field>
-            </layoutItems>
-            <layoutItems>
                 <behavior>Readonly</behavior>
                 <field>CreatedById</field>
             </layoutItems>
@@ -31,10 +27,6 @@
             <layoutItems>
                 <behavior>Edit</behavior>
                 <field>IsStandard</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>ValidTo</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Readonly</behavior>
