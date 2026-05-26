@@ -5289,6 +5289,10 @@
         <enabled>true</enabled>
     </classAccesses>
     <classAccesses>
+        <apexClass>myFirstClass</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>omnistudio__AccessTokenController</apexClass>
         <enabled>true</enabled>
     </classAccesses>
