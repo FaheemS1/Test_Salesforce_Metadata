@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<PermissionSet>
-	<label>Constraint Rules Engine Licenseless permission set</label>
-	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
-	<license>Cloud Integration User</license>
-	<description>Create and manage constraint types and rules in Advanced Configurator.</description>
-	<hasActivationRequired>true</hasActivationRequired>
-</PermissionSet>

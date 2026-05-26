@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>chamil.madusanka@ivedha.com</contactEmail>
+    <label>PlatformNexConnect</label>
+    <oauthConfig>
+        <callbackUrl>https://oauth.pstmn.io/v1/browser-callback
+http://localhost:5006/auth/salesforce/callback
+https://ivedha--maindev.sandbox.my.salesforce.com/services/authcallback/
+https://test.salesforce.com/services/authcallback/
+https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback
+https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
+https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback</callbackUrl>
+        <consumerKey>3MVG9696SH3dTknJXTGnK28ZWyyUrJskoyURm0IBODUsirs8fSO_pZ6kzK6GbGhc_GsgH_.9mWMjrLub8gbUY</consumerKey>
+        <isAdminApproved>false</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Api</scopes>
+        <scopes>Full</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+</ConnectedApp>
