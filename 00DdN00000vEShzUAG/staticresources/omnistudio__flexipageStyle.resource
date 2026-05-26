@@ -1,3 +1,0 @@
-.oneFlexipage {
-    padding: 0;
-}
