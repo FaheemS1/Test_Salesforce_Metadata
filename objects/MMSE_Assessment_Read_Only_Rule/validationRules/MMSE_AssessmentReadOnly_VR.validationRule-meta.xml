@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSE_AssessmentReadOnly_VR</fullName>
+    <active>true</active>
+    <description>Validation rule to make MMSE assessment read-only after submission</description>
+    <errorConditionFormula>ISNEW()</errorConditionFormula>
+    <errorDisplayField>
+    </errorDisplayField>
+    <errorMessage>MMSE assessment is read-only after submission</errorMessage>
+</ValidationRule>
