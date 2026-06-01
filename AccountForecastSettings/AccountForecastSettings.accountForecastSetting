@@ -13,7 +13,7 @@
         <formulaType>REVENUE</formulaType>
         <startingPeriod>1</startingPeriod>
     </accountForecastFormulas>
-    <acctPrdctPrdFrcstVolCnt>495</acctPrdctPrdFrcstVolCnt>
+    <acctPrdctPrdFrcstVolCnt>99</acctPrdctPrdFrcstVolCnt>
     <calculationFrequency>Monthly</calculationFrequency>
     <displayDuration>24</displayDuration>
     <displayedForecastMetrics>OpportunityQuantity,PastOrdersQuantity,CurrentOrdersQuantity,SalesAgreementPlannedQuantity</displayedForecastMetrics>
