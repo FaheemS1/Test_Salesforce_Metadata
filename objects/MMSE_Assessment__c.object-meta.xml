@@ -4,9 +4,9 @@
     <label>MMSE Assessment</label>
     <pluralLabel>MMSE Assessments</pluralLabel>
     <nameField>
-        <label>Name</label>
+        <label>MMSE Assessment Name</label>
         <type>AutoNumber</type>
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

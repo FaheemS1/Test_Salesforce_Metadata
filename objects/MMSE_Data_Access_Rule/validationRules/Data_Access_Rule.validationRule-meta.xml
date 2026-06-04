@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSE_Data_Access_Rule</fullName>
     <active>true</active>
-    <description>Validation rule to restrict access to MMSE data</description>
-    <errorConditionFormula>NOT($Permission.Authorized_Clinical_Staff)</errorConditionFormula>
-    <errorDisplayField>Access_Level__c</errorDisplayField>
-    <errorMessage>Access to MMSE data restricted to authorized clinical staff</errorMessage>
+    <description>Data access rule for MMSE data</description>
+    <errorConditionFormula>NOT($Permission.Clinical_Staff_Access)</errorConditionFormula>
+    <errorDisplayField>Access_Denied__c</errorDisplayField>
+    <errorMessage>Access to MMSE data is restricted to authorized clinical staff only.</errorMessage>
 </ValidationRule>
