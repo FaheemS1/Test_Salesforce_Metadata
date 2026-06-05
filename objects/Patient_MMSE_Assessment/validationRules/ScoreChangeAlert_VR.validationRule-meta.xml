@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>Score_Change_Alert_VR</fullName>
+    <active>true</active>
+    <description>Trigger alert if MMSE total score decreases by 4 or more points compared to the most recent previous score.</description>
+    <errorConditionFormula>(PriorScore__c - NewScore__c) >= 4</errorConditionFormula>
+    <errorDisplayField>TotalScore__c</errorDisplayField>
+    <errorMessage>Alert: MMSE score has decreased significantly.</errorMessage>
+</ValidationRule>
