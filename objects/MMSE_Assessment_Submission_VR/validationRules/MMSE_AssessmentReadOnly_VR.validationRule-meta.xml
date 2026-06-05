@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>MMSE_Assessment_Submission_VR</fullName>
+    <active>true</active>
+    <description>Prevents modification of MMSE assessments after submission.</description>
+    <errorConditionFormula>NOT(ISNEW())</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>The MMSE assessment cannot be edited after submission.</errorMessage>
+</ValidationRule>
