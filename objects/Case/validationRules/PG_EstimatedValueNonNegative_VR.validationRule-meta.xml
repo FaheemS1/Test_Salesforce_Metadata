@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>PG_EstimatedValueNonNegative_VR</fullName>
+    <active>true</active>
+    <description>Ensure estimated value is non-negative if provided.</description>
+    <errorConditionFormula>ISNUMBER(PG_EstimatedValue__c) && (PG_EstimatedValue__c < 0)</errorConditionFormula>
+    <errorDisplayField>PG_EstimatedValue__c</errorDisplayField>
+    <errorMessage>Estimated value must be zero or greater.</errorMessage>
+</ValidationRule>
