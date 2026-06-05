@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>MMSE_Data_Access_VR</fullName>
+    <active>true</active>
+    <description>Restricts access to MMSE data to authorized clinical staff only.</description>
+    <errorConditionFormula>NOT($User.Has_Medical_Access__c)</errorConditionFormula>
+    <errorDisplayField>User_Profile__c</errorDisplayField>
+    <errorMessage>You do not have permission to access MMSE data.</errorMessage>
+</ValidationRule>
