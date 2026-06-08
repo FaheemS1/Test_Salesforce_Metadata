@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MMSE_Assessment__c.Audit_Trail_Rule_MMSE</fullName>
+    <label>Audit Trail Rule MMSE</label>
+    <type>Text</type>
+    <trackHistory>true</trackHistory>
+    <length>255</length>
+</CustomField>
