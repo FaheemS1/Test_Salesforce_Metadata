@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>PG_SLADeadline_ReadOnly_VR</fullName>
+    <active>true</active>
+    <description>SLA Deadline is read-only after initial set.</description>
+    <errorConditionFormula>NOT(ISNEW()) && ISCHANGED(PG_SLADeadline__c)</errorConditionFormula>
+    <errorDisplayField>PG_SLADeadline__c</errorDisplayField>
+    <errorMessage>SLA Deadline cannot be changed after save.</errorMessage>
+</ValidationRule>
