@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>SubmitterDetails_Hidden_VR</fullName>
+    <active>true</active>
+    <description>Hide submitter details for anonymous cases.</description>
+    <errorConditionFormula>AND(PG_AnonymousFlag__c, ISCHANGED(Submitter_Details__c))</errorConditionFormula>
+    <errorDisplayField>Submitter_Details__c</errorDisplayField>
+    <errorMessage>Submitter details cannot be changed for anonymous cases.</errorMessage>
+</ValidationRule>

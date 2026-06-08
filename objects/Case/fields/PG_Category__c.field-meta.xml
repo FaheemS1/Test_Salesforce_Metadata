@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>PG_Category__c</fullName>
+    <label>PG Category</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <value>
+            <fullName>Option1</fullName>
+            <default>false</default>
+        </value>
+        <value>
+            <fullName>Option2</fullName>
+            <default>false</default>
+        </value>
+    </valueSet>
+</CustomField>
