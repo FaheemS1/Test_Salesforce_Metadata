@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Design_Control_Record__mdt.REQ-001</fullName>
+    <label>REQ-001</label>
+    <protected>false</protected>
+    <values>
+        <field>Requirement_ID__c</field>
+        <value xsi:type="xsd:string">REQ-001</value>
+    </values>
+    <values>
+        <field>Requirement_Description__c</field>
+        <value xsi:type="xsd:string">System SHALL capture a unique access token for external correlation on Case creation.</value>
+    </values>
+    <values>
+        <field>Metadata_Component__c</field>
+        <value xsi:type="xsd:string">test_123123</value>
+    </values>
+    <values>
+        <field>Component_Type__c</field>
+        <value xsi:type="xsd:string">FormulaField</value>
+    </values>
+    <values>
+        <field>Validation_Rule__c</field>
+        <value xsi:type="xsd:string">Validation rule / element</value>
+    </values>
+    <values>
+        <field>Test_Case_ID__c</field>
+        <value xsi:type="xsd:string">__studio_meta__:{&quot;label&quot;:&quot;Agent Requirements&quot;,&quot;notes&quot;:&quot;asdsa dasd&quot;}</value>
+    </values>
+    <values>
+        <field>Deployment_Version__c</field>
+        <value xsi:type="xsd:string">v1.0.0</value>
+    </values>
+</CustomMetadata>
