@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SearchResultActionConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionReference>Create_Report_Flow</actionReference>
+    <actionScope>Global</actionScope>
+    <actionType>FlowDefinition</actionType>
+    <description>Creates a report using data from selected search results.</description>
+    <isAiAction>false</isAiAction>
+    <masterLabel>Create Report</masterLabel>
+</SearchResultActionConfig>

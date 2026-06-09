@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Patient Followup Task Queue</name>
+    <queueMembers>
+        <users>
+            <user>alan.reed.ygmspplwpjby.66v9dr9mzbr9.9qj.oo.s2zab6ej0nhe.nzft6a9q1oci@ivedha.com</user>
+            <user>andy.molina.gfu7otgc7gky.zz6tkvablb6e.6.go.ynkmrq4nrbit.uiryp4jzdl3s@ivedha.com</user>
+            <user>cindy.lo.g7knhifuo4uj.g3zmplwaol6w.j8hg.nn.p9domzblr8nn.ztr5dg6lxlsp@ivedha.com</user>
+            <user>clinician.9gprpbhj7ymd.nanc93fu9a4t.lsv.et.ukag4ogn2k1x.0vfevfobnnqq@ivedha.com</user>
+            <user>david.smith.f8278ndjzyyh.rvci41to7chs.4.qy.8l8wahcpryrk.xk5igq25tssl@ivedha.com</user>
+            <user>dinuka.dulanjana_oj11c2zhqsf7884b@ivedha.com</user>
+            <user>harry.friedman.vsopgbqw5ovf.20xtttpouam.k9.orwzd23dpomw.dau4nvaebg10@ivedha.com</user>
+            <user>integration@00ddn00000xoyf7uai.com</user>
+            <user>john.bostworth.gms2f66lygc2.tu1co1upizz.dt.4mwfdu7xenba.b5nfvoftobn9@ivedha.com</user>
+            <user>lucas.t.xcumziyohyll.438uxb7szxer.qw6rz.vg.gryvwhlp5q2u.qbvtrjp0och2@ivedha.com</user>
+            <user>melinda.smith.cac.fi9hfq87vgtk.byzdb1hn.eu.yktkg4i97shl.yqpz1gjrqo0v@ivedha.com</user>
+            <user>melinda.smith.umnurse.1nib9mjx6hnz.6ah7.ax.uscrmqae6vt8.j3rvyfjgluuv@ivedha.com</user>
+            <user>oliver.t.pvnv4e7rz9qt.2qiaey0mcpv3.mvuf.hb.or26yt9yurqn.vy8zdgih01hn@ivedha.com</user>
+            <user>peter.porter.x1dizxtbo5wa.e6q4nxwxkqjd..lq.ol4vjklsnvv6.7ht5h75cyupp@ivedha.com</user>
+            <user>richard.mart.wshbal0yhek1.0dm3rppmohiq..5a.1kdibsxpqe4s.msjqc17fvwve@ivedha.com</user>
+            <user>insightssecurity@00ddn00000xoyf7uai.com</user>
+            <user>shawna.green.idla0dadioz4.jycnrsagryho..fp.2hihirk8odbv.pvjgikm00pry@ivedha.com</user>
+            <user>sheren.shea.mtz3lptco0jy.2bm36rcmw8f8.f.rb.pkswc1qsxxpn.kyswc8nzxu5l@ivedha.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Task</sobjectType>
+    </queueSobject>
+</Queue>
