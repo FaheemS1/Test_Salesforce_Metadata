@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CaseHistory__c.FieldChange__c</fullName>
+    <label>Field Change</label>
+    <required>true</required>
+    <type>Text</type>
+    <description>Field change details for audit history.</description>
+</CustomField>
