@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>RequireOutcomeOnClose</fullName>
+    <active>true</active>
+    <description>Ensure outcome is recorded on case close.</description>
+    <errorConditionFormula>AND(ISCHANGED(IsClosed), IsClosed, ISBLANK(PG_Outcome__c))</errorConditionFormula>
+    <errorDisplayField>PG_Outcome__c</errorDisplayField>
+    <errorMessage>Resolution Outcome must be recorded when closing a Case.</errorMessage>
+</ValidationRule>
