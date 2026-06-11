@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>PG_AccessToken__c</fullName>
-    <label>PG Access Token</label>
-    <length>255</length>
-    <required>true</required>
+    <fullName>Case.PG_AccessToken__c</fullName>
+    <label>Access Token</label>
     <type>Text</type>
-    <unique>false</unique>
+    <length>255</length>
 </CustomField>

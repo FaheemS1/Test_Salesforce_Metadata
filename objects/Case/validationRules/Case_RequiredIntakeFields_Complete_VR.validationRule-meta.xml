@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <active>true</active>
+    <description>Reject Case submission if required intake fields are incomplete</description>
+    <errorConditionFormula>OR(ISBLANK(PG_Category__c), ISBLANK(PG_EstimatedValue__c))</errorConditionFormula>
+    <errorDisplayField>Case</errorDisplayField>
+    <errorMessage>All required intake fields must be completed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <active>true</active>
+    <description>Enforce read-only status on closed cases</description>
+    <errorConditionFormula>ISCHANGED(IsClosed) && !ISBLANK(PG_Modification_By_Supervisor__c)</errorConditionFormula>
+    <errorDisplayField>IsClosed</errorDisplayField>
+    <errorMessage>Closed cases are read-only except for supervisor workflows.</errorMessage>
+</ValidationRule>

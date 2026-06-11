@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <active>true</active>
+    <description>Hide submitter details for anonymous cases</description>
+    <errorConditionFormula>AND(PG_AnonymousFlag__c = TRUE, ISCHANGED(Submitter_Email__c))</errorConditionFormula>
+    <errorDisplayField>PG_AnonymousFlag__c</errorDisplayField>
+    <errorMessage>Submitter details are hidden for anonymous cases.</errorMessage>
+</ValidationRule>
