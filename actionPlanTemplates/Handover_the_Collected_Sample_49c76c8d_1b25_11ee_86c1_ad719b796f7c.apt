@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionPlanTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionPlanTemplateItem>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>FlowDefinition</name>
+            <valueLiteral>300f600000CI71xAAD</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <actionPlanTemplateItemValue>
+            <itemEntityType>RecordAction</itemEntityType>
+            <name>ParticipantRoleId</name>
+            <valueLiteral>0gdf6000006zAtWAAU</valueLiteral>
+        </actionPlanTemplateItemValue>
+        <isRequired>false</isRequired>
+        <itemEntityType>RecordAction</itemEntityType>
+        <name>Handover Collection to the Lab Technician</name>
+        <uniqueName>Handover_Collection_to_the_Lab_Technician_52c97b89_1b25_11ee_86c1_a97b9a071bbe</uniqueName>
+    </actionPlanTemplateItem>
+    <actionPlanType>Retail</actionPlanType>
+    <isAdHocItemCreationEnabled>false</isAdHocItemCreationEnabled>
+    <name>Handover the Collected Sample</name>
+    <status>Final</status>
+    <targetEntityType>CarePgmEnrolleeWkOrdStep</targetEntityType>
+    <uniqueName>Handover_the_Collected_Sample_49c76c8d_1b25_11ee_86c1_ad719b796f7c</uniqueName>
+</ActionPlanTemplate>

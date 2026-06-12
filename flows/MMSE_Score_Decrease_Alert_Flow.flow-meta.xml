@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>MMSE_Score_Decrease_Alert_Flow</fullName>
-    <label>MMSE Score Decrease Alert Flow</label>
-    <processType>AutolaunchedFlow</processType>
-    <status>Active</status>
-</Flow>

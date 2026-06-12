@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AccountForecastSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <accountFilterId>00Bf600000B4Teb</accountFilterId>
+    <accountForecastFormulas>
+        <endingPeriod>24</endingPeriod>
+        <formula>1.5 * SalesAgreementPlannedQuantity + 1.2 *OpportunityQuantity</formula>
+        <formulaType>QUANTITY</formulaType>
+        <startingPeriod>1</startingPeriod>
+    </accountForecastFormulas>
+    <accountForecastFormulas>
+        <endingPeriod>24</endingPeriod>
+        <formula>1.5 * SalesAgreementPlannedRevenue  + 1.2* OpportunityRevenue</formula>
+        <formulaType>REVENUE</formulaType>
+        <startingPeriod>1</startingPeriod>
+    </accountForecastFormulas>
+    <acctPrdctPrdFrcstVolCnt>99</acctPrdctPrdFrcstVolCnt>
+    <calculationFrequency>Monthly</calculationFrequency>
+    <displayDuration>24</displayDuration>
+    <displayedForecastMetrics>OpportunityQuantity,PastOrdersQuantity,CurrentOrdersQuantity,SalesAgreementPlannedQuantity</displayedForecastMetrics>
+    <displayedRevenueMetrics>OpportunityRevenue,PastOrdersRevenue,CurrentOrdersRevenue,SalesAgreementPlannedRevenue</displayedRevenueMetrics>
+    <editableAtStartOfPeriod>true</editableAtStartOfPeriod>
+    <editsAllowedFor>31</editsAllowedFor>
+    <forecastFrequency>Monthly</forecastFrequency>
+    <objectMapping>
+        <inputObject>AccountProductPeriodForecast</inputObject>
+        <outputObject>AccountProductForecast</outputObject>
+    </objectMapping>
+    <opportunityItemScheduleEnabled>false</opportunityItemScheduleEnabled>
+    <opportunityProbabilityEnabled>true</opportunityProbabilityEnabled>
+    <productFilterId>00Bf600000B4Tec</productFilterId>
+    <recalculateAllFrcstCnt>0</recalculateAllFrcstCnt>
+    <regenerateForecastCnt>0</regenerateForecastCnt>
+    <salesAgreementFilterId>00Bf600000B4Ted</salesAgreementFilterId>
+    <startingPeriod>0</startingPeriod>
+</AccountForecastSettings>
