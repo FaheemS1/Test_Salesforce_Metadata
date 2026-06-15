@@ -183,6 +183,11 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>FulfillingOperationalHoursId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>IsEligibleForPickup</fullName>
         <trackHistory>false</trackHistory>
     </fields>

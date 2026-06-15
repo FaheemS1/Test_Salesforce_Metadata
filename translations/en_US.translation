@@ -24,6 +24,10 @@
         <label><!-- Welcome --></label>
         <name>devedapp__Welcome</name>
     </customTabs>
+    <flowDefinitions>
+        <flows/>
+        <fullName>sfdc_default_ReportExport_Protection_Flow</fullName>
+    </flowDefinitions>
     <quickActions>
         <label><!-- LogACall --></label>
         <name>LogACall</name>

@@ -156,6 +156,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>FridayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>IsDefault</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -182,6 +186,10 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>MondayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -190,10 +198,30 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>SaturdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>ServiceRegion</fullName>
     </fields>
     <fields>
+        <fullName>SundayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>SyncStatus</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>ThursdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TuesdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>WednesdayPickUpTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <searchLayouts>

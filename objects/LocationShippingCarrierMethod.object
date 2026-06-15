@@ -130,18 +130,54 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
+        <fullName>FridayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>LocationSourceId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>MondayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>PickupTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>ProcessingTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>ProcessingTimeUnit</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>SaturdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>ShippingCarrierMethodId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>SundayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>ThursdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TuesdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>WednesdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <searchLayouts/>
     <sharingModel>Read</sharingModel>
