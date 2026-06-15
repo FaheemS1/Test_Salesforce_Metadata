@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>Case</fullName>
+    <label>Case</label>
+    <pluralLabel>Cases</pluralLabel>
+    <nameField>
+        <type>AutoNumber</type>
+        <label>Case Number</label>
+        <displayFormat>PG-{YYYY}-{00000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <fields>
+        <fullName>Origin</fullName>
+        <label>Origin</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Web</fullName>
+                    <default>false</default>
+                    <label>Web</label>
+                </value>
+                <value>
+                    <fullName>Phone</fullName>
+                    <default>false</default>
+                    <label>Phone</label>
+                </value>
+                <value>
+                    <fullName>Email</fullName>
+                    <default>false</default>
+                    <label>Email</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Priority</fullName>
+        <label>Priority</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>P1 Critical</fullName>
+                    <default>false</default>
+                    <label>P1 Critical</label>
+                </value>
+                <value>
+                    <fullName>P2 High</fullName>
+                    <default>false</default>
+                    <label>P2 High</label>
+                </value>
+                <value>
+                    <fullName>P3 Standard</fullName>
+                    <default>false</default>
+                    <label>P3 Standard</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+</CustomObject>
