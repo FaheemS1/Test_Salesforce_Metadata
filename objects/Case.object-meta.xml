@@ -10,26 +10,26 @@
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>ReadWrite</sharingModel>
     <fields>
-        <fullName>Origin</fullName>
-        <label>Origin</label>
+        <fullName>Priority</fullName>
+        <label>Priority</label>
         <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
-                    <fullName>Web</fullName>
+                    <fullName>P1 Critical</fullName>
                     <default>false</default>
-                    <label>Web</label>
+                    <label>P1 Critical</label>
                 </value>
                 <value>
-                    <fullName>Phone</fullName>
+                    <fullName>P2 High</fullName>
                     <default>false</default>
-                    <label>Phone</label>
+                    <label>P2 High</label>
                 </value>
                 <value>
-                    <fullName>Email</fullName>
+                    <fullName>P3 Standard</fullName>
                     <default>false</default>
-                    <label>Email</label>
+                    <label>P3 Standard</label>
                 </value>
             </valueSetDefinition>
         </valueSet>
