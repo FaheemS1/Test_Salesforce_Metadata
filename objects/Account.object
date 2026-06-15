@@ -714,6 +714,19 @@
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
     <fields>
+        <fullName>Engagement_Score__c</fullName>
+        <deprecated>false</deprecated>
+        <description>Numeric engagement score for the account, maintained by ForceNex.</description>
+        <externalId>false</externalId>
+        <label>Engagement Score</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <trackFeedHistory>false</trackFeedHistory>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
         <fullName>AccountSource</fullName>
         <trackFeedHistory>false</trackFeedHistory>
         <type>Picklist</type>
