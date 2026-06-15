@@ -5,33 +5,9 @@
     <pluralLabel>Cases</pluralLabel>
     <nameField>
         <label>Case Number</label>
-        <type>Text</type>
+        <type>AutoNumber</type>
+        <displayFormat>PG-{YYYY}-{00000}</displayFormat>
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>ReadWrite</sharingModel>
-    <fields>
-        <fullName>Priority</fullName>
-        <label>Priority</label>
-        <type>Picklist</type>
-        <valueSet>
-            <valueSetDefinition>
-                <sorted>false</sorted>
-                <value>
-                    <fullName>P1 Critical</fullName>
-                    <default>false</default>
-                    <label>P1 Critical</label>
-                </value>
-                <value>
-                    <fullName>P2 High</fullName>
-                    <default>false</default>
-                    <label>P2 High</label>
-                </value>
-                <value>
-                    <fullName>P3 Standard</fullName>
-                    <default>false</default>
-                    <label>P3 Standard</label>
-                </value>
-            </valueSetDefinition>
-        </valueSet>
-    </fields>
 </CustomObject>
