@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SystemAdmin</fullName>
+    <name>System Admin</name>
+    <description>Role for System Admin</description>
+    <caseAccessForInRole>Administrative Access</caseAccessForInRole>
+</Role>
