@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>Case.PG_AnonymousFlag__c</fullName>
+    <fullName>PG_AnonymousFlag__c</fullName>
     <label>PG Anonymous Flag</label>
     <type>Checkbox</type>
+    <defaultValue>false</defaultValue>
 </CustomField>
