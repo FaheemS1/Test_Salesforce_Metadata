@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <hasActivationRequired>false</hasActivationRequired>
+    <objectPermissions>
+        <object>Case</object>
+        <allowRead>false</allowRead>
+        <allowCreate>true</allowCreate>
+        <allowEdit>false</allowEdit>
+        <allowDelete>false</allowDelete>
+    </objectPermissions>
+    <fieldPermissions>
+        <field>Case.customFields</field>
+        <editable>true</editable>
+        <readable>false</readable>
+    </fieldPermissions>
+</PermissionSet>
