@@ -710,6 +710,7 @@
     <types>
         <members>devedapp__Developer_Edition</members>
         <members>Experience_Profile_Manager</members>
+        <members>PG_AnonymousIntegration.PermissionSet</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <name>PermissionSet</name>
     </types>
@@ -741,9 +742,11 @@
     </types>
     <types>
         <members>Admin</members>
+        <members>Admin.Profile</members>
         <members>Analytics Cloud Integration User</members>
         <members>Analytics Cloud Security User</members>
         <members>Anypoint Integration</members>
+        <members>Auditor.Profile</members>
         <members>Authenticated Website</members>
         <members>B2B Reordering Portal Buyer Profile</members>
         <members>Chatter External User</members>
@@ -770,6 +773,7 @@
         <members>High Volume Customer Portal User</members>
         <members>HighVolumePortal</members>
         <members>Identity User</members>
+        <members>Investigator.Profile</members>
         <members>MarketingProfile</members>
         <members>Minimum Access - API Only Integrations</members>
         <members>Minimum Access - Salesforce</members>
