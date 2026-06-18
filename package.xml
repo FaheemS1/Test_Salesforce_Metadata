@@ -5,6 +5,9 @@
         <members>devedapp__DeveloperEditionUtilsTest</members>
         <members>devedapp__PostInstallScript</members>
         <members>devedapp__PostInstallScriptTest</members>
+        <members>PG_NEXA_Case_Intake_API</members>
+        <members>PG_NEXA_Follow_Up_Lookup_API</members>
+        <members>PG_NEXA_Integration_Error_Handler</members>
         <name>ApexClass</name>
     </types>
     <types>
