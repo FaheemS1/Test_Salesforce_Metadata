@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TokenExpiryFlow</fullName>
+    <label>Token Expiry Flow</label>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <connector>
+            <targetReference>ExpireTokens</targetReference>
+        </connector>
+        <object>Case</object>
+        <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <name>ScheduledNightly</name>
+            <intervalType>Days</intervalType>
+            <intervalValue>1</intervalValue>
+            <maxBatchSize>200</maxBatchSize>
+        </scheduledPaths>
+        <filters>
+            <field>PG_TokenCreatedDate__c</field>
+            <operator>LessThan</operator>
+            <value>
+                <dateValue>NOW() - 90</dateValue>
+            </value>
+        </filters>
+        <filterLogic>and</filterLogic>
+    </start>
+    <recordUpdates>
+        <name>ExpireTokens</name>
+        <label>Expire Tokens</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_AccessToken__c</field>
+            <value>
+                <nullValue/>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <actionCalls>
+        <name>LogExpiry</name>
+        <label>Log Expiry in History</label>
+        <actionName>LogCaseHistory</actionName>
+        <actionType>chatterPost</actionType>
+        <connector>
+            <targetReference>EndFlow</targetReference>
+        </connector>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+</Flow>

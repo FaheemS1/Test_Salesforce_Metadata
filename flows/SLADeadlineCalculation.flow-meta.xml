@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLADeadlineCalculation</fullName>
+    <label>SLA Deadline Calculation</label>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <connector>
+            <targetReference>DecisionCheck</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <decisions>
+        <name>DecisionCheck</name>
+        <label>Decision Check</label>
+        <defaultConnector>
+            <targetReference>BusinessDayCalculatorCall</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default</defaultConnectorLabel>
+        <rules>
+            <name>Priority1Critical</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P1 Critical</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>RecordUpdate</targetReference>
+            </connector>
+            <label>P1 Critical</label>
+        </rules>
+        <rules>
+            <name>Priority2High</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P2 High</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>RecordUpdateHigh</targetReference>
+            </connector>
+            <label>P2 High</label>
+        </rules>
+    </decisions>
+    <recordUpdates>
+        <name>RecordUpdate</name>
+        <label>Update Record for P1</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>CalculatedValue</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>RecordUpdateHigh</name>
+        <label>Update Record for P2</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>CalculatedValueHigh</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <actionCalls>
+        <name>BusinessDayCalculatorCall</name>
+        <label>Call Business Day Calculator</label>
+        <actionName>BusinessDayCalculator</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>FinalUpdate</targetReference>
+        </connector>
+        <inputParameters>
+            <name>date</name>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>businessDays</name>
+            <value>
+                <numberValue>10</numberValue>
+            </value>
+        </inputParameters>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <formulas>
+        <name>CalculatedValue</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW() + (1/24)</expression>
+    </formulas>
+    <formulas>
+        <name>CalculatedValueHigh</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW() + 3</expression>
+    </formulas>
+</Flow>
