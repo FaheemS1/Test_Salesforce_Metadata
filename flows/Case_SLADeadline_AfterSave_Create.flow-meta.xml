@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
+    <fullName>Case_SLADeadline_AfterSave_Create</fullName>
+    <label>Case SLA Deadline After Save Create</label>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <connector>
+            <targetReference>DecisionCheckPriority</targetReference>
+        </connector>
+        <filterLogic>no_conditions</filterLogic>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <decisions>
+        <name>DecisionCheckPriority</name>
+        <label>Check Priority</label>
+        <defaultConnector>
+            <targetReference>ApexBusinessDayCalc</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default</defaultConnectorLabel>
+        <rules>
+            <name>HighPriority</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P1 Critical</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>UpdateSLA1Day</targetReference>
+            </connector>
+            <label>1 Day SLA</label>
+        </rules>
+        <rules>
+            <name>ModeratePriority</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P2 High</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>UpdateSLA3Days</targetReference>
+            </connector>
+            <label>3 Days SLA</label>
+        </rules>
+    </decisions>
+    <formulas>
+        <name>OneDayFromNow</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW() + 1</expression>
+    </formulas>
+    <recordUpdates>
+        <name>UpdateSLA1Day</name>
+        <label>Update SLA 1 Day</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>OneDayFromNow</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <formulas>
+        <name>ThreeDaysFromNow</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW() + 3</expression>
+    </formulas>
+    <recordUpdates>
+        <name>UpdateSLA3Days</name>
+        <label>Update SLA 3 Days</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>ThreeDaysFromNow</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <actionCalls>
+        <name>ApexBusinessDayCalc</name>
+        <label>Calculate Business Day</label>
+        <actionName>BusinessDayCalculator</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>UpdateFromApexCalc</targetReference>
+        </connector>
+        <inputParameters>
+            <name>startDateParam</name>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+            <name>daysParam</name>
+            <value>
+                <numberValue>10</numberValue>
+            </value>
+        </inputParameters>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <recordUpdates>
+        <name>UpdateFromApexCalc</name>
+        <label>Update From Apex Calc</label>
+        <filterLogic>no_conditions</filterLogic>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>ApexBusinessDayCalc_output</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Case</object>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <variables>
+        <name>ApexBusinessDayCalc_output</name>
+        <dataType>DateTime</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>
