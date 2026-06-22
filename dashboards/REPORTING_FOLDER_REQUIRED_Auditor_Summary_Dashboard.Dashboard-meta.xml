@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dashboardType>SpecifiedUser</dashboardType>
+    <description>Auditor Summary Dashboard for PG Case analytics. GAPs: REPLACE REQUIRED tokens, deploy dashboard folder with or before dashboard.</description>
+    <isGridLayout>false</isGridLayout>
+    <leftSection>
+        <columnSize>Medium</columnSize>
+        <components>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <componentType>Bar</componentType>
+            <groupingColumn>Case.PG_Category__c</groupingColumn>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Cases by Category</title>
+        </components>
+        <components>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <componentType>Pie</componentType>
+            <groupingColumn>Case.Origin</groupingColumn>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Cases by Channel / Origin</title>
+        </components>
+        <components>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>SLA_COMPLIANCE_RATE_REQUIRED</column>
+            </chartSummary>
+            <componentType>Metric</componentType>
+            <groupingColumn>SLA_COMPLIANCE_GROUPING_REQUIRED</groupingColumn>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>SLA Compliance Rate</title>
+        </components>
+        <components>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <componentType>Line</componentType>
+            <groupingColumn>MONTH_GROUPING_REQUIRED</groupingColumn>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Open vs Closed by Month</title>
+        </components>
+        <components>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>AVERAGE_RESOLUTION_TIME_REQUIRED</column>
+            </chartSummary>
+            <componentType>Bar</componentType>
+            <groupingColumn>Case.Priority</groupingColumn>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Average Resolution Time by Priority</title>
+        </components>
+    </leftSection>
+    <runningUser>RUNNING_USER_REQUIRED</runningUser>
+    <title>Auditor Summary Dashboard</title>
+</Dashboard>

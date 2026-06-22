@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CaseNumber</field>
+        <field>Case.CreatedDate</field>
+        <field>Case.ClosedDate</field>
+        <field>Status</field>
+        <field>Priority</field>
+        <field>Case.Origin</field>
+        <field>Case.PG_Category__c</field>
+        <field>Case.PG_SLADeadline__c</field>
+        <field>PG_FIELDS_REQUIRED</field>
+    </columns>
+    <description>Compliance Export Report for MFIPPA/PIPEDA audit purposes. GAP: Case.PG_AccessToken__c excluded from export; GAP: CSV export, scheduled monthly delivery noted for post-deployment action.</description>
+    <format>Tabular</format>
+    <name>Compliance Export Report</name>
+    <reportType>REPORT_TYPE_REQUIRED</reportType>
+    <showDetails>true</showDetails>
+    <timeFrameFilter>
+        <dateColumn>DATE_FIELD_REQUIRED</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>
