@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Role xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>Auditor</fullName>
-    <description>Case record visibility supporting audit and compliance review</description>
-    <name>Auditor</name>
-</Role>
