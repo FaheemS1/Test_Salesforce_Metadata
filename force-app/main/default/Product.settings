@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ProductSettings>
-	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
-	<enableMySettings>false</enableMySettings>
-	<enableRevenueSchedule>false</enableRevenueSchedule>
-	<enableQuantitySchedule>false</enableQuantitySchedule>
-	<enableCascadeActivateToRelatedPrices>true</enableCascadeActivateToRelatedPrices>
-</ProductSettings>

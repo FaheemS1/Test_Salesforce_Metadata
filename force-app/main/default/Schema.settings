@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<SchemaSettings>
-	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
-	<enableAdvancedCSSecurity>true</enableAdvancedCSSecurity>
-	<enableAdvancedCMTSecurity>true</enableAdvancedCMTSecurity>
-	<enableSOSLOnCustomSettings>false</enableSOSLOnCustomSettings>
-	<enableListCustomSettingCreation>false</enableListCustomSettingCreation>
-</SchemaSettings>

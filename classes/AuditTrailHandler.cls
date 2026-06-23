@@ -1,1 +1,0 @@
-public class AuditTrailHandler { public static void log(String userId, String actionType, String objectName, Map<String, Object> oldValues, Map<String, Object> newValues) { /* Implementation here */ } }

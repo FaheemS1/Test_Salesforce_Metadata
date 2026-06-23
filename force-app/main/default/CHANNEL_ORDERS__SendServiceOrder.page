@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<apex:page>
-	<_action>{!redirect}</_action>
-	<_controller>CHANNEL_ORDERS.SendServiceOrderController</_controller>
-</apex:page>

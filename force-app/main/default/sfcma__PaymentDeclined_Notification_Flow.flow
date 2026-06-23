@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Flow>
-	<label>Payment Declined Notification Flow</label>
-	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
-	<apiVersion>49.0</apiVersion>
-	<processType>AutoLaunchedFlow</processType>
-</Flow>

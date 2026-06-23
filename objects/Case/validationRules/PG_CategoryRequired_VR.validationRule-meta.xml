@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>PG_CategoryRequired_VR</fullName>
-    <active>true</active>
-    <description>Require PG category on Case create.</description>
-    <errorConditionFormula>AND(ISNEW(), ISBLANK(PG_Category__c))</errorConditionFormula>
-    <errorDisplayField>PG_Category__c</errorDisplayField>
-    <errorMessage>Select a case category.</errorMessage>
-</ValidationRule>

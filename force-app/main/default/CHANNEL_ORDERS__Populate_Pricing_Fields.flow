@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Flow>
-	<label>Populate Pricing Fields</label>
-	<_xmlns>http://soap.sforce.com/2006/04/metadata</_xmlns>
-	<apiVersion>64.0</apiVersion>
-	<description>This flow is used to populated Fixed Price and Normalized Price fields based on pricing type</description>
-	<processType>AutoLaunchedFlow</processType>
-	<environments>Default</environments>
-</Flow>
