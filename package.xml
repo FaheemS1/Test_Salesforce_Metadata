@@ -311,6 +311,7 @@
         <members>PaymentLineInvoice</members>
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
+        <members>PG_Case__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
