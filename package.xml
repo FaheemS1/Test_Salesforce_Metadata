@@ -80,7 +80,11 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Case.PG_AccessToken__c</members>
+        <members>Case.PG_AnonymousFlag__c</members>
+        <members>Case.PG_Category__c</members>
         <members>Case.PG_Department__c</members>
+        <members>Case.PG_IntakeLanguage__c</members>
         <name>CustomField</name>
     </types>
     <types>

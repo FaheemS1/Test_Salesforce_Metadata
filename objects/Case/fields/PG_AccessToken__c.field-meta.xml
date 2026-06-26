@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>PG_AccessToken__c</fullName>
-    <label>PG Access Token</label>
-    <length>255</length>
+    <fullName>Case.PG_AccessToken__c</fullName>
+    <label>Access Token</label>
+    <type>EncryptedText</type>
     <required>false</required>
-    <type>Text</type>
+    <length>ACCESS_TOKEN_LENGTH_REQUIRED</length>
+    <encrypted>true</encrypted>
+    <description>Stores the one-time encrypted access token used for anonymous grievance tracking.</description>
 </CustomField>
