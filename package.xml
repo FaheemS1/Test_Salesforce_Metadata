@@ -774,6 +774,7 @@
         <members>Analytics Cloud Integration User</members>
         <members>Analytics Cloud Security User</members>
         <members>Anypoint Integration</members>
+        <members>Auditor</members>
         <members>Auditor.Profile</members>
         <members>Authenticated Website</members>
         <members>B2B Reordering Portal Buyer Profile</members>
@@ -801,6 +802,7 @@
         <members>High Volume Customer Portal User</members>
         <members>HighVolumePortal</members>
         <members>Identity User</members>
+        <members>Investigator</members>
         <members>Investigator.Profile</members>
         <members>MarketingProfile</members>
         <members>Minimum Access - API Only Integrations</members>
@@ -897,6 +899,7 @@
         <members>Role.SeniorInvestigator</members>
         <members>Role.SystemAdmin</members>
         <members>Senior_Investigator</members>
+        <members>SeniorInvestigator</members>
         <members>SVPCustomerServiceSupport</members>
         <members>SVPHumanResources</members>
         <members>SVPSalesMarketing</members>
