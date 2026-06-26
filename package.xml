@@ -1241,6 +1241,11 @@
         <name>SharingRules</name>
     </types>
     <types>
+        <members>Origin</members>
+        <members>Priority</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
         <members>AddressCountryCode-da</members>
         <members>AddressCountryCode-de</members>
         <members>AddressCountryCode-es</members>
