@@ -80,6 +80,10 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Case.PG_Department__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
         <members>CustomLabels</members>
         <name>CustomLabels</name>
     </types>
