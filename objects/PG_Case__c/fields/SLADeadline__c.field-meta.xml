@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Case__c.SLADeadline__c</fullName>
+    <label>SLA Deadline</label>
+    <type>DateTime</type>
+    <required>false</required>
+    <description>Set by SLA Calculation Flow on insert/update.</description>
+</CustomField>
