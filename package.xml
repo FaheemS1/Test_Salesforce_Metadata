@@ -78,6 +78,8 @@
     </types>
     <types>
         <members>Case.CaseNumber</members>
+        <members>Case.PG_Category__c</members>
+        <members>ClinicalData__c.Test__c</members>
         <name>CustomField</name>
     </types>
     <types>
