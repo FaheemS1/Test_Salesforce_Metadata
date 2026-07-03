@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case.PG_EstimatedValue__c</fullName>
+    <label>PG Estimated Value</label>
+    <type>Currency</type>
+    <required>false</required>
+    <precision>18</precision>
+    <scale>2</scale>
+    <description>Value must be greater than or equal to zero when provided.</description>
+</CustomField>
