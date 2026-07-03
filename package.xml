@@ -875,7 +875,9 @@
         <members>DirectorDirectSales</members>
         <members>EasternSalesTeam</members>
         <members>InstallationRepairServices</members>
+        <members>Investigator</members>
         <members>MarketingTeam</members>
+        <members>Senior_Investigator</members>
         <members>SVPCustomerServiceSupport</members>
         <members>SVPHumanResources</members>
         <members>SVPSalesMarketing</members>
