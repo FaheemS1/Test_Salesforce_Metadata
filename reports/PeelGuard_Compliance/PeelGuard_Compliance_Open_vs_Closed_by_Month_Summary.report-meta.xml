@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Case.CreatedDate</field>
+    </columns>
+    <columns>
+        <field>RowCount</field>
+    </columns>
+    <columns>
+        <field>CLOSED_COUNT_COLUMN_REQUIRED</field>
+    </columns>
+    <description>Open vs Closed by Month Summary for calendar month grouping. GAP: Closed Count column API name not yet confirmed.</description>
+    <format>Summary</format>
+    <name>Open vs Closed by Month Summary</name>
+    <reportType>Case</reportType>
+    <showDetails>true</showDetails>
+</Report>

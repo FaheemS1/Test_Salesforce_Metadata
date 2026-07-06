@@ -450,6 +450,10 @@
         <name>CustomTab</name>
     </types>
     <types>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Auditor_Summary_Dashboard</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
         <members>enablement/sfdcEnablement_EnablementWorkspace</members>
         <name>DigitalExperienceBundle</name>
     </types>
@@ -848,6 +852,15 @@
     <types>
         <members>ApexDevNet</members>
         <name>RemoteSiteSetting</name>
+    </types>
+    <types>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Avg_Resolution_Time_by_Priority_Summary</members>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Cases_by_Category_Summary</members>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Cases_by_Channel_Summary</members>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Compliance_Export_Report</members>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_Open_vs_Closed_by_Month_Summary</members>
+        <members>PeelGuard_Compliance/PeelGuard_Compliance_SLA_Compliance_Summary</members>
+        <name>Report</name>
     </types>
     <types>
         <members>flow_orchestration_log_ootb_crt_two_four_eight</members>
