@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Supervisor_Notification_on_P1_Case</fullName>
+    <label>Supervisor Notification on P1 Case</label>
+    <description>Triggered on Case creation or when Priority changes to P1 Critical; sends email and in-app notifications to Supervisor (Role) and Senior Investigator queue, and logs activity as a completed Task. GAP: Notification actions for Supervisor and Senior Investigator must exist.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <runInMode>UserOrSystemContext</runInMode>
+    <start>
+        <object>Case</object>
+        <triggerType>RecordAfterSave</triggerType>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <filters>
+            <field>Priority</field>
+            <operation>equals</operation>
+            <value>P1 Critical</value>
+        </filters>
+        <filterLogic>and</filterLogic>
+    </start>
+    <decisions>
+        <name>Is_P1_Case_Trigger</name>
+        <label>Is New or Priority Changed to P1?</label>
+        <rules>
+            <name>P1TriggerCondition</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValue>$Record.Priority</leftValue>
+                <operator>equals</operator>
+                <rightValue>P1 Critical</rightValue>
+            </conditions>
+            <connector>Send_Notifications</connector>
+        </rules>
+        <defaultConnector>
+        </defaultConnector>
+    </decisions>
+    <actionCalls>
+        <name>Send_Notifications</name>
+        <label>Send Notifications</label>
+        <actionType>emailAlert</actionType>
+        <actionName>Email_To_Supervisor_And_Senior_Investigator</actionName>
+        <connector>Create_Task</connector>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_InApp_Notifications</name>
+        <label>Send In-App Notifications</label>
+        <actionType>customNotification</actionType>
+        <actionName>InApp_Supervisor_Senior_Investigator</actionName>
+        <connector>Create_Task</connector>
+    </actionCalls>
+    <recordCreates>
+        <name>Create_Task</name>
+        <label>Create Task for Case Notification</label>
+        <object>Task</object>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>$Record.Id</value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>P1 Notification Sent</value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>Completed</value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>Owner of Case</value>
+        </inputAssignments>
+    </recordCreates>
+</Flow>
