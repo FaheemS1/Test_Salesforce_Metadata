@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Case.Origin</field>
+    </columns>
+    <columns>
+        <field>RowCount</field>
+    </columns>
+    <description>Cases by Channel Summary for dashboard component sourcing.</description>
+    <format>Summary</format>
+    <name>Cases by Channel Summary</name>
+    <reportType>Case</reportType>
+    <showDetails>true</showDetails>
+</Report>
