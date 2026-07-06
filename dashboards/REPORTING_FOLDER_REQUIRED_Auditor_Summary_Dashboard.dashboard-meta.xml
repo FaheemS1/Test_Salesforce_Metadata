@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <title>Auditor Summary Dashboard</title>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <runningUser>RUNNING_USER_REQUIRED</runningUser>
+    <isGridLayout>true</isGridLayout>
+    <leftSection>
+        <columnSize>4</columnSize>
+        <components>
+            <componentType>Bar</componentType>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Cases by Category</title>
+            <groupingColumn>PG_Category__c</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <showPercentage>false</showPercentage>
+        </components>
+        <components>
+            <componentType>Pie</componentType>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Cases by Channel / Origin</title>
+            <groupingColumn>Origin</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <showPercentage>true</showPercentage>
+        </components>
+        <components>
+            <componentType>Metric</componentType>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>SLA Compliance Rate</title>
+            <groupingColumn>SLA_COMPLIANCE_GROUPING_REQUIRED</groupingColumn>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>SLA_COMPLIANCE_RATE_REQUIRED</column>
+            </chartSummary>
+            <showPercentage>true</showPercentage>
+        </components>
+        <components>
+            <componentType>Line</componentType>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Open vs Closed by Month</title>
+            <groupingColumn>MONTH_GROUPING_REQUIRED</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+        </components>
+        <components>
+            <componentType>Bar</componentType>
+            <report>SOURCE_REPORT_REQUIRED</report>
+            <title>Average Resolution Time by Priority</title>
+            <groupingColumn>Priority</groupingColumn>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>y</axisBinding>
+                <column>AVERAGE_RESOLUTION_TIME_REQUIRED</column>
+            </chartSummary>
+            <showPercentage>false</showPercentage>
+        </components>
+    </leftSection>
+    <description>Dashboard filters for date range (DATE_FIELD_REQUIRED), category (PG_Category__c), department (DEPARTMENT_FIELD_REQUIRED) — GAP: Replace required field API names before deployment.</description>
+</Dashboard>

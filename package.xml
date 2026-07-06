@@ -451,6 +451,10 @@
         <name>CustomTab</name>
     </types>
     <types>
+        <members>REPORTING_FOLDER_REQUIRED_Auditor_Summary_Dashboard</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
         <members>enablement/sfdcEnablement_EnablementWorkspace</members>
         <name>DigitalExperienceBundle</name>
     </types>
@@ -854,6 +858,10 @@
     <types>
         <members>ApexDevNet</members>
         <name>RemoteSiteSetting</name>
+    </types>
+    <types>
+        <members>REPORTING_FOLDER_REQUIRED_Compliance_Export_Report</members>
+        <name>Report</name>
     </types>
     <types>
         <members>flow_orchestration_log_ootb_crt_two_four_eight</members>
