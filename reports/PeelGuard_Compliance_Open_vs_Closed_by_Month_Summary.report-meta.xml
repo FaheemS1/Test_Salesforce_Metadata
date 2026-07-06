@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>PG_FIELDS_REQUIRED</field>
+    </columns>
+    <description>Open vs Closed by Month Summary for dashboard component. GAP: REPORT_TYPE_REQUIRED — Report type missing. GAP: PG_FIELDS_REQUIRED — Columns missing. GAP: COUNT_CLOSED_COUNT_COLUMN_REQUIRED — Awaiting Closed Count column API name.</description>
+    <format>SUMMARY_REQUIRED</format>
+    <groupingsDown>
+        <field>Case.CreatedDate</field>
+    </groupingsDown>
+    <name>Open vs Closed by Month Summary</name>
+    <reportType>REPORT_TYPE_REQUIRED</reportType>
+    <showDetails>true</showDetails>
+</Report>

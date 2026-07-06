@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>PG_FIELDS_REQUIRED</field>
+    </columns>
+    <description>SLA Compliance Summary for dashboard component. GAP: REPORT_TYPE_REQUIRED — Report type missing. GAP: PG_FIELDS_REQUIRED — Columns missing. Confirm PG_SLACompliant__c exists before deploying.</description>
+    <format>SUMMARY_REQUIRED</format>
+    <name>SLA Compliance Summary</name>
+    <reportType>REPORT_TYPE_REQUIRED</reportType>
+    <showDetails>true</showDetails>
+</Report>
