@@ -451,9 +451,13 @@
         <name>CustomTab</name>
     </types>
     <types>
-        <members>PeelGuard_Compliance_Auditor_Summary_Dashboard</members>
+        <members>PeelGuard/PeelGuard_Compliance_Auditor_Summary_Dashboard</members>
         <members>REPORTING_FOLDER_REQUIRED_Auditor_Summary_Dashboard</members>
         <name>Dashboard</name>
+    </types>
+    <types>
+        <members>PeelGuard</members>
+        <name>DashboardFolder</name>
     </types>
     <types>
         <members>enablement/sfdcEnablement_EnablementWorkspace</members>

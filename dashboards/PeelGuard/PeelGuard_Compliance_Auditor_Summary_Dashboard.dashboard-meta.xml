@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <title>Auditor Summary Dashboard</title>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <runningUser>REPLACE_WITH_VALID_USERNAME_BEFORE_DEPLOY</runningUser>
+    <description>Auditor Summary Dashboard for PeelGuard Compliance. Contains components referencing Cases_by_Category_Summary, Cases_by_Channel_Summary, SLA_Compliance_Summary, Open_vs_Closed_by_Month_Summary, and Avg_Resolution_Time_by_Priority_Summary reports. Filters: Case.CreatedDate, Case.PG_Category__c, Case.PG_Department__c. All API names and running user must be confirmed before deployment.</description>
+    <isGridLayout>true</isGridLayout>
+    <leftSection>
+        <columnSize>Wide</columnSize>
+        <components>
+            <componentType>Bar</componentType>
+            <report>Cases_by_Category_Summary</report>
+            <title>Cases by Category</title>
+            <groupingColumn>PG_Category__c</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+        </components>
+        <components>
+            <componentType>Pie</componentType>
+            <report>Cases_by_Channel_Summary</report>
+            <title>Cases by Channel</title>
+            <groupingColumn>Origin</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+        </components>
+        <components>
+            <componentType>Metric</componentType>
+            <report>SLA_Compliance_Summary</report>
+            <title>SLA Compliance</title>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>SLA_COMPLIANCE_RATE_REQUIRED</column>
+            </chartSummary>
+        </components>
+        <components>
+            <componentType>Line</componentType>
+            <report>Open_vs_Closed_by_Month_Summary</report>
+            <title>Open vs Closed by Month</title>
+            <groupingColumn>CreatedDate</groupingColumn>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>RowCount</column>
+            </chartSummary>
+            <chartSummary>
+                <aggregate>Count</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>CLOSED_COUNT_FIELD_REQUIRED</column>
+            </chartSummary>
+        </components>
+        <components>
+            <componentType>Bar</componentType>
+            <report>Avg_Resolution_Time_by_Priority_Summary</report>
+            <title>Avg Resolution Time by Priority</title>
+            <groupingColumn>Priority</groupingColumn>
+            <chartSummary>
+                <aggregate>Average</aggregate>
+                <axisBinding>primary</axisBinding>
+                <column>AVERAGE_RESOLUTION_TIME_REQUIRED</column>
+            </chartSummary>
+        </components>
+    </leftSection>
+</Dashboard>
