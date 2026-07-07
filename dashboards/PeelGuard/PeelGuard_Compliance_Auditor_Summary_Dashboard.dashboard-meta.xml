@@ -2,69 +2,67 @@
 <Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
     <title>Auditor Summary Dashboard</title>
     <dashboardType>SpecifiedUser</dashboardType>
-    <runningUser>REPLACE_WITH_VALID_USERNAME_BEFORE_DEPLOY</runningUser>
-    <description>Auditor Summary Dashboard for PeelGuard Compliance. Contains components referencing Cases_by_Category_Summary, Cases_by_Channel_Summary, SLA_Compliance_Summary, Open_vs_Closed_by_Month_Summary, and Avg_Resolution_Time_by_Priority_Summary reports. Filters: Case.CreatedDate, Case.PG_Category__c, Case.PG_Department__c. All API names and running user must be confirmed before deployment.</description>
-    <isGridLayout>true</isGridLayout>
+    <runningUser>RUNNING_USER_REQUIRED</runningUser>
     <leftSection>
-        <columnSize>Wide</columnSize>
+        <columnSize>12</columnSize>
         <components>
             <componentType>Bar</componentType>
-            <report>Cases_by_Category_Summary</report>
             <title>Cases by Category</title>
-            <groupingColumn>PG_Category__c</groupingColumn>
+            <report>PeelGuard_Compliance/Cases_by_Category_Summary</report>
+            <groupingColumn>Case.PG_Category__c</groupingColumn>
             <chartSummary>
-                <aggregate>Count</aggregate>
-                <axisBinding>primary</axisBinding>
                 <column>RowCount</column>
+                <axisBinding>y</axisBinding>
             </chartSummary>
+            <showPercentage>false</showPercentage>
         </components>
         <components>
             <componentType>Pie</componentType>
-            <report>Cases_by_Channel_Summary</report>
-            <title>Cases by Channel</title>
-            <groupingColumn>Origin</groupingColumn>
+            <title>Cases by Channel / Origin</title>
+            <report>PeelGuard_Compliance/Cases_by_Channel_Summary</report>
+            <groupingColumn>Case.Origin</groupingColumn>
             <chartSummary>
-                <aggregate>Count</aggregate>
-                <axisBinding>primary</axisBinding>
                 <column>RowCount</column>
+                <axisBinding>y</axisBinding>
             </chartSummary>
+            <showPercentage>true</showPercentage>
         </components>
+    </leftSection>
+    <middleSection>
+        <columnSize>12</columnSize>
         <components>
             <componentType>Metric</componentType>
-            <report>SLA_Compliance_Summary</report>
-            <title>SLA Compliance</title>
+            <title>SLA Compliance Rate</title>
+            <report>PeelGuard_Compliance/SLA_Compliance_Summary</report>
             <chartSummary>
                 <aggregate>Average</aggregate>
-                <axisBinding>primary</axisBinding>
-                <column>SLA_COMPLIANCE_RATE_REQUIRED</column>
+                <column>PG_SLACompliant__c</column>
+                <axisBinding>y</axisBinding>
             </chartSummary>
+            <showPercentage>true</showPercentage>
         </components>
         <components>
             <componentType>Line</componentType>
-            <report>Open_vs_Closed_by_Month_Summary</report>
             <title>Open vs Closed by Month</title>
-            <groupingColumn>CreatedDate</groupingColumn>
+            <report>PeelGuard_Compliance/Open_vs_Closed_by_Month_Summary</report>
+            <groupingColumn>Case.CreatedDate</groupingColumn>
             <chartSummary>
-                <aggregate>Count</aggregate>
-                <axisBinding>primary</axisBinding>
                 <column>RowCount</column>
-            </chartSummary>
-            <chartSummary>
-                <aggregate>Count</aggregate>
-                <axisBinding>primary</axisBinding>
-                <column>CLOSED_COUNT_FIELD_REQUIRED</column>
+                <axisBinding>y</axisBinding>
             </chartSummary>
         </components>
         <components>
             <componentType>Bar</componentType>
-            <report>Avg_Resolution_Time_by_Priority_Summary</report>
-            <title>Avg Resolution Time by Priority</title>
-            <groupingColumn>Priority</groupingColumn>
+            <title>Average Resolution Time by Priority</title>
+            <report>PeelGuard_Compliance/Avg_Resolution_Time_by_Priority_Summary</report>
+            <groupingColumn>Case.Priority</groupingColumn>
             <chartSummary>
                 <aggregate>Average</aggregate>
-                <axisBinding>primary</axisBinding>
-                <column>AVERAGE_RESOLUTION_TIME_REQUIRED</column>
+                <column>PG_ResolutionTimeDays__c</column>
+                <axisBinding>y</axisBinding>
             </chartSummary>
+            <showPercentage>false</showPercentage>
         </components>
-    </leftSection>
+    </middleSection>
+    <description>Presents auditors with a summarized view of PG Case volume, source channel, SLA compliance, case lifecycle trend, and resolution performance. GAP: Dashboard filters (date range: Case.CreatedDate, category: Case.PG_Category__c, department: Case.PG_ProgramArea__c) require deployable dashboard filter metadata; not included in Salesforce DX without explicit filter configuration. GAP: Running user not supplied. GAP: Source Reports for dashboard components must exist.</description>
 </Dashboard>
