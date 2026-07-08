@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLA_Breach_Escalation_Flow</fullName>
+    <label>SLA Breach Escalation Flow</label>
+    <description>Every 1 hour, finds open Cases with missed SLA deadlines. Escalates Case.Priority unless 'P1 Critical' and notifies Senior Investigator queue.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <label>Hourly Schedule</label>
+            <frequency>Hour</frequency>
+            <interval>1</interval>
+        </scheduledPaths>
+    </start>
+    <recordLookups>
+        <name>Find_SLA_Breaches</name>
+        <label>Find Cases with SLA Breach</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_SLADeadline__c</field>
+            <operator>LessThan</operator>
+            <value>{!$Flow.CurrentDateTime}</value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>NotEqualTo</operator>
+            <value>Closed</value>
+        </filters>
+        <outputReference>varCases</outputReference>
+        <outputReferenceType>Collection</outputReferenceType>
+    </recordLookups>
+    <loops>
+        <name>Loop_BreachedCases</name>
+        <collectionReference>varCases</collectionReference>
+        <direction>FirstToLast</direction>
+        <iterationOrder>Asc</iterationOrder>
+        <connector>Decision_EscalatePriority</connector>
+    </loops>
+    <decisions>
+        <name>Decision_EscalatePriority</name>
+        <label>Check if not P1 Critical</label>
+        <rules>
+            <name>EscalatePriority</name>
+            <conditions>
+                <leftValue>{!Loop_BreachedCases.Priority}</leftValue>
+                <operator>NotEqualTo</operator>
+                <rightValue>P1 Critical</rightValue>
+            </conditions>
+            <connector>EscalatePriority_Assign</connector>
+        </rules>
+        <defaultConnector>NotifySeniorInvestigator</defaultConnector>
+    </decisions>
+    <assignments>
+        <name>EscalatePriority_Assign</name>
+        <assignmentItems>
+            <field>{!Loop_BreachedCases.Priority}</field>
+            <value>NEXT_ESCALATION_TIER_REQUIRED</value>
+        </assignmentItems>
+        <connector>EscalatePriority_Update</connector>
+    </assignments>
+    <recordUpdates>
+        <name>EscalatePriority_Update</name>
+        <label>Update Escalated Priority</label>
+        <object>Case</object>
+        <filters>
+            <field>Id</field>
+            <operator>equals</operator>
+            <value>{!Loop_BreachedCases.Id}</value>
+        </filters>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>{!Loop_BreachedCases.Priority}</value>
+        </inputAssignments>
+        <connector>NotifySeniorInvestigator</connector>
+    </recordUpdates>
+    <actionCalls>
+        <name>NotifySeniorInvestigator</name>
+        <actionType>emailAlert</actionType>
+        <actionName>SENIOR_INVESTIGATOR_QUEUE_NOTIFICATION_REQUIRED</actionName>
+    </actionCalls>
+</Flow>
