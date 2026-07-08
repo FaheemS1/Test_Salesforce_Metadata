@@ -3,6 +3,7 @@
     <title>Auditor Summary Dashboard</title>
     <dashboardType>SpecifiedUser</dashboardType>
     <runningUser>faheem.shaffie.c7b91163a264@agentforce.com</runningUser>
+    <isGridLayout>true</isGridLayout>
     <leftSection>
         <columnSize>Wide</columnSize>
         <components>
@@ -10,33 +11,35 @@
             <title>Cases by Category</title>
             <report>PeelGuard_Compliance/Cases_by_Category_Summary</report>
             <groupingColumn>Case.PG_Category__c</groupingColumn>
-            <showPercentage>false</showPercentage>
             <chartSummary>
-                <column>RowCount</column>
+                <aggregate>RowCount</aggregate>
                 <axisBinding>y</axisBinding>
+                <column>RowCount</column>
             </chartSummary>
+            <showPercentage>false</showPercentage>
         </components>
         <components>
             <componentType>Pie</componentType>
-            <title>Cases by Channel</title>
+            <title>Cases by Channel / Origin</title>
             <report>PeelGuard_Compliance/Cases_by_Channel_Summary</report>
             <groupingColumn>Case.Origin</groupingColumn>
-            <showPercentage>true</showPercentage>
             <chartSummary>
-                <column>RowCount</column>
+                <aggregate>RowCount</aggregate>
                 <axisBinding>y</axisBinding>
+                <column>RowCount</column>
             </chartSummary>
+            <showPercentage>true</showPercentage>
         </components>
         <components>
             <componentType>Metric</componentType>
-            <title>SLA Compliance</title>
+            <title>SLA Compliance Rate</title>
             <report>PeelGuard_Compliance/SLA_Compliance_Summary</report>
-            <showPercentage>true</showPercentage>
             <chartSummary>
                 <aggregate>Average</aggregate>
-                <column>PG_SLACompliant__c</column>
                 <axisBinding>y</axisBinding>
+                <column>PG_SLACompliant__c</column>
             </chartSummary>
+            <showPercentage>true</showPercentage>
         </components>
         <components>
             <componentType>Line</componentType>
@@ -44,33 +47,22 @@
             <report>PeelGuard_Compliance/Open_vs_Closed_by_Month_Summary</report>
             <groupingColumn>Case.CreatedDate</groupingColumn>
             <chartSummary>
-                <column>RowCount</column>
+                <aggregate>RowCount</aggregate>
                 <axisBinding>y</axisBinding>
+                <column>RowCount</column>
             </chartSummary>
         </components>
         <components>
             <componentType>Bar</componentType>
-            <title>Avg Resolution Time by Priority</title>
+            <title>Average Resolution Time by Priority</title>
             <report>PeelGuard_Compliance/Avg_Resolution_Time_by_Priority_Summary</report>
             <groupingColumn>Case.Priority</groupingColumn>
-            <showPercentage>false</showPercentage>
             <chartSummary>
                 <aggregate>Average</aggregate>
-                <column>PG_ResolutionTimeDays__c</column>
                 <axisBinding>y</axisBinding>
+                <column>PG_ResolutionTimeDays__c</column>
             </chartSummary>
+            <showPercentage>false</showPercentage>
         </components>
     </leftSection>
-    <dashboardFilters>
-        <name>Case.CreatedDate</name>
-        <type>Date</type>
-    </dashboardFilters>
-    <dashboardFilters>
-        <name>Case.PG_Category__c</name>
-        <type>Category</type>
-    </dashboardFilters>
-    <dashboardFilters>
-        <name>Case.PG_ProgramArea__c</name>
-        <type>Department</type>
-    </dashboardFilters>
 </Dashboard>

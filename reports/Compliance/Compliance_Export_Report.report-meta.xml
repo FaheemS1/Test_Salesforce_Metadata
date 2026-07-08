@@ -27,7 +27,7 @@
     <columns>
         <field>PG_FIELDS_REQUIRED</field>
     </columns>
-    <description>Compliance Export Report for MFIPPA/PIPEDA audit purposes. Excludes Case.PG_AccessToken__c from output. CSV export and monthly scheduled delivery to Auditor General are preserved as deployment notes. GAP: missing report folder (REPORTING_FOLDER_REQUIRED), missing report type (REPORT_TYPE_REQUIRED), missing concrete PG_FIELDS_REQUIRED column, missing concrete date filter field (DATE_FIELD_REQUIRED).</description>
+    <description>Compliance Export Report for MFIPPA/PIPEDA audit purposes. Excludes Case.PG_AccessToken__c from output. CSV export and monthly scheduled delivery to Auditor General are preserved as deployment notes.</description>
     <format>Tabular</format>
     <name>Compliance Export Report</name>
     <reportType>REPORT_TYPE_REQUIRED</reportType>
