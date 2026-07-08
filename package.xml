@@ -454,10 +454,6 @@
         <name>Dashboard</name>
     </types>
     <types>
-        <members>Compliance</members>
-        <name>DashboardFolder</name>
-    </types>
-    <types>
         <members>enablement/sfdcEnablement_EnablementWorkspace</members>
         <name>DigitalExperienceBundle</name>
     </types>
@@ -878,10 +874,6 @@
         <members>REPORTING_FOLDER_REQUIRED/PeelGuard_Compliance_Open_vs_Closed_by_Month_Summary</members>
         <members>REPORTING_FOLDER_REQUIRED/PeelGuard_Compliance_SLA_Compliance_Summary</members>
         <name>Report</name>
-    </types>
-    <types>
-        <members>Compliance</members>
-        <name>ReportFolder</name>
     </types>
     <types>
         <members>flow_orchestration_log_ootb_crt_two_four_eight</members>
