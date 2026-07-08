@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Role xmlns="http://soap.sforce.com/2006/04/metadata">
-    <description>Salesforce role for Senior Investigator in the Security &amp; Access Model.</description>
-    <name>Senior Investigator</name>
-    <parentRole>System_Admin</parentRole>
-</Role>
