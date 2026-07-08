@@ -5,10 +5,11 @@
     <runningUser>faheem.shaffie.c7b91163a264@agentforce.com</runningUser>
     <isGridLayout>true</isGridLayout>
     <leftSection>
+        <columnSize>Wide</columnSize>
         <components>
             <componentType>Bar</componentType>
-            <report>PeelGuard_Compliance/Cases_by_Category_Summary</report>
             <title>Cases by Category</title>
+            <report>PeelGuard_Compliance/Cases_by_Category_Summary</report>
             <groupingColumn>Case.PG_Category__c</groupingColumn>
             <chartSummary>
                 <aggregate>RowCount</aggregate>
@@ -19,8 +20,8 @@
         </components>
         <components>
             <componentType>Pie</componentType>
-            <report>PeelGuard_Compliance/Cases_by_Channel_Summary</report>
             <title>Cases by Channel / Origin</title>
+            <report>PeelGuard_Compliance/Cases_by_Channel_Summary</report>
             <groupingColumn>Case.Origin</groupingColumn>
             <chartSummary>
                 <aggregate>RowCount</aggregate>
@@ -31,8 +32,8 @@
         </components>
         <components>
             <componentType>Metric</componentType>
-            <report>PeelGuard_Compliance/SLA_Compliance_Summary</report>
             <title>SLA Compliance Rate</title>
+            <report>PeelGuard_Compliance/SLA_Compliance_Summary</report>
             <chartSummary>
                 <aggregate>Average</aggregate>
                 <axisBinding>y</axisBinding>
@@ -42,8 +43,8 @@
         </components>
         <components>
             <componentType>Line</componentType>
-            <report>PeelGuard_Compliance/Open_vs_Closed_by_Month_Summary</report>
             <title>Open vs Closed by Month</title>
+            <report>PeelGuard_Compliance/Open_vs_Closed_by_Month_Summary</report>
             <groupingColumn>Case.CreatedDate</groupingColumn>
             <chartSummary>
                 <aggregate>RowCount</aggregate>
@@ -53,8 +54,8 @@
         </components>
         <components>
             <componentType>Bar</componentType>
-            <report>PeelGuard_Compliance/Avg_Resolution_Time_by_Priority_Summary</report>
             <title>Average Resolution Time by Priority</title>
+            <report>PeelGuard_Compliance/Avg_Resolution_Time_by_Priority_Summary</report>
             <groupingColumn>Case.Priority</groupingColumn>
             <chartSummary>
                 <aggregate>Average</aggregate>
@@ -64,5 +65,4 @@
             <showPercentage>false</showPercentage>
         </components>
     </leftSection>
-    <description>Auditor Summary Dashboard showing key compliance and case metrics. GAP: dashboard filters metadata not supplied; GAP: leftSection layout columnSize not supported as numeric in metadata.</description>
 </Dashboard>
