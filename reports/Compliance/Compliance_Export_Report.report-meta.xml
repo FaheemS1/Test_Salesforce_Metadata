@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CaseNumber</field>
+    </columns>
+    <columns>
+        <field>Case.CreatedDate</field>
+    </columns>
+    <columns>
+        <field>Case.ClosedDate</field>
+    </columns>
+    <columns>
+        <field>Status</field>
+    </columns>
+    <columns>
+        <field>Priority</field>
+    </columns>
+    <columns>
+        <field>Case.Origin</field>
+    </columns>
+    <columns>
+        <field>Case.PG_Category__c</field>
+    </columns>
+    <columns>
+        <field>Case.PG_SLADeadline__c</field>
+    </columns>
+    <columns>
+        <field>PG_FIELDS_REQUIRED</field>
+    </columns>
+    <description>Compliance Export Report for MFIPPA/PIPEDA audit purposes. Excludes Case.PG_AccessToken__c from output. CSV export and monthly scheduled delivery to Auditor General are preserved as deployment notes. GAP: REPORT_TYPE_REQUIRED — report type must be provided. GAP: PG_FIELDS_REQUIRED — field list must be finalized. GAP: DATE_FIELD_REQUIRED — time frame filter column must be provided.</description>
+    <format>Tabular</format>
+    <name>Compliance Export Report</name>
+    <reportType>REPORT_TYPE_REQUIRED</reportType>
+    <showDetails>true</showDetails>
+    <timeFrameFilter>
+        <dateColumn>DATE_FIELD_REQUIRED</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>
