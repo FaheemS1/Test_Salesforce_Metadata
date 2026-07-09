@@ -82,6 +82,14 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Case.PG_AccessToken__c</members>
+        <members>Case.PG_AnonymousFlag__c</members>
+        <members>Case.PG_Category__c</members>
+        <members>Case.PG_Department__c</members>
+        <members>Case.PG_EstimatedValue__c</members>
+        <members>Case.PG_IntakeLanguage__c</members>
+        <members>Case.PG_Outcome__c</members>
+        <members>Case.PG_SLADeadline__c</members>
         <members>PG_Case__c.ClosureReason__c</members>
         <members>PG_Case__c.Priority__c</members>
         <members>PG_Case__c.SLADeadline__c</members>
@@ -1257,6 +1265,11 @@
         <members>WorkType</members>
         <members>WorkTypeGroup</members>
         <name>SharingRules</name>
+    </types>
+    <types>
+        <members>CaseOrigin</members>
+        <members>CasePriority</members>
+        <name>StandardValueSet</name>
     </types>
     <types>
         <members>AddressCountryCode-da</members>
