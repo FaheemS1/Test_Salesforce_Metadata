@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Supervisor_Notification_on_P1_Case</fullName>
+    <label>Supervisor Notification on P1 Case</label>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+        <filters>
+            <field>Priority</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>P1 Critical</stringValue>
+            </value>
+        </filters>
+    </start>
+    <actionCalls>
+        <name>EmailSupervisor</name>
+        <label>Email Supervisor</label>
+        <actionType>emailAlert</actionType>
+        <actionName>SUPERVISOR_EMAIL_ALERT_REQUIRED</actionName>
+    </actionCalls>
+    <actionCalls>
+        <name>EmailSeniorInvestigatorQueue</name>
+        <label>Email Senior Investigator Queue</label>
+        <actionType>emailAlert</actionType>
+        <actionName>SENIOR_INVESTIGATOR_QUEUE_EMAIL_ALERT_REQUIRED</actionName>
+    </actionCalls>
+    <actionCalls>
+        <name>InAppSupervisor</name>
+        <label>In-App Supervisor Notification</label>
+        <actionType>customNotification</actionType>
+        <actionName>SUPERVISOR_INAPP_NOTIFICATION_REQUIRED</actionName>
+    </actionCalls>
+    <actionCalls>
+        <name>InAppSeniorInvestigatorQueue</name>
+        <label>In-App Senior Investigator Notification</label>
+        <actionType>customNotification</actionType>
+        <actionName>SENIOR_INVESTIGATOR_QUEUE_INAPP_NOTIFICATION_REQUIRED</actionName>
+    </actionCalls>
+    <recordCreates>
+        <name>TaskLogging</name>
+        <label>Create Task</label>
+        <object>Task</object>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>P1 Notification Sent</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Completed</stringValue>
+            </value>
+        </inputAssignments>
+    </recordCreates>
+    <status>Active</status>
+</Flow>

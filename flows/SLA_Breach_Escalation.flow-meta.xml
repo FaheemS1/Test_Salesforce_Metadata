@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLA_Breach_Escalation</fullName>
+    <label>SLA Breach Escalation</label>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <schedule>
+            <frequency>Every_1_Hours</frequency>
+            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
+            <startTime>SCHEDULE_START_TIME_REQUIRED</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <recordLookups>
+        <name>EscalationCasesLookup</name>
+        <label>Lookup SLA Breached Open Cases</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_SLADeadline__c</field>
+            <operator>LessThan</operator>
+            <value>
+                <elementReference>NOW()</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>Closed</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <decisions>
+        <name>EscalationDecision</name>
+        <label>Escalation Branching</label>
+        <rules>
+            <name>NotP1Critical</name>
+            <label>Priority Not P1 Critical</label>
+            <conditionLogic>AND</conditionLogic>
+            <conditions>
+                <leftValueReference>EscalationCasesLookup.Priority</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>P1 Critical</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PriorityEscalationAssignment</targetReference>
+            </connector>
+        </rules>
+        <defaultConnector>
+            <targetReference>EndNode</targetReference>
+        </defaultConnector>
+    </decisions>
+    <assignments>
+        <name>PriorityEscalationAssignment</name>
+        <label>Escalate Priority</label>
+        <assignmentItems>
+            <assignToReference>EscalationCasesLookup.Priority</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>NEXT_ESCALATION_TIER_REQUIRED</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <actionCalls>
+        <name>NotifySeniorInvestigatorQueue</name>
+        <label>Notify Senior Investigator Queue</label>
+        <actionType>emailAlert</actionType>
+        <actionName>SENIOR_INVESTIGATOR_QUEUE_NOTIFICATION_REQUIRED</actionName>
+    </actionCalls>
+    <status>Active</status>
+</Flow>

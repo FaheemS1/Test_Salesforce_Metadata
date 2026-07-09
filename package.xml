@@ -515,11 +515,15 @@
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>Anonymous_Follow_Up_Token_Expiry</members>
         <members>Anonymous_Followup_Token_Expiry_Flow</members>
         <members>Anonymous_Reporter_Token_Only_Access_Enforcement</members>
         <members>PG_SLADeadline_Calculation_Flow</members>
         <members>sfdc_default_ReportExport_Protection_Flow</members>
+        <members>SLA_Breach_Escalation</members>
         <members>SLA_Breach_Escalation_Flow</members>
+        <members>SLA_Deadline_Calculation</members>
+        <members>Supervisor_Notification_on_P1_Case</members>
         <members>Supervisor_Notification_P1_Case_Flow</members>
         <name>Flow</name>
     </types>

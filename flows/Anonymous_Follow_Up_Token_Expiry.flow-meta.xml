@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Anonymous_Follow_Up_Token_Expiry</fullName>
+    <label>Anonymous Follow Up Token Expiry</label>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
+            <startTime>00:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <recordLookups>
+        <name>TokenExpiryLookup</name>
+        <label>Find Expired Access Tokens</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_AccessToken__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>
+                </stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>PG_TokenCreatedDate__c</field>
+            <operator>LessThan</operator>
+            <value>
+                <expression>DATEVALUE(NOW()) - 90</expression>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <assignments>
+        <name>NullifyAccessToken</name>
+        <label>Nullify PG_AccessToken__c</label>
+        <assignmentItems>
+            <assignToReference>TokenExpiryLookup.PG_AccessToken__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>
+                </stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <recordUpdates>
+        <name>UpdateExpiredTokens</name>
+        <label>Update Expired Tokens</label>
+        <object>Case</object>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>TokenExpiryLookup.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>PG_AccessToken__c</field>
+            <value>
+                <stringValue>
+                </stringValue>
+            </value>
+        </inputAssignments>
+    </recordUpdates>
+    <status>Active</status>
+</Flow>
