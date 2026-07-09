@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLA_Deadline_Calculation</fullName>
+    <label>SLA Deadline Calculation</label>
+    <description>Automatically set Case.PG_SLADeadline__c on creation using priority: P1=NOW()+1, P2=NOW()+3, Default uses BusinessDayCalculator Apex class for 10 business days per REQ-001.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <object>Case</object>
+        <triggerType>RecordAfterSave</triggerType>
+        <recordTriggerType>Create</recordTriggerType>
+        <filterLogic>None</filterLogic>
+    </start>
+    <decisions>
+        <name>PriorityDecision</name>
+        <label>Priority Decision</label>
+        <outcomes>
+            <name>P1_Critical</name>
+            <connector>AssignP1</connector>
+            <conditions>
+                <leftValue>$Record.Priority</leftValue>
+                <operator>EqualTo</operator>
+                <rightValue>P1 Critical</rightValue>
+            </conditions>
+        </outcomes>
+        <outcomes>
+            <name>P2_High</name>
+            <connector>AssignP2</connector>
+            <conditions>
+                <leftValue>$Record.Priority</leftValue>
+                <operator>EqualTo</operator>
+                <rightValue>P2 High</rightValue>
+            </conditions>
+        </outcomes>
+        <defaultConnector>AssignP3</defaultConnector>
+    </decisions>
+    <assignments>
+        <name>AssignP1</name>
+        <label>Assign P1 Critical SLA Deadline</label>
+        <connector>UpdateSLAField</connector>
+        <assignments>
+            <assignToReference>$Record.PG_SLADeadline__c</assignToReference>
+            <value>{!$Flow.CurrentDateTime}+1</value>
+        </assignments>
+    </assignments>
+    <assignments>
+        <name>AssignP2</name>
+        <label>Assign P2 High SLA Deadline</label>
+        <connector>UpdateSLAField</connector>
+        <assignments>
+            <assignToReference>$Record.PG_SLADeadline__c</assignToReference>
+            <value>{!$Flow.CurrentDateTime}+3</value>
+        </assignments>
+    </assignments>
+    <actionCalls>
+        <name>AssignP3</name>
+        <label>Call BusinessDayCalculator Apex for Default</label>
+        <actionType>apex</actionType>
+        <actionName>BusinessDayCalculator</actionName>
+        <connector>UpdateSLAField</connector>
+        <values>
+            <name>startDate</name>
+            <value>{!$Flow.CurrentDateTime}</value>
+        </values>
+        <values>
+            <name>numberOfDays</name>
+            <value>10</value>
+        </values>
+        <outputParameters>
+            <name>ResultDate</name>
+            <assignToReference>flowResultBusinessDay</assignToReference>
+        </outputParameters>
+    </actionCalls>
+    <recordUpdates>
+        <name>UpdateSLAField</name>
+        <label>Update SLA Deadline on Case</label>
+        <object>Case</object>
+        <criteria>None</criteria>
+        <recordId>$Record.Id</recordId>
+        <fieldValues>
+            <field>PG_SLADeadline__c</field>
+            <value>{!flowResultBusinessDay}</value>
+        </fieldValues>
+    </recordUpdates>
+</Flow>

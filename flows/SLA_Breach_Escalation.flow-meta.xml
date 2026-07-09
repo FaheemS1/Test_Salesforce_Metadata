@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLA_Breach_Escalation</fullName>
+    <label>SLA Breach Escalation</label>
+    <description>Hourly: If Case.PG_SLADeadline__c &lt; NOW() and Case.Status != 'Closed', escalate Case.Priority if needed; notify Senior Investigator queue per REQ-002.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <object>Case</object>
+        <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <label>Hourly Schedule</label>
+            <schedule>
+                <frequency>Hour</frequency>
+                <interval>1</interval>
+            </schedule>
+        </scheduledPaths>
+    </start>
+    <recordLookups>
+        <name>FindCasesPastSLA</name>
+        <label>Find Cases Out of SLA</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_SLADeadline__c</field>
+            <operator>LessThan</operator>
+            <value>{!$Flow.CurrentDateTime}</value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>NotEqualTo</operator>
+            <value>Closed</value>
+        </filters>
+    </recordLookups>
+    <decisions>
+        <name>EscalationDecision</name>
+        <label>Escalate if Priority &lt;&gt; 'P1 Critical'</label>
+        <outcomes>
+            <name>Escalate</name>
+            <connector>EscalatePriority</connector>
+            <conditions>
+                <leftValue>$Record.Priority</leftValue>
+                <operator>NotEqualTo</operator>
+                <rightValue>P1 Critical</rightValue>
+            </conditions>
+        </outcomes>
+        <defaultConnector>NotifyQueue</defaultConnector>
+    </decisions>
+    <assignments>
+        <name>EscalatePriority</name>
+        <label>Assign Next Tier Priority</label>
+        <connector>NotifyQueue</connector>
+        <assignments>
+            <assignToReference>$Record.Priority</assignToReference>
+            <value>REQUIRED_NEXT_ESCALATION_TIER</value>
+        </assignments>
+    </assignments>
+    <actionCalls>
+        <name>NotifyQueue</name>
+        <label>Notify Senior Investigator Queue</label>
+        <actionType>emailAlert</actionType>
+        <actionName>Notify_Senior_Investigator_Queue</actionName>
+    </actionCalls>
+    <recordUpdates>
+        <name>UpdatePriority</name>
+        <label>Update Case Priority</label>
+        <object>Case</object>
+        <criteria>None</criteria>
+        <fieldValues>
+            <field>Priority</field>
+            <value>{!$Record.Priority}</value>
+        </fieldValues>
+        <recordId>$Record.Id</recordId>
+    </recordUpdates>
+</Flow>
