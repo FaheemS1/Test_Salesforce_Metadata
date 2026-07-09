@@ -2,52 +2,84 @@
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Supervisor_Notification_on_P1_Case</fullName>
     <label>Supervisor Notification on P1 Case</label>
-    <description>Notify Supervisor role and Senior Investigator queue, log Task 'P1 Notification Sent' when Case Priority is P1 Critical on create or update per REQ-003.</description>
+    <description>Send email and in-app notifications to Supervisor role and Senior Investigator queue; log completed Task on Case when created or Priority changed to P1 Critical. GAP: Supervisor role and Senior Investigator queue email/in-app action configuration must be confirmed; Task field mapping should be verified.</description>
     <processType>AutoLaunchedFlow</processType>
     <status>Active</status>
     <start>
         <object>Case</object>
-        <triggerType>RecordAfterSave</triggerType>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
         <filters>
             <field>Priority</field>
-            <operator>EqualTo</operator>
+            <operator>equals</operator>
             <value>P1 Critical</value>
         </filters>
         <filters>
-            <field>ISNEW()</field>
-            <operator>EqualTo</operator>
-            <value>true</value>
-        </filters>
-        <filters>
-            <field>ISCHANGED(Priority)</field>
-            <operator>EqualTo</operator>
+            <field>ISNEW_OR_PRIORITY_CHANGED</field>
+            <operator>equals</operator>
             <value>true</value>
         </filters>
     </start>
     <actionCalls>
-        <name>NotifySupervisor</name>
-        <label>Notify Supervisor Role</label>
+        <name>Email_Supervisor</name>
+        <label>Email Notification to Supervisor Role</label>
         <actionType>emailAlert</actionType>
-        <actionName>Notify_Supervisor_Role</actionName>
+        <actionName>Supervisor_Email_Alert</actionName>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>{!$Record.Id}</value>
+        </inputParameters>
+        <connector>Email_Senior_Investigator</connector>
     </actionCalls>
     <actionCalls>
-        <name>NotifySeniorInvestigatorQueue</name>
-        <label>Notify Senior Investigator Queue</label>
+        <name>Email_Senior_Investigator</name>
+        <label>Email Notification to Senior Investigator Queue</label>
         <actionType>emailAlert</actionType>
-        <actionName>Notify_Senior_Investigator_Queue</actionName>
+        <actionName>Senior_Investigator_Queue_Alert</actionName>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>{!$Record.Id}</value>
+        </inputParameters>
+        <connector>InApp_Supervisor</connector>
+    </actionCalls>
+    <actionCalls>
+        <name>InApp_Supervisor</name>
+        <label>In-App Notification to Supervisor Role</label>
+        <actionType>customNotification</actionType>
+        <actionName>Supervisor_InApp_Notification</actionName>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>{!$Record.Id}</value>
+        </inputParameters>
+        <connector>InApp_Senior_Investigator</connector>
+    </actionCalls>
+    <actionCalls>
+        <name>InApp_Senior_Investigator</name>
+        <label>In-App Notification to Senior Investigator Queue</label>
+        <actionType>customNotification</actionType>
+        <actionName>Senior_Investigator_Queue_InApp_Notification</actionName>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>{!$Record.Id}</value>
+        </inputParameters>
+        <connector>Create_Task</connector>
     </actionCalls>
     <recordCreates>
-        <name>CreateTask</name>
-        <label>Create Completed Task for Notification</label>
+        <name>Create_Task</name>
+        <label>Create P1 Notification Sent Task</label>
         <object>Task</object>
-        <fieldValues>
-            <field>Subject</field>
+        <fields>
+            <name>Subject</name>
             <value>P1 Notification Sent</value>
-            <field>Status</field>
+        </fields>
+        <fields>
+            <name>Status</name>
             <value>Completed</value>
-            <field>WhatId</field>
-            <value>$Record.Id</value>
-        </fieldValues>
+        </fields>
+        <fields>
+            <name>WhatId</name>
+            <value>{!$Record.Id}</value>
+        </fields>
+        <connector>End</connector>
     </recordCreates>
 </Flow>

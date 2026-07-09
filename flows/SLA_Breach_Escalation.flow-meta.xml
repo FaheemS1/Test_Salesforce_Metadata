@@ -2,23 +2,20 @@
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>SLA_Breach_Escalation</fullName>
     <label>SLA Breach Escalation</label>
-    <description>Hourly: If Case.PG_SLADeadline__c &lt; NOW() and Case.Status != 'Closed', escalate Case.Priority if needed; notify Senior Investigator queue per REQ-002.</description>
+    <description>Scheduled Flow to escalate Priority for open Cases past their PG_SLADeadline__c. If Priority not 'P1 Critical', elevate one tier, notify Senior Investigator queue. Runs hourly. GAP: Escalation path and queue notification implementation must be validated per deployment.</description>
     <processType>AutoLaunchedFlow</processType>
     <status>Active</status>
     <start>
         <object>Case</object>
         <triggerType>Scheduled</triggerType>
         <scheduledPaths>
-            <label>Hourly Schedule</label>
-            <schedule>
-                <frequency>Hour</frequency>
-                <interval>1</interval>
-            </schedule>
+            <label>Hourly_Escalation</label>
+            <frequency>Every 1 Hours</frequency>
         </scheduledPaths>
     </start>
     <recordLookups>
-        <name>FindCasesPastSLA</name>
-        <label>Find Cases Out of SLA</label>
+        <name>Find_Overdue_Cases</name>
+        <label>Find Overdue Cases</label>
         <object>Case</object>
         <filters>
             <field>PG_SLADeadline__c</field>
@@ -30,45 +27,47 @@
             <operator>NotEqualTo</operator>
             <value>Closed</value>
         </filters>
+        <assignToReference>EscalationCases</assignToReference>
     </recordLookups>
+    <loops>
+        <name>Loop_Over_EscalationCases</name>
+        <label>Loop Over Escalation Cases</label>
+        <collectionReference>EscalationCases</collectionReference>
+        <currentItemReference>CurrentCase</currentItemReference>
+        <nextElementReference>Check_Priority</nextElementReference>
+    </loops>
     <decisions>
-        <name>EscalationDecision</name>
-        <label>Escalate if Priority &lt;&gt; 'P1 Critical'</label>
-        <outcomes>
-            <name>Escalate</name>
-            <connector>EscalatePriority</connector>
-            <conditions>
-                <leftValue>$Record.Priority</leftValue>
-                <operator>NotEqualTo</operator>
-                <rightValue>P1 Critical</rightValue>
-            </conditions>
-        </outcomes>
-        <defaultConnector>NotifyQueue</defaultConnector>
+        <name>Check_Priority</name>
+        <label>Check if Not P1 Critical</label>
+        <rules>
+            <name>Needs_Escalation</name>
+            <label>Priority Not P1 Critical</label>
+            <conditionLogic>AND([CurrentCase.Priority != 'P1 Critical'])</conditionLogic>
+            <connector>Update_Priority</connector>
+        </rules>
+        <defaultConnector>Loop_End</defaultConnector>
     </decisions>
     <assignments>
-        <name>EscalatePriority</name>
-        <label>Assign Next Tier Priority</label>
-        <connector>NotifyQueue</connector>
-        <assignments>
-            <assignToReference>$Record.Priority</assignToReference>
-            <value>REQUIRED_NEXT_ESCALATION_TIER</value>
-        </assignments>
+        <name>Update_Priority</name>
+        <label>Escalate Priority Tier</label>
+        <assignmentItems>
+            <field>CurrentCase.Priority</field>
+            <value>NEXT_ESCALATION_TIER_REQUIRED</value>
+        </assignmentItems>
+        <connector>Notify_Senior_Investigator</connector>
     </assignments>
     <actionCalls>
-        <name>NotifyQueue</name>
+        <name>Notify_Senior_Investigator</name>
         <label>Notify Senior Investigator Queue</label>
         <actionType>emailAlert</actionType>
-        <actionName>Notify_Senior_Investigator_Queue</actionName>
+        <actionName>Senior_Investigator_Queue_Alert</actionName>
+        <inputParameters>
+            <name>CaseId</name>
+            <value>{!CurrentCase.Id}</value>
+        </inputParameters>
+        <connector>Loop_End</connector>
     </actionCalls>
-    <recordUpdates>
-        <name>UpdatePriority</name>
-        <label>Update Case Priority</label>
-        <object>Case</object>
-        <criteria>None</criteria>
-        <fieldValues>
-            <field>Priority</field>
-            <value>{!$Record.Priority}</value>
-        </fieldValues>
-        <recordId>$Record.Id</recordId>
-    </recordUpdates>
+    <end>
+        <name>Loop_End</name>
+    </end>
 </Flow>

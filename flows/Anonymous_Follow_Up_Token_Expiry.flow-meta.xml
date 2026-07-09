@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Anonymous_Follow_Up_Token_Expiry</fullName>
+    <label>Anonymous Follow Up Token Expiry</label>
+    <description>Nightly scheduled Case Flow: sets PG_AccessToken__c to null if token is over 90 days old. Logs change on Case field history. Case is not closed or status changed. GAP: Confirm history tracking for PG_AccessToken__c; action on field history must be deployment validated.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <start>
+        <object>Case</object>
+        <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <label>Nightly_Expiry</label>
+            <frequency>Daily</frequency>
+            <startTime>00:00</startTime>
+        </scheduledPaths>
+    </start>
+    <recordLookups>
+        <name>Find_Expiring_Tokens</name>
+        <label>Find Cases with Expired Anonymous Token</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_AccessToken__c</field>
+            <operator>NotEqualTo</operator>
+            <value>null</value>
+        </filters>
+        <filters>
+            <field>PG_TokenCreatedDate__c</field>
+            <operator>LessThan</operator>
+            <value>{!$Flow.CurrentDate - 90}</value>
+        </filters>
+        <assignToReference>ExpiringTokenCases</assignToReference>
+    </recordLookups>
+    <loops>
+        <name>Loop_Over_ExpiringCases</name>
+        <label>Loop Over Cases with Expiring Token</label>
+        <collectionReference>ExpiringTokenCases</collectionReference>
+        <currentItemReference>CurrentCase</currentItemReference>
+        <nextElementReference>Nullify_Token</nextElementReference>
+    </loops>
+    <assignments>
+        <name>Nullify_Token</name>
+        <label>Set PG_AccessToken__c to Null</label>
+        <assignmentItems>
+            <field>CurrentCase.PG_AccessToken__c</field>
+            <value>null</value>
+        </assignmentItems>
+        <connector>Loop_End</connector>
+    </assignments>
+    <end>
+        <name>Loop_End</name>
+    </end>
+</Flow>

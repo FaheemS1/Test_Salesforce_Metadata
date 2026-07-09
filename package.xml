@@ -518,6 +518,7 @@
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>Anonymous_Follow_Up_Token_Expiry</members>
         <members>Anonymous_Followup_Token_Expiry</members>
         <members>sfdc_default_ReportExport_Protection_Flow</members>
         <members>SLA_Breach_Escalation</members>
