@@ -523,6 +523,7 @@
         <members>sfdc_default_ReportExport_Protection_Flow</members>
         <members>SLA_Breach_Escalation</members>
         <members>SLA_Deadline_Calculation</members>
+        <members>SLA_Deadline_Calculation_Flow</members>
         <members>Supervisor_Notification_on_P1_Case</members>
         <name>Flow</name>
     </types>
