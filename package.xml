@@ -891,6 +891,7 @@
         <name>ReportType</name>
     </types>
     <types>
+        <members>Auditor</members>
         <members>CEO</members>
         <members>CFO</members>
         <members>ChannelSalesTeam</members>
