@@ -134,6 +134,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>FridayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>ManagedShippingCarrierMethod</fullName>
         <inlineHelpText>Salesforce managed shipping carrier method information that provides estimated transit times.</inlineHelpText>
         <trackHistory>false</trackHistory>
@@ -147,6 +151,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>MondayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -156,6 +164,10 @@
     </fields>
     <fields>
         <fullName>ProcessingTimeUnit</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>SaturdayPickUpTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -173,7 +185,23 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>SundayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>ThursdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>TransitTimeUnit</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>TuesdayPickUpTime</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>WednesdayPickUpTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <searchLayouts>

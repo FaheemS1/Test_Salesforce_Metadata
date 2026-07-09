@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CaseNumber</fullName>
-    <label>Case Number</label>
-    <displayFormat>PG-{YYYY}-{00000}</displayFormat>
-    <required>true</required>
-    <type>AutoNumber</type>
-</CustomField>
