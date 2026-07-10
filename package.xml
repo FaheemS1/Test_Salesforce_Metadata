@@ -1252,6 +1252,8 @@
     <types>
         <members>Case.Origin</members>
         <members>Case.Priority</members>
+        <members>CaseOrigin</members>
+        <members>CasePriority</members>
         <name>StandardValueSet</name>
     </types>
     <types>
