@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_AnonymousTokenExpiry</fullName>
+    <label>PG Anonymous Token Expiry</label>
+    <description>Scheduled Flow, runs nightly at 00:00. Finds Cases with non-null PG_AccessToken__c and PG_TokenCreatedDate__c &lt; DATEVALUE(NOW()) - 90. Sets PG_AccessToken__c to NULL and logs expiry in Case history. Does not close the Case or change Status.</description>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <runInMode>DefaultMode</runInMode>
+    <start>
+        <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <name>Nightly_Token_Expiry</name>
+            <scheduledTime>00:00</scheduledTime>
+            <scheduleFrequency>Every 1 Days</scheduleFrequency>
+        </scheduledPaths>
+    </start>
+    <recordLookups>
+        <name>Find_TokenExpiryCases</name>
+        <label>Find Cases For Token Expiry</label>
+        <object>Case</object>
+        <filters>
+            <field>PG_AccessToken__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>PG_TokenCreatedDate__c</field>
+            <operator>LessThan</operator>
+            <value>
+                <formulaValue>DATEVALUE(NOW()) - 90</formulaValue>
+            </value>
+        </filters>
+    </recordLookups>
+    <assignments>
+        <name>Clear_AccessToken</name>
+        <label>Set PG_AccessToken__c to NULL</label>
+        <assignmentItems>
+            <field>{!Find_TokenExpiryCases.PG_AccessToken__c}</field>
+            <value>
+                <nullValue>true</nullValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <recordUpdates>
+        <name>Update_Case</name>
+        <label>Update Case PG_AccessToken__c</label>
+        <inputReference>
+            <recordReference>{!Find_TokenExpiryCases}</recordReference>
+        </inputReference>
+        <fields>
+            <field>PG_AccessToken__c</field>
+            <value>
+                <nullValue>true</nullValue>
+            </value>
+        </fields>
+    </recordUpdates>
+    <actionCalls>
+        <name>LogTokenExpiry</name>
+        <label>Log Token Expiry in History</label>
+        <actionType>flow</actionType>
+        <actionName>LogFieldHistory</actionName>
+        <inputParameters>
+            <name>objectName</name>
+            <value>
+                <stringValue>Case</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>fieldName</name>
+            <value>
+                <stringValue>PG_AccessToken__c</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>eventType</name>
+            <value>
+                <stringValue>TokenExpiry</stringValue>
+            </value>
+        </inputParameters>
+    </actionCalls>
+</Flow>
