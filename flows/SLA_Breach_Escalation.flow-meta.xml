@@ -2,26 +2,25 @@
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>SLA_Breach_Escalation</fullName>
     <label>SLA Breach Escalation</label>
+    <description>Scheduled hourly escalation for Cases with breached SLA deadline where Case.Status is not Closed. If Case.Priority is not P1 Critical, escalate to next tier and notify Senior Investigator queue.</description>
     <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <runInMode>ASYNC</runInMode>
     <start>
-        <locationX>50</locationX>
-        <locationY>0</locationY>
-        <schedule>
-            <frequency>Every_1_Hours</frequency>
-            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
-            <startTime>SCHEDULE_START_TIME_REQUIRED</startTime>
-        </schedule>
         <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <frequency>Hourly</frequency>
+        </scheduledPaths>
     </start>
     <recordLookups>
-        <name>EscalationCasesLookup</name>
-        <label>Lookup SLA Breached Open Cases</label>
+        <name>Find_Breached_Cases</name>
+        <label>Find Cases With SLA Breached</label>
         <object>Case</object>
         <filters>
             <field>PG_SLADeadline__c</field>
             <operator>LessThan</operator>
             <value>
-                <elementReference>NOW()</elementReference>
+                <formula>NOW()</formula>
             </value>
         </filters>
         <filters>
@@ -31,47 +30,50 @@
                 <stringValue>Closed</stringValue>
             </value>
         </filters>
-        <getFirstRecordOnly>false</getFirstRecordOnly>
-        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <outputReference>breachedCases</outputReference>
     </recordLookups>
+    <loops>
+        <name>Loop_Breached_Cases</name>
+        <label>Loop Over Breached Cases</label>
+        <collectionReference>breachedCases</collectionReference>
+        <iterationOrder>Ascending</iterationOrder>
+        <connector>Decision_Escalate_Priority</connector>
+    </loops>
     <decisions>
-        <name>EscalationDecision</name>
-        <label>Escalation Branching</label>
-        <rules>
-            <name>NotP1Critical</name>
-            <label>Priority Not P1 Critical</label>
-            <conditionLogic>AND</conditionLogic>
-            <conditions>
-                <leftValueReference>EscalationCasesLookup.Priority</leftValueReference>
-                <operator>NotEqualTo</operator>
-                <rightValue>
-                    <stringValue>P1 Critical</stringValue>
-                </rightValue>
-            </conditions>
-            <connector>
-                <targetReference>PriorityEscalationAssignment</targetReference>
-            </connector>
-        </rules>
-        <defaultConnector>
-            <targetReference>EndNode</targetReference>
-        </defaultConnector>
+        <name>Decision_Escalate_Priority</name>
+        <label>Escalate Priority?</label>
+        <conditions>
+            <leftValueReference>{!Loop_Breached_Cases.Priority}</leftValueReference>
+            <operator>NotEqualTo</operator>
+            <rightValue>
+                <stringValue>P1 Critical</stringValue>
+            </rightValue>
+        </conditions>
+        <connector>Update_Escalation</connector>
+        <defaultConnector>End</defaultConnector>
     </decisions>
     <assignments>
-        <name>PriorityEscalationAssignment</name>
-        <label>Escalate Priority</label>
+        <name>Update_Escalation</name>
+        <label>Update Case Priority</label>
         <assignmentItems>
-            <assignToReference>EscalationCasesLookup.Priority</assignToReference>
-            <operator>Assign</operator>
+            <field>{!Loop_Breached_Cases.Priority}</field>
             <value>
-                <stringValue>NEXT_ESCALATION_TIER_REQUIRED</stringValue>
+                <formula>[next escalation tier]</formula>
             </value>
         </assignmentItems>
+        <connector>Notify_Senior_Investigator</connector>
     </assignments>
     <actionCalls>
-        <name>NotifySeniorInvestigatorQueue</name>
+        <name>Notify_Senior_Investigator</name>
         <label>Notify Senior Investigator Queue</label>
         <actionType>emailAlert</actionType>
-        <actionName>SENIOR_INVESTIGATOR_QUEUE_NOTIFICATION_REQUIRED</actionName>
+        <actionName>Senior_Investigator_Queue_Notification</actionName>
+        <inputParameters>
+            <name>caseId</name>
+            <value>
+                <reference>{!Loop_Breached_Cases.Id}</reference>
+            </value>
+        </inputParameters>
+        <connector>End</connector>
     </actionCalls>
-    <status>Active</status>
 </Flow>

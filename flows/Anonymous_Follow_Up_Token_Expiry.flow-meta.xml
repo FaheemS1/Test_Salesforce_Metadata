@@ -1,70 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Anonymous_Follow_Up_Token_Expiry</fullName>
-    <label>Anonymous Follow Up Token Expiry</label>
+    <label>Anonymous Follow-Up Token Expiry</label>
+    <description>Nightly (00:00) scheduled Flow that identifies Cases where Case.PG_AccessToken__c is not null and Case.PG_TokenCreatedDate__c is more than 90 days ago. Sets Case.PG_AccessToken__c to NULL, and logs the expiry. Does not close the Case or alter Case.Status.</description>
     <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <runInMode>ASYNC</runInMode>
     <start>
-        <locationX>50</locationX>
-        <locationY>0</locationY>
-        <schedule>
-            <frequency>Daily</frequency>
-            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
-            <startTime>00:00:00.000Z</startTime>
-        </schedule>
         <triggerType>Scheduled</triggerType>
+        <scheduledPaths>
+            <frequency>Daily</frequency>
+            <startTime>00:00</startTime>
+        </scheduledPaths>
     </start>
     <recordLookups>
-        <name>TokenExpiryLookup</name>
-        <label>Find Expired Access Tokens</label>
+        <name>Find_Token_Expired_Cases</name>
+        <label>Find Token Expired Cases</label>
         <object>Case</object>
         <filters>
             <field>PG_AccessToken__c</field>
-            <operator>NotEqualTo</operator>
+            <operator>IsNull</operator>
             <value>
-                <stringValue>
-                </stringValue>
+                <booleanValue>false</booleanValue>
             </value>
         </filters>
         <filters>
             <field>PG_TokenCreatedDate__c</field>
             <operator>LessThan</operator>
             <value>
-                <expression>DATEVALUE(NOW()) - 90</expression>
+                <formula>TODAY() - 90</formula>
             </value>
         </filters>
-        <getFirstRecordOnly>false</getFirstRecordOnly>
-        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <outputReference>tokenExpiredCases</outputReference>
     </recordLookups>
+    <loops>
+        <name>Loop_Token_Expired_Cases</name>
+        <label>Loop Over Token Expired Cases</label>
+        <collectionReference>tokenExpiredCases</collectionReference>
+        <iterationOrder>Ascending</iterationOrder>
+        <connector>Clear_Access_Token</connector>
+    </loops>
     <assignments>
-        <name>NullifyAccessToken</name>
-        <label>Nullify PG_AccessToken__c</label>
+        <name>Clear_Access_Token</name>
+        <label>Clear PG_AccessToken__c</label>
         <assignmentItems>
-            <assignToReference>TokenExpiryLookup.PG_AccessToken__c</assignToReference>
-            <operator>Assign</operator>
+            <field>{!Loop_Token_Expired_Cases.PG_AccessToken__c}</field>
             <value>
-                <stringValue>
-                </stringValue>
+                <nullValue>true</nullValue>
             </value>
         </assignmentItems>
+        <connector>Log_Expiry_Event</connector>
     </assignments>
-    <recordUpdates>
-        <name>UpdateExpiredTokens</name>
-        <label>Update Expired Tokens</label>
-        <object>Case</object>
-        <filters>
-            <field>Id</field>
-            <operator>EqualTo</operator>
+    <actionCalls>
+        <name>Log_Expiry_Event</name>
+        <label>Log Token Expiry Event</label>
+        <actionType>apex</actionType>
+        <actionName>LogCaseHistoryEvent</actionName>
+        <inputParameters>
+            <name>caseId</name>
             <value>
-                <elementReference>TokenExpiryLookup.Id</elementReference>
+                <reference>{!Loop_Token_Expired_Cases.Id}</reference>
             </value>
-        </filters>
-        <inputAssignments>
-            <field>PG_AccessToken__c</field>
+        </inputParameters>
+        <inputParameters>
+            <name>eventType</name>
             <value>
-                <stringValue>
-                </stringValue>
+                <stringValue>PG_AccessToken__c expired</stringValue>
             </value>
-        </inputAssignments>
-    </recordUpdates>
-    <status>Active</status>
+        </inputParameters>
+        <connector>End</connector>
+    </actionCalls>
 </Flow>
