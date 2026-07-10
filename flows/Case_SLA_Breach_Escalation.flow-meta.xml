@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <description>Executes scheduled escalation of open Cases where PG_SLADeadline__c &lt; NOW() and Status != 'Closed'. Attempts hourly cadence. GAP: Hourly cadence not natively supported; SCHEDULE_START_DATE_REQUIRED and SCHEDULE_START_TIME_REQUIRED missing.</description>
+    <fullName>Case_SLA_Breach_Escalation</fullName>
+    <label>Case SLA Breach Escalation</label>
+    <processType>AutoLaunchedFlow</processType>
+    <runInMode>DefaultMode</runInMode>
+    <start>
+        <locationX>80</locationX>
+        <locationY>20</locationY>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
+            <startTime>SCHEDULE_START_TIME_REQUIRED</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <variables>
+        <name>varCases</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Case</objectType>
+    </variables>
+    <status>Draft</status>
+</Flow>

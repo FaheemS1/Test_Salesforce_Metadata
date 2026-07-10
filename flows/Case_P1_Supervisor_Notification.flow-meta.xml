@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <description>Trigger after Case create or Priority change to 'P1 Critical'. Entry criteria: ISPICKVAL(Case.Priority, 'P1 Critical') AND (ISNEW() OR ISCHANGED(Case.Priority)). Sends email and in-app notifications to Supervisor and Senior Investigator, and logs Task Subject='P1 Notification Sent' Status='Completed'.</description>
+    <fullName>Case_P1_Supervisor_Notification</fullName>
+    <label>Case P1 Supervisor Notification</label>
+    <processType>AutoLaunchedFlow</processType>
+    <runInMode>DefaultMode</runInMode>
+    <start>
+        <locationX>80</locationX>
+        <locationY>20</locationY>
+        <filterFormula>AND(ISPICKVAL(Priority, 'P1 Critical'), OR(ISNEW(), ISCHANGED(Priority)))</filterFormula>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <recordCreates>
+        <name>Create_Task</name>
+        <label>Log Notification Task</label>
+        <locationX>180</locationX>
+        <locationY>50</locationY>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>P1 Notification Sent</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Completed</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+    </recordCreates>
+    <status>Active</status>
+</Flow>

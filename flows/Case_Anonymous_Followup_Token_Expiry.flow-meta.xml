@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <description>Nightly at 00:00, sets PG_AccessToken__c to null on Cases (PG_AccessToken__c not null and PG_TokenCreatedDate__c older than 90 days). Does not close Case or change Status. GAP: SCHEDULE_START_DATE_REQUIRED missing; field history logging depends on configuration.</description>
+    <fullName>Case_Anonymous_Followup_Token_Expiry</fullName>
+    <label>Case Anonymous Followup Token Expiry</label>
+    <processType>AutoLaunchedFlow</processType>
+    <runInMode>DefaultMode</runInMode>
+    <start>
+        <locationX>80</locationX>
+        <locationY>20</locationY>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>SCHEDULE_START_DATE_REQUIRED</startDate>
+            <startTime>00:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

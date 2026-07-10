@@ -528,6 +528,10 @@
     <types>
         <members>Anonymous_Follow_Up_Token_Expiry</members>
         <members>Anonymous_Followup_Token_Expiry</members>
+        <members>Case_Anonymous_Followup_Token_Expiry</members>
+        <members>Case_P1_Supervisor_Notification</members>
+        <members>Case_SLA_Breach_Escalation</members>
+        <members>Case_SLA_Deadline_Calc</members>
         <members>sfdc_default_ReportExport_Protection_Flow</members>
         <members>SLA_Breach_Escalation</members>
         <members>SLA_Deadline_Calculation</members>
