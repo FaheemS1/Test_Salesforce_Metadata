@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SLADeadline_Calculation</fullName>
+    <label>SLA Deadline Calculation</label>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Active</status>
+    <apiVersion>64.0</apiVersion>
+    <runInMode>DefaultMode</runInMode>
+    <variables>
+        <name>P1_Deadline</name>
+        <dataType>DateTime</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>P2_Deadline</name>
+        <dataType>DateTime</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>P3_Deadline</name>
+        <dataType>DateTime</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <formulas>
+        <name>Formula_P1_Deadline</name>
+        <dataType>DateTime</dataType>
+        <expression>$Flow.CurrentDateTime + 1</expression>
+    </formulas>
+    <formulas>
+        <name>Formula_P2_Deadline</name>
+        <dataType>DateTime</dataType>
+        <expression>$Flow.CurrentDateTime + 3</expression>
+    </formulas>
+    <actionCalls>
+        <name>Business_Day_Calc</name>
+        <label>Business Day Deadline</label>
+        <locationX>160</locationX>
+        <locationY>180</locationY>
+        <actionType>apex</actionType>
+        <actionName>BusinessDayCalculator</actionName>
+        <inputParameters>
+            <name>startDate</name>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>businessDays</name>
+            <value>
+                <numberValue>10</numberValue>
+            </value>
+        </inputParameters>
+        <outputParameters>
+            <assignToReference>P3_Deadline</assignToReference>
+            <name>calculatedDeadline</name>
+        </outputParameters>
+    </actionCalls>
+    <decisions>
+        <name>Priority_Branch</name>
+        <label>Branch SLA by Priority</label>
+        <locationX>360</locationX>
+        <locationY>180</locationY>
+        <defaultConnector>
+            <targetReference>Assign_P3_Deadline</targetReference>
+        </defaultConnector>
+        <rules>
+            <name>IfP1Critical</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P1 Critical</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_P1_Deadline</targetReference>
+            </connector>
+            <label>If P1 Critical</label>
+        </rules>
+        <rules>
+            <name>IfP2High</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Priority</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>P2 High</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_P2_Deadline</targetReference>
+            </connector>
+            <label>If P2 High</label>
+        </rules>
+    </decisions>
+    <assignments>
+        <name>Assign_P1_Deadline</name>
+        <label>Assign P1 SLA Deadline</label>
+        <locationX>560</locationX>
+        <locationY>100</locationY>
+        <assignmentItems>
+            <assignToReference>P1_Deadline</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Formula_P1_Deadline</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_SLADeadline</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_P2_Deadline</name>
+        <label>Assign P2 SLA Deadline</label>
+        <locationX>560</locationX>
+        <locationY>200</locationY>
+        <assignmentItems>
+            <assignToReference>P2_Deadline</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Formula_P2_Deadline</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_SLADeadline</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_P3_Deadline</name>
+        <label>Assign P3 SLA Deadline</label>
+        <locationX>560</locationX>
+        <locationY>300</locationY>
+        <assignmentItems>
+            <assignToReference>P3_Deadline</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Business_Day_Calc.calculatedDeadline</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_SLADeadline</targetReference>
+        </connector>
+    </assignments>
+    <recordUpdates>
+        <name>Update_SLADeadline</name>
+        <label>Update SLA Deadline on Case</label>
+        <locationX>760</locationX>
+        <locationY>200</locationY>
+        <inputAssignments>
+            <field>PG_SLADeadline__c</field>
+            <value>
+                <elementReference>
+                    {!IF($Record.Priority = 'P1 Critical', P1_Deadline,
+                    IF($Record.Priority = 'P2 High', P2_Deadline, P3_Deadline))}
+                </elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>60</locationX>
+        <locationY>200</locationY>
+        <connector>
+            <targetReference>Business_Day_Calc</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+</Flow>

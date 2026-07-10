@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Supervisor_Notification_P1Case</fullName>
+    <label>Supervisor Notification on P1 Case</label>
+    <processType>AutoLaunchedFlow</processType>
+    <status>Draft</status>
+    <apiVersion>64.0</apiVersion>
+    <runInMode>DefaultMode</runInMode>
+    <description>Draft: Notifies Supervisor and Senior Investigator on Priority P1 Critical, creates completed Task activity timeline record. GAP: EmailAlert metadata and Custom Notification recipient IDs for Supervisor and Senior Investigator Queue unresolved. Task field APIs must be mapped to deployable values. No explicit Email Alert object supplied.</description>
+    <variables>
+        <name>RecipientIds</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>NewTask</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Task</objectType>
+    </variables>
+    <formulas>
+        <name>P1_Case_Criteria</name>
+        <dataType>Boolean</dataType>
+        <expression>ISPICKVAL($Record.Priority, "P1 Critical") &amp;&amp; (ISNEW() || ISCHANGED($Record.Priority))</expression>
+    </formulas>
+    <start>
+        <locationX>60</locationX>
+        <locationY>200</locationY>
+        <connector>
+            <targetReference>P1_Decision</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+        <filterFormula>ISPICKVAL($Record.Priority, "P1 Critical") &amp;&amp; (ISNEW() || ISCHANGED($Record.Priority))</filterFormula>
+    </start>
+    <!-- Additional flow nodes for notifications and Task create must be implemented when recipient and Task field mapping is supplied. -->
+</Flow>
