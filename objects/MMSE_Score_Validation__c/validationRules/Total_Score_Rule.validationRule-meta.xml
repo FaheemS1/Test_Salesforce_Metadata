@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <active>true</active>
-    <description>Total Score Validation Rule</description>
-    <errorConditionFormula>AND( Total_Score__c < 0, Total_Score__c > 30 )</errorConditionFormula>
-    <errorDisplayField>Total_Score__c</errorDisplayField>
-    <errorMessage>Score must be between 0 and 30</errorMessage>
-</ValidationRule>
