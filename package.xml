@@ -516,6 +516,7 @@
     </types>
     <types>
         <members>Anonymous_Follow_Up_Token_Expiry</members>
+        <members>Anonymous_FollowUp_Token_Expiry</members>
         <members>Anonymous_Followup_Token_Expiry_Flow</members>
         <members>Anonymous_Reporter_Token_Only_Access_Enforcement</members>
         <members>PG_AnonymousTokenExpiry</members>
