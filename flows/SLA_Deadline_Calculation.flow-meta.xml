@@ -1,26 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <description>This flow calculates and sets Case.PG_SLADeadline__c for new Case records after insert, based on Case.Priority. If Priority is 'P1 Critical' then NOW()+1 day, if 'P2 High' then NOW()+3 days, else uses Apex:BusinessDayCalculator(NOW(), 10). Does not trigger on update or delete.</description>
     <fullName>SLA_Deadline_Calculation</fullName>
     <label>SLA Deadline Calculation</label>
     <processType>AutoLaunchedFlow</processType>
-    <status>Active</status>
-    <apiVersion>API_VERSION_REQUIRED</apiVersion>
     <runInMode>DefaultMode</runInMode>
     <start>
+        <locationX>100</locationX>
+        <locationY>50</locationY>
         <object>Case</object>
         <recordTriggerType>Create</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
     </start>
+    <formulas>
+        <name>P1_Deadline</name>
+        <dataType>DateTime</dataType>
+        <expression>DATEADD(NOW(), 1, 'DAY')</expression>
+    </formulas>
+    <formulas>
+        <name>P2_Deadline</name>
+        <dataType>DateTime</dataType>
+        <expression>DATEADD(NOW(), 3, 'DAY')</expression>
+    </formulas>
     <decisions>
-        <name>Decision_Priority_Branch</name>
-        <label>Priority Branching</label>
-        <locationX>200</locationX>
-        <locationY>0</locationY>
-        <defaultConnector>
-            <targetReference>Call_Business_Day_Deadline</targetReference>
-        </defaultConnector>
+        <name>Priority_Decision</name>
+        <label>Set SLA Deadline by Priority</label>
+        <locationX>150</locationX>
+        <locationY>50</locationY>
         <rules>
             <name>P1_Critical_Rule</name>
             <conditionLogic>AND</conditionLogic>
@@ -32,7 +39,7 @@
                 </rightValue>
             </conditions>
             <connector>
-                <targetReference>Assignment_P1_Deadline</targetReference>
+                <targetReference>Assign_P1</targetReference>
             </connector>
             <label>P1 Critical</label>
         </rules>
@@ -47,117 +54,97 @@
                 </rightValue>
             </conditions>
             <connector>
-                <targetReference>Assignment_P2_Deadline</targetReference>
+                <targetReference>Assign_P2</targetReference>
             </connector>
             <label>P2 High</label>
         </rules>
+        <defaultConnector>
+            <targetReference>Assign_Apex_Business_Day</targetReference>
+        </defaultConnector>
     </decisions>
-    <formulas>
-        <name>P1_Deadline</name>
-        <dataType>DateTime</dataType>
-        <expression>NOW() + 1</expression>
-    </formulas>
-    <formulas>
-        <name>P2_Deadline</name>
-        <dataType>DateTime</dataType>
-        <expression>NOW() + 3</expression>
-    </formulas>
     <assignments>
-        <name>Assignment_P1_Deadline</name>
+        <name>Assign_P1</name>
         <label>Assign P1 Deadline</label>
-        <locationX>400</locationX>
-        <locationY>-100</locationY>
+        <locationX>200</locationX>
+        <locationY>30</locationY>
+        <connector>
+            <targetReference>Update_Record</targetReference>
+        </connector>
         <assignmentItems>
-            <assignToReference>varSLADeadline</assignToReference>
+            <assignToReference>$Record.PG_SLADeadline__c</assignToReference>
             <operator>Assign</operator>
             <value>
                 <elementReference>P1_Deadline</elementReference>
             </value>
         </assignmentItems>
-        <connector>
-            <targetReference>Update_SLA_Deadline</targetReference>
-        </connector>
     </assignments>
     <assignments>
-        <name>Assignment_P2_Deadline</name>
+        <name>Assign_P2</name>
         <label>Assign P2 Deadline</label>
-        <locationX>400</locationX>
-        <locationY>0</locationY>
+        <locationX>200</locationX>
+        <locationY>70</locationY>
+        <connector>
+            <targetReference>Update_Record</targetReference>
+        </connector>
         <assignmentItems>
-            <assignToReference>varSLADeadline</assignToReference>
+            <assignToReference>$Record.PG_SLADeadline__c</assignToReference>
             <operator>Assign</operator>
             <value>
                 <elementReference>P2_Deadline</elementReference>
             </value>
         </assignmentItems>
-        <connector>
-            <targetReference>Update_SLA_Deadline</targetReference>
-        </connector>
     </assignments>
     <actionCalls>
-        <name>Call_Business_Day_Deadline</name>
-        <label>Business Day Calculator</label>
-        <locationX>400</locationX>
-        <locationY>100</locationY>
-        <actionName>BUSINESS_DAY_CLASS_REQUIRED</actionName>
+        <name>Assign_Apex_Business_Day</name>
+        <label>Assign via Apex - Business Day</label>
+        <locationX>200</locationX>
+        <locationY>90</locationY>
+        <actionName>BusinessDayCalculator</actionName>
         <actionType>apex</actionType>
         <inputParameters>
-            <name>startDate</name>
+            <name>referenceDate</name>
             <value>
-                <elementReference>$Flow.CurrentDateTime</elementReference>
+                <elementReference>NOW()</elementReference>
             </value>
         </inputParameters>
         <inputParameters>
-            <name>businessDays</name>
+            <name>days</name>
             <value>
                 <numberValue>10</numberValue>
             </value>
         </inputParameters>
         <connector>
-            <targetReference>Assignment_P3_Deadline</targetReference>
+            <targetReference>Set_Business_Day_Deadline_Field</targetReference>
         </connector>
     </actionCalls>
     <assignments>
-        <name>Assignment_P3_Deadline</name>
-        <label>Assign P3 Deadline</label>
-        <locationX>600</locationX>
-        <locationY>100</locationY>
+        <name>Set_Business_Day_Deadline_Field</name>
+        <label>Set PG_SLADeadline__c from Apex output</label>
+        <locationX>250</locationX>
+        <locationY>90</locationY>
+        <connector>
+            <targetReference>Update_Record</targetReference>
+        </connector>
         <assignmentItems>
-            <assignToReference>varSLADeadline</assignToReference>
+            <assignToReference>$Record.PG_SLADeadline__c</assignToReference>
             <operator>Assign</operator>
             <value>
-                <elementReference>ACTION_RESULT_VARIABLE_REQUIRED</elementReference>
+                <elementReference>ApexOutput</elementReference>
             </value>
         </assignmentItems>
-        <connector>
-            <targetReference>Update_SLA_Deadline</targetReference>
-        </connector>
     </assignments>
-    <variables>
-        <name>varSLADeadline</name>
-        <dataType>DateTime</dataType>
-        <isCollection>false</isCollection>
-        <isInput>false</isInput>
-        <isOutput>false</isOutput>
-    </variables>
     <recordUpdates>
-        <name>Update_SLA_Deadline</name>
-        <label>Update SLA Deadline Field</label>
-        <locationX>800</locationX>
-        <locationY>0</locationY>
-        <object>Case</object>
-        <filters>
-            <field>Id</field>
-            <operator>EqualTo</operator>
-            <value>
-                <elementReference>$Record.Id</elementReference>
-            </value>
-        </filters>
+        <name>Update_Record</name>
+        <label>Commit SLA Deadline to Case</label>
+        <locationX>300</locationX>
+        <locationY>50</locationY>
         <inputAssignments>
             <field>PG_SLADeadline__c</field>
             <value>
-                <elementReference>varSLADeadline</elementReference>
+                <elementReference>$Record.PG_SLADeadline__c</elementReference>
             </value>
         </inputAssignments>
+        <inputReference>$Record</inputReference>
     </recordUpdates>
+    <status>Active</status>
 </Flow>

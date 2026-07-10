@@ -1,64 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <description>Triggers after Case creation or when Priority is set to 'P1 Critical'. Sends email and custom notification to Supervisor Role and Senior Investigator Queue. Logs completed Task on Case as audit trail.</description>
     <fullName>Supervisor_Notification_on_P1_Case</fullName>
     <label>Supervisor Notification on P1 Case</label>
     <processType>AutoLaunchedFlow</processType>
-    <status>Draft</status>
-    <apiVersion>API_VERSION_REQUIRED</apiVersion>
     <runInMode>DefaultMode</runInMode>
     <start>
+        <locationX>100</locationX>
+        <locationY>50</locationY>
         <object>Case</object>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <filterFormula>AND(ISPICKVAL({!$Record.Priority}, 'P1 Critical'), OR(ISNEW(), ISCHANGED({!$Record.Priority})))</filterFormula>
         <triggerType>RecordAfterSave</triggerType>
-        <filterFormula>ISPICKVAL(Priority, "P1 Critical") &amp;&amp; (ISNEW() || ISCHANGED(Priority))</filterFormula>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
     </start>
     <actionCalls>
-        <name>Send_Email_Notification</name>
-        <label>Email to Supervisor and Senior Investigator</label>
-        <locationX>200</locationX>
-        <locationY>0</locationY>
-        <actionName>EMAIL_ALERT_API_NAME_REQUIRED</actionName>
-        <actionType>emailAlert</actionType>
+        <name>Email_Supervisor</name>
+        <label>Email Supervisor</label>
+        <locationX>150</locationX>
+        <locationY>40</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
         <inputParameters>
-            <name>recordId</name>
+            <name>toAddresses</name>
             <value>
-                <elementReference>$Record.Id</elementReference>
+                <elementReference>Supervisor_Role</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subject</name>
+            <value>
+                <stringValue>Case Escalated to P1 Critical</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>plainTextBody</name>
+            <value>
+                <stringValue>This case has Priority P1 Critical. Immediate supervisor action required.</stringValue>
             </value>
         </inputParameters>
         <connector>
-            <targetReference>Send_Custom_Notification</targetReference>
+            <targetReference>Email_Senior_Investigator</targetReference>
         </connector>
     </actionCalls>
     <actionCalls>
-        <name>Send_Custom_Notification</name>
-        <label>Custom Notification to Supervisor and Senior Investigator</label>
-        <locationX>400</locationX>
-        <locationY>0</locationY>
+        <name>Email_Senior_Investigator</name>
+        <label>Email Senior Investigator Queue</label>
+        <locationX>200</locationX>
+        <locationY>60</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <inputParameters>
+            <name>toAddresses</name>
+            <value>
+                <elementReference>Senior_Investigator_Queue</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>subject</name>
+            <value>
+                <stringValue>Case Escalated to P1 Critical</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>plainTextBody</name>
+            <value>
+                <stringValue>This case has Priority P1 Critical. Senior Investigator review required.</stringValue>
+            </value>
+        </inputParameters>
+        <connector>
+            <targetReference>Notify_Supervisor_App</targetReference>
+        </connector>
+    </actionCalls>
+    <actionCalls>
+        <name>Notify_Supervisor_App</name>
+        <label>Notify Supervisor In-App</label>
+        <locationX>250</locationX>
+        <locationY>40</locationY>
         <actionName>customNotificationAction</actionName>
         <actionType>customNotificationAction</actionType>
         <inputParameters>
-            <name>recipientIds</name>
+            <name>body</name>
             <value>
-                <elementReference>SUPERVISOR_ROLE_QUEUE_IDS_REQUIRED</elementReference>
+                <stringValue>Case escalated to P1 Critical. Please review immediately.</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
-            <name>customNotifTypeId</name>
+            <name>recipientIds</name>
             <value>
-                <elementReference>CUSTOM_NOTIFICATION_TYPE_ID_REQUIRED</elementReference>
+                <elementReference>Supervisor_Role</elementReference>
             </value>
         </inputParameters>
         <connector>
-            <targetReference>Create_Task</targetReference>
+            <targetReference>Notify_Senior_Investigator_App</targetReference>
+        </connector>
+    </actionCalls>
+    <actionCalls>
+        <name>Notify_Senior_Investigator_App</name>
+        <label>Notify Senior Investigator Queue In-App</label>
+        <locationX>300</locationX>
+        <locationY>50</locationY>
+        <actionName>customNotificationAction</actionName>
+        <actionType>customNotificationAction</actionType>
+        <inputParameters>
+            <name>body</name>
+            <value>
+                <stringValue>P1 Critical Case escalation. Senior Investigator queue notified.</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientIds</name>
+            <value>
+                <elementReference>Senior_Investigator_Queue</elementReference>
+            </value>
+        </inputParameters>
+        <connector>
+            <targetReference>Create_Notification_Task</targetReference>
         </connector>
     </actionCalls>
     <recordCreates>
-        <name>Create_Task</name>
-        <label>Create Task for P1 Notification</label>
-        <locationX>600</locationX>
-        <locationY>0</locationY>
+        <name>Create_Notification_Task</name>
+        <label>Create Task Logging Notification Event</label>
+        <locationX>350</locationX>
+        <locationY>60</locationY>
         <object>Task</object>
         <inputAssignments>
             <field>WhatId</field>
@@ -79,4 +143,5 @@
             </value>
         </inputAssignments>
     </recordCreates>
+    <status>Active</status>
 </Flow>
