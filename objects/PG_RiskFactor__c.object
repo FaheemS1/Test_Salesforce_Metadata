@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_RiskFactor__c</fullName>
+    <label>PG Risk Factor</label>
+    <pluralLabel>PG Risk Factors</pluralLabel>
+    <nameField>
+        <label>PG Risk Factor Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>RF-{000000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <enableHistory>true</enableHistory>
+    <enableReports>true</enableReports>
+    <enableActivities>false</enableActivities>
+    <enableSearch>true</enableSearch>
+    <description>Custom object for PeelGuard risk factor scoring and audit</description>
+    <fields>
+        <fullName>Case__c</fullName>
+        <label>Case</label>
+        <referenceTo>Case</referenceTo>
+        <relationshipLabel>PG Risk Factors</relationshipLabel>
+        <relationshipName>PG_Risk_Factors</relationshipName>
+        <relationshipOrder>0</relationshipOrder>
+        <trackHistory>true</trackHistory>
+        <type>MasterDetail</type>
+    </fields>
+    <fields>
+        <fullName>FactorKey__c</fullName>
+        <label>Factor Key</label>
+        <required>false</required>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Materiality</fullName>
+                    <default>false</default>
+                    <label>Materiality</label>
+                </value>
+                <value>
+                    <fullName>Credibility</fullName>
+                    <default>false</default>
+                    <label>Credibility</label>
+                </value>
+                <value>
+                    <fullName>Corroboration</fullName>
+                    <default>false</default>
+                    <label>Corroboration</label>
+                </value>
+                <value>
+                    <fullName>Public Trust</fullName>
+                    <default>false</default>
+                    <label>Public Trust</label>
+                </value>
+                <value>
+                    <fullName>Systemic</fullName>
+                    <default>false</default>
+                    <label>Systemic</label>
+                </value>
+                <value>
+                    <fullName>Investigability</fullName>
+                    <default>false</default>
+                    <label>Investigability</label>
+                </value>
+                <value>
+                    <fullName>Loss Preventability</fullName>
+                    <default>false</default>
+                    <label>Loss Preventability</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>AIScore__c</fullName>
+        <label>AI Score</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>AIExplanation__c</fullName>
+        <label>AI Explanation</label>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystScore__c</fullName>
+        <label>Analyst Score</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackHistory>true</trackHistory>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>AnalystExplanation__c</fullName>
+        <label>Analyst Explanation</label>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystById__c</fullName>
+        <label>Analyst By Id</label>
+        <length>255</length>
+        <required>false</required>
+        <trackHistory>true</trackHistory>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>AnalystByName__c</fullName>
+        <label>Analyst By Name</label>
+        <length>255</length>
+        <required>false</required>
+        <trackHistory>true</trackHistory>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Reviewed__c</fullName>
+        <defaultValue>false</defaultValue>
+        <label>Reviewed</label>
+        <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>ReviewedAt__c</fullName>
+        <label>Reviewed At</label>
+        <required>false</required>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Edited__c</fullName>
+        <defaultValue>false</defaultValue>
+        <label>Edited</label>
+        <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
+    </fields>
+</CustomObject>
