@@ -721,6 +721,7 @@
     <types>
         <members>devedapp__Developer_Edition</members>
         <members>Experience_Profile_Manager</members>
+        <members>PG_AnonymousIntegration</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <name>PermissionSet</name>
     </types>
@@ -789,6 +790,10 @@
         <members>Partner App Subscription User</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
+        <members>PG_Admin</members>
+        <members>PG_Auditor</members>
+        <members>PG_Investigator</members>
+        <members>PG_Senior_Investigator</members>
         <members>PlatformPortal</members>
         <members>Read Only</members>
         <members>Salesforce API Only System Integrations</members>
