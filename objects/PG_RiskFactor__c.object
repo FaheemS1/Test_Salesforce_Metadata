@@ -11,7 +11,7 @@
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>ControlledByParent</sharingModel>
-    <trackHistory>true</trackHistory>
+    <enableHistory>true</enableHistory>
     <enableReports>true</enableReports>
     <allowActivities>false</allowActivities>
     <searchable>true</searchable>
@@ -23,6 +23,7 @@
         <referenceTo>Case</referenceTo>
         <relationshipName>Case</relationshipName>
         <relationshipLabel>Case</relationshipLabel>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>FactorKey__c</fullName>
@@ -89,6 +90,7 @@
         <type>Number</type>
         <precision>18</precision>
         <scale>2</scale>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>AnalystExplanation__c</fullName>
@@ -96,24 +98,28 @@
         <type>LongTextArea</type>
         <length>32768</length>
         <visibleLines>5</visibleLines>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>AnalystById__c</fullName>
         <label>Analyst By Id</label>
         <type>Text</type>
         <length>255</length>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>AnalystByName__c</fullName>
         <label>Analyst By Name</label>
         <type>Text</type>
         <length>255</length>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>Reviewed__c</fullName>
         <label>Reviewed</label>
         <type>Checkbox</type>
         <defaultValue>false</defaultValue>
+        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>ReviewedAt__c</fullName>
@@ -125,5 +131,6 @@
         <label>Edited</label>
         <type>Checkbox</type>
         <defaultValue>false</defaultValue>
+        <trackHistory>true</trackHistory>
     </fields>
 </CustomObject>
