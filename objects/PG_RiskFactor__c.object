@@ -13,59 +13,61 @@
     <sharingModel>ControlledByParent</sharingModel>
     <enableHistory>true</enableHistory>
     <enableReports>true</enableReports>
-    <allowActivities>false</allowActivities>
-    <searchable>true</searchable>
+    <enableActivities>false</enableActivities>
+    <enableSearch>true</enableSearch>
     <description>Custom object for PeelGuard risk factor scoring and audit</description>
     <fields>
         <fullName>Case__c</fullName>
         <label>Case</label>
-        <type>MasterDetail</type>
         <referenceTo>Case</referenceTo>
-        <relationshipName>Case</relationshipName>
-        <relationshipLabel>Case</relationshipLabel>
+        <relationshipLabel>PG Risk Factors</relationshipLabel>
+        <relationshipName>PG_Risk_Factors</relationshipName>
+        <relationshipOrder>0</relationshipOrder>
         <trackHistory>true</trackHistory>
+        <type>MasterDetail</type>
     </fields>
     <fields>
         <fullName>FactorKey__c</fullName>
         <label>Factor Key</label>
+        <required>false</required>
         <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
                     <fullName>Materiality</fullName>
-                    <label>Materiality</label>
                     <default>false</default>
+                    <label>Materiality</label>
                 </value>
                 <value>
                     <fullName>Credibility</fullName>
-                    <label>Credibility</label>
                     <default>false</default>
+                    <label>Credibility</label>
                 </value>
                 <value>
                     <fullName>Corroboration</fullName>
-                    <label>Corroboration</label>
                     <default>false</default>
+                    <label>Corroboration</label>
                 </value>
                 <value>
                     <fullName>Public Trust</fullName>
-                    <label>Public Trust</label>
                     <default>false</default>
+                    <label>Public Trust</label>
                 </value>
                 <value>
                     <fullName>Systemic</fullName>
-                    <label>Systemic</label>
                     <default>false</default>
+                    <label>Systemic</label>
                 </value>
                 <value>
                     <fullName>Investigability</fullName>
-                    <label>Investigability</label>
                     <default>false</default>
+                    <label>Investigability</label>
                 </value>
                 <value>
                     <fullName>Loss Preventability</fullName>
-                    <label>Loss Preventability</label>
                     <default>false</default>
+                    <label>Loss Preventability</label>
                 </value>
             </valueSetDefinition>
         </valueSet>
@@ -73,64 +75,68 @@
     <fields>
         <fullName>AIScore__c</fullName>
         <label>AI Score</label>
-        <type>Number</type>
         <precision>18</precision>
+        <required>false</required>
         <scale>2</scale>
+        <type>Number</type>
     </fields>
     <fields>
         <fullName>AIExplanation__c</fullName>
         <label>AI Explanation</label>
-        <type>LongTextArea</type>
         <length>32768</length>
+        <type>LongTextArea</type>
         <visibleLines>5</visibleLines>
     </fields>
     <fields>
         <fullName>AnalystScore__c</fullName>
         <label>Analyst Score</label>
-        <type>Number</type>
         <precision>18</precision>
+        <required>false</required>
         <scale>2</scale>
         <trackHistory>true</trackHistory>
+        <type>Number</type>
     </fields>
     <fields>
         <fullName>AnalystExplanation__c</fullName>
         <label>Analyst Explanation</label>
-        <type>LongTextArea</type>
         <length>32768</length>
+        <type>LongTextArea</type>
         <visibleLines>5</visibleLines>
-        <trackHistory>true</trackHistory>
     </fields>
     <fields>
         <fullName>AnalystById__c</fullName>
         <label>Analyst By Id</label>
-        <type>Text</type>
         <length>255</length>
+        <required>false</required>
         <trackHistory>true</trackHistory>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>AnalystByName__c</fullName>
         <label>Analyst By Name</label>
-        <type>Text</type>
         <length>255</length>
+        <required>false</required>
         <trackHistory>true</trackHistory>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>Reviewed__c</fullName>
-        <label>Reviewed</label>
-        <type>Checkbox</type>
         <defaultValue>false</defaultValue>
+        <label>Reviewed</label>
         <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
     </fields>
     <fields>
         <fullName>ReviewedAt__c</fullName>
         <label>Reviewed At</label>
+        <required>false</required>
         <type>DateTime</type>
     </fields>
     <fields>
         <fullName>Edited__c</fullName>
-        <label>Edited</label>
-        <type>Checkbox</type>
         <defaultValue>false</defaultValue>
+        <label>Edited</label>
         <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
     </fields>
 </CustomObject>
