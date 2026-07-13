@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_RiskFactor__c</fullName>
+    <label>PG Risk Factor</label>
+    <pluralLabel>PG Risk Factors</pluralLabel>
+    <nameField>
+        <label>Risk Factor Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <fields>
+        <fullName>Case__c</fullName>
+        <label>Case</label>
+        <type>MasterDetail</type>
+        <referenceTo>Case</referenceTo>
+        <relationshipName>Case</relationshipName>
+        <relationshipLabel>Case</relationshipLabel>
+        <required>true</required>
+        <description>MOVED from Postgres case_risk (retires at go-live)</description>
+    </fields>
+    <fields>
+        <fullName>FactorKey__c</fullName>
+        <label>Factor Key</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Materiality</fullName>
+                    <default>false</default>
+                    <label>Materiality</label>
+                </value>
+                <value>
+                    <fullName>Credibility</fullName>
+                    <default>false</default>
+                    <label>Credibility</label>
+                </value>
+                <value>
+                    <fullName>Corroboration</fullName>
+                    <default>false</default>
+                    <label>Corroboration</label>
+                </value>
+                <value>
+                    <fullName>Public-Trust</fullName>
+                    <default>false</default>
+                    <label>Public-Trust</label>
+                </value>
+                <value>
+                    <fullName>Systemic</fullName>
+                    <default>false</default>
+                    <label>Systemic</label>
+                </value>
+                <value>
+                    <fullName>Investigability</fullName>
+                    <default>false</default>
+                    <label>Investigability</label>
+                </value>
+                <value>
+                    <fullName>Loss-Preventability</fullName>
+                    <default>false</default>
+                    <label>Loss-Preventability</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+        <description>The 7 factors: Materiality / Credibility / Corroboration / Public-Trust / Systemic / Investigability / Loss-Preventability</description>
+    </fields>
+    <fields>
+        <fullName>AIScore__c</fullName>
+        <label>AI Score</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <description>AI output is provisional — plain-language explainability required</description>
+    </fields>
+    <fields>
+        <fullName>AIExplanation__c</fullName>
+        <label>Explanation</label>
+        <type>LongTextArea</type>
+        <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystScore__c</fullName>
+        <label>Analyst Score</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <description>Analyst override</description>
+    </fields>
+    <fields>
+        <fullName>AnalystExplanation__c</fullName>
+        <label>Analyst Explanation</label>
+        <type>LongTextArea</type>
+        <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystById__c</fullName>
+        <label>Analyst Id</label>
+        <type>Text</type>
+        <length>18</length>
+    </fields>
+    <fields>
+        <fullName>AnalystByName__c</fullName>
+        <label>Analyst Name</label>
+        <type>Text</type>
+        <length>80</length>
+    </fields>
+    <fields>
+        <fullName>Reviewed__c</fullName>
+        <label>Reviewed</label>
+        <type>Checkbox</type>
+        <description>All 7 Reviewed = true → gateway sets Case.ConfirmedClass__c</description>
+    </fields>
+    <fields>
+        <fullName>ReviewedAt__c</fullName>
+        <label>Reviewed At</label>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Edited__c</fullName>
+        <label>Edited</label>
+        <type>Checkbox</type>
+    </fields>
+</CustomObject>
