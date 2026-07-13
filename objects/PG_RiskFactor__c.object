@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_RiskFactor__c</fullName>
+    <label>PG Risk Factor</label>
+    <pluralLabel>PG Risk Factors</pluralLabel>
+    <nameField>
+        <label>PG Risk Factor Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>RF-{000000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <trackHistory>true</trackHistory>
+    <enableReports>true</enableReports>
+    <allowActivities>false</allowActivities>
+    <searchable>true</searchable>
+    <description>Custom object for PeelGuard risk factor scoring and audit</description>
+    <fields>
+        <fullName>Case__c</fullName>
+        <label>Case</label>
+        <type>MasterDetail</type>
+        <referenceTo>Case</referenceTo>
+        <relationshipName>Case</relationshipName>
+        <relationshipLabel>Case</relationshipLabel>
+    </fields>
+    <fields>
+        <fullName>FactorKey__c</fullName>
+        <label>Factor Key</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Materiality</fullName>
+                    <label>Materiality</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Credibility</fullName>
+                    <label>Credibility</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Corroboration</fullName>
+                    <label>Corroboration</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Public Trust</fullName>
+                    <label>Public Trust</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Systemic</fullName>
+                    <label>Systemic</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Investigability</fullName>
+                    <label>Investigability</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Loss Preventability</fullName>
+                    <label>Loss Preventability</label>
+                    <default>false</default>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>AIScore__c</fullName>
+        <label>AI Score</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>AIExplanation__c</fullName>
+        <label>AI Explanation</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystScore__c</fullName>
+        <label>Analyst Score</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>AnalystExplanation__c</fullName>
+        <label>Analyst Explanation</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AnalystById__c</fullName>
+        <label>Analyst By Id</label>
+        <type>Text</type>
+        <length>255</length>
+    </fields>
+    <fields>
+        <fullName>AnalystByName__c</fullName>
+        <label>Analyst By Name</label>
+        <type>Text</type>
+        <length>255</length>
+    </fields>
+    <fields>
+        <fullName>Reviewed__c</fullName>
+        <label>Reviewed</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <fields>
+        <fullName>ReviewedAt__c</fullName>
+        <label>Reviewed At</label>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Edited__c</fullName>
+        <label>Edited</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+</CustomObject>
