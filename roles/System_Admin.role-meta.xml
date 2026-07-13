@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Role xmlns="http://soap.sforce.com/2006/04/metadata">
-    <name>System_Admin</name>
-    <description>Salesforce role for System Admin in the Security &amp; Access Model.</description>
-    <caseAccessLevel>All</caseAccessLevel>
-    <contactAccessLevel>All</contactAccessLevel>
-    <opportunityAccessLevel>All</opportunityAccessLevel>
-    <mayForecastManagerShare>true</mayForecastManagerShare>
-</Role>
