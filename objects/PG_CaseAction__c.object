@@ -12,164 +12,162 @@
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>ControlledByParent</sharingModel>
-    <trackHistory>true</trackHistory>
+    <enableHistory>true</enableHistory>
     <enableReports>true</enableReports>
-    <allowActivities>false</allowActivities>
-    <searchable>true</searchable>
+    <enableActivities>false</enableActivities>
+    <enableSearch>true</enableSearch>
     <fields>
         <fullName>Case__c</fullName>
         <label>Case</label>
-        <type>MasterDetail</type>
-        <referenceTo>Case</referenceTo>
-        <relationshipName>Case</relationshipName>
-        <relationshipLabel>Case</relationshipLabel>
-        <deleteConstraint>Cascade</deleteConstraint>
-        <required>true</required>
         <description>Every audit event belongs to one PeelGuard Case.</description>
+        <referenceTo>Case</referenceTo>
+        <relationshipLabel>PG Case Actions</relationshipLabel>
+        <relationshipName>PG_Case_Actions</relationshipName>
+        <relationshipOrder>0</relationshipOrder>
+        <type>MasterDetail</type>
     </fields>
     <fields>
         <fullName>ActionType__c</fullName>
         <label>Action Type</label>
-        <type>Picklist</type>
+        <description>Represents the official PeelGuard audit event taxonomy defined in Specification Section 18.</description>
         <required>true</required>
+        <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
                     <fullName>StatusChange</fullName>
-                    <label>StatusChange</label>
                     <default>false</default>
+                    <label>StatusChange</label>
                 </value>
                 <value>
                     <fullName>Reassignment</fullName>
-                    <label>Reassignment</label>
                     <default>false</default>
+                    <label>Reassignment</label>
                 </value>
                 <value>
                     <fullName>ClassificationChange</fullName>
-                    <label>ClassificationChange</label>
                     <default>false</default>
+                    <label>ClassificationChange</label>
                 </value>
                 <value>
                     <fullName>RiskFactorOverride</fullName>
-                    <label>RiskFactorOverride</label>
                     <default>false</default>
+                    <label>RiskFactorOverride</label>
                 </value>
                 <value>
                     <fullName>AGSignoff</fullName>
-                    <label>AGSignoff</label>
                     <default>false</default>
+                    <label>AGSignoff</label>
                 </value>
                 <value>
                     <fullName>COIClearance</fullName>
-                    <label>COIClearance</label>
                     <default>false</default>
+                    <label>COIClearance</label>
                 </value>
                 <value>
                     <fullName>IdentityReveal</fullName>
-                    <label>IdentityReveal</label>
                     <default>false</default>
+                    <label>IdentityReveal</label>
                 </value>
                 <value>
                     <fullName>CaseView</fullName>
-                    <label>CaseView</label>
                     <default>false</default>
+                    <label>CaseView</label>
                 </value>
                 <value>
                     <fullName>DocumentView</fullName>
-                    <label>DocumentView</label>
                     <default>false</default>
+                    <label>DocumentView</label>
                 </value>
                 <value>
                     <fullName>ReturnCodeIssued</fullName>
-                    <label>ReturnCodeIssued</label>
                     <default>false</default>
+                    <label>ReturnCodeIssued</label>
                 </value>
                 <value>
                     <fullName>Escalation</fullName>
-                    <label>Escalation</label>
                     <default>false</default>
+                    <label>Escalation</label>
                 </value>
                 <value>
                     <fullName>MessageSent</fullName>
-                    <label>MessageSent</label>
                     <default>false</default>
+                    <label>MessageSent</label>
                 </value>
                 <value>
                     <fullName>CallPlaced</fullName>
-                    <label>CallPlaced</label>
                     <default>false</default>
+                    <label>CallPlaced</label>
                 </value>
                 <value>
                     <fullName>AuditPlanFold</fullName>
-                    <label>AuditPlanFold</label>
                     <default>false</default>
+                    <label>AuditPlanFold</label>
                 </value>
                 <value>
                     <fullName>Disposition</fullName>
-                    <label>Disposition</label>
                     <default>false</default>
+                    <label>Disposition</label>
                 </value>
             </valueSetDefinition>
         </valueSet>
-        <description>Represents the official PeelGuard audit event taxonomy defined in Specification Section 18.</description>
     </fields>
     <fields>
         <fullName>ActorId__c</fullName>
         <label>Actor</label>
-        <type>Text</type>
+        <description>Stores the acting user's identifier obtained from the React session context or NEXA agent identity through the AuditedCaseStore decorator.</description>
         <length>255</length>
         <required>true</required>
-        <description>Stores the acting user's identifier obtained from the React session context or NEXA agent identity through the AuditedCaseStore decorator.</description>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>ActorName__c</fullName>
         <label>Actor Name</label>
-        <type>Text</type>
+        <description>Stores the acting user's display name.</description>
         <length>255</length>
         <required>false</required>
-        <description>Stores the acting user's display name.</description>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>At__c</fullName>
         <label>At</label>
-        <type>DateTime</type>
-        <required>true</required>
         <description>Stores the timestamp when the audited action occurred.</description>
+        <required>true</required>
+        <type>DateTime</type>
     </fields>
     <fields>
         <fullName>ActionUUID__c</fullName>
         <label>Action UUID</label>
-        <type>Text</type>
+        <description>Acts as the idempotency key for audit events generated by the AuditedCaseStore decorator. Supports retry-safe outbox processing. Each audit event SHALL have exactly one unique Action UUID.</description>
+        <externalId>false</externalId>
         <length>255</length>
         <required>true</required>
+        <type>Text</type>
         <unique>true</unique>
-        <externalId>false</externalId>
-        <description>Acts as the idempotency key for audit events generated by the AuditedCaseStore decorator. Supports retry-safe outbox processing. Each audit event SHALL have exactly one unique Action UUID.</description>
     </fields>
     <fields>
         <fullName>PreviousValue__c</fullName>
         <label>Previous</label>
-        <type>Text</type>
+        <description>Stores the value before the audited change.</description>
         <length>255</length>
         <required>false</required>
-        <description>Stores the value before the audited change.</description>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>NewValue__c</fullName>
         <label>New Value</label>
-        <type>Text</type>
+        <description>Stores the value after the audited change.</description>
         <length>255</length>
         <required>false</required>
-        <description>Stores the value after the audited change.</description>
+        <type>Text</type>
     </fields>
     <fields>
         <fullName>Detail__c</fullName>
         <label>Detail</label>
-        <type>LongTextArea</type>
-        <length>32768</length>
-        <visibleLines>8</visibleLines>
-        <required>false</required>
         <description>Stores structured JSON describing the complete audit event payload.</description>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>8</visibleLines>
     </fields>
 </CustomObject>
