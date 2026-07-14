@@ -12,23 +12,26 @@
     <fields>
         <fullName>Case__c</fullName>
         <label>Case</label>
-        <type>MasterDetail</type>
         <referenceTo>Case</referenceTo>
-        <relationshipName>Case</relationshipName>
-        <relationshipLabel>Case</relationshipLabel>
-        <required>true</required>
+        <relationshipLabel>PG Return Code Threads</relationshipLabel>
+        <relationshipName>PG_Return_Code_Threads</relationshipName>
+        <relationshipOrder>0</relationshipOrder>
+        <type>MasterDetail</type>
     </fields>
     <fields>
         <fullName>ReturnCode__c</fullName>
         <label>Return Code</label>
-        <type>EncryptedText</type>
+        <length>175</length>
+        <maskChar>asterisk</maskChar>
+        <maskType>all</maskType>
         <required>false</required>
+        <type>EncryptedText</type>
     </fields>
     <fields>
         <fullName>Direction__c</fullName>
         <label>Direction</label>
-        <type>Picklist</type>
         <required>false</required>
+        <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
@@ -48,20 +51,21 @@
     <fields>
         <fullName>Body__c</fullName>
         <label>Body</label>
+        <length>32768</length>
         <type>LongTextArea</type>
-        <required>false</required>
+        <visibleLines>5</visibleLines>
     </fields>
     <fields>
         <fullName>At__c</fullName>
         <label>At</label>
-        <type>DateTime</type>
         <required>false</required>
+        <type>DateTime</type>
     </fields>
     <fields>
         <fullName>AIDrafted__c</fullName>
+        <defaultValue>false</defaultValue>
+        <description>AI drafts, analyst sends — never automatic</description>
         <label>AI Drafted</label>
         <type>Checkbox</type>
-        <required>false</required>
-        <description>AI drafts, analyst sends — never automatic</description>
     </fields>
 </CustomObject>
