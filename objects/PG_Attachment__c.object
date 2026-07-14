@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Attachment__c</fullName>
+    <label>PG Attachment</label>
+    <pluralLabel>PG Attachments</pluralLabel>
+    <description>Stores metadata describing files attached to PeelGuard Cases. Actual file content resides in Google Cloud Storage.</description>
+    <nameField>
+        <label>Attachment</label>
+        <type>AutoNumber</type>
+        <displayFormat>ATT-{000000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <enableReports>true</enableReports>
+    <allowActivities>false</allowActivities>
+    <trackHistory>true</trackHistory>
+    <searchable>true</searchable>
+    <fields>
+        <fullName>Case__c</fullName>
+        <label>Case</label>
+        <type>MasterDetail</type>
+        <referenceTo>Case</referenceTo>
+        <relationshipName>Case</relationshipName>
+        <relationshipLabel>Case</relationshipLabel>
+        <required>true</required>
+        <deleteConstraint>Cascade</deleteConstraint>
+        <description>Every PG Attachment record is linked to a single PeelGuard Case. Relationship is Master-Detail (Case), required, with Cascade Delete. Sharing is Controlled By Parent.</description>
+    </fields>
+    <fields>
+        <fullName>FileName__c</fullName>
+        <label>File Name</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+        <description>Stores the original uploaded file name.</description>
+    </fields>
+    <fields>
+        <fullName>ContentType__c</fullName>
+        <label>File Content Type</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+        <description>Stores the MIME content type of the uploaded file.</description>
+    </fields>
+    <fields>
+        <fullName>SizeBytes__c</fullName>
+        <label>File Size</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>0</scale>
+        <required>true</required>
+        <description>Stores the uploaded file size in bytes.</description>
+    </fields>
+    <fields>
+        <fullName>UploadedAt__c</fullName>
+        <label>File Uploaded At</label>
+        <type>DateTime</type>
+        <required>true</required>
+        <description>Stores the upload timestamp.</description>
+    </fields>
+    <fields>
+        <fullName>GCSRef__c</fullName>
+        <label>GCS Reference</label>
+        <type>Text</type>
+        <length>500</length>
+        <required>true</required>
+        <description>Stores the Google Cloud Storage bucket/object reference. This field SHALL be the only pointer to the stored file bytes. Salesforce SHALL never store the binary file content.</description>
+    </fields>
+    <fields>
+        <fullName>ScanStatus__c</fullName>
+        <label>Scan Status</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <description>Stores the malware scanning status of the uploaded file.</description>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Pending</fullName>
+                    <default>false</default>
+                    <label>Pending</label>
+                </value>
+                <value>
+                    <fullName>Scanning</fullName>
+                    <default>false</default>
+                    <label>Scanning</label>
+                </value>
+                <value>
+                    <fullName>Clean</fullName>
+                    <default>false</default>
+                    <label>Clean</label>
+                </value>
+                <value>
+                    <fullName>Infected</fullName>
+                    <default>false</default>
+                    <label>Infected</label>
+                </value>
+                <value>
+                    <fullName>Failed</fullName>
+                    <default>false</default>
+                    <label>Failed</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>ScanVerdict__c</fullName>
+        <label>Verdict</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+        <required>false</required>
+        <description>Stores the malware scan result or explanation.</description>
+    </fields>
+    <fields>
+        <fullName>AISummary__c</fullName>
+        <label>AI Summary</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+        <required>false</required>
+        <description>Stores the AI-generated summary of the attachment.</description>
+    </fields>
+    <fields>
+        <fullName>AISummaryGeneratedAt__c</fullName>
+        <label>AI Summary Generated At</label>
+        <type>DateTime</type>
+        <required>false</required>
+        <description>Stores when the AI summary was generated.</description>
+    </fields>
+    <fields>
+        <fullName>ExtractedExcerpt__c</fullName>
+        <label>Excerpt</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>8</visibleLines>
+        <required>false</required>
+        <description>Stores extracted text from supported file formats.</description>
+    </fields>
+    <fields>
+        <fullName>Source__c</fullName>
+        <label>Source</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <description>Identifies how the attachment entered the PeelGuard platform.</description>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Web Portal</fullName>
+                    <default>false</default>
+                    <label>Web Portal</label>
+                </value>
+                <value>
+                    <fullName>Email</fullName>
+                    <default>false</default>
+                    <label>Email</label>
+                </value>
+                <value>
+                    <fullName>Voice</fullName>
+                    <default>false</default>
+                    <label>Voice</label>
+                </value>
+                <value>
+                    <fullName>Investigator Upload</fullName>
+                    <default>false</default>
+                    <label>Investigator Upload</label>
+                </value>
+                <value>
+                    <fullName>Reporter Follow-up Addition</fullName>
+                    <default>false</default>
+                    <label>Reporter Follow-up Addition</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>UploadedById__c</fullName>
+        <label>Uploaded By Id</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+        <description>Stores the acting user identifier responsible for the upload.</description>
+    </fields>
+    <fields>
+        <fullName>UploadedByName__c</fullName>
+        <label>Uploaded By Name</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+        <description>Stores the acting user's display name.</description>
+    </fields>
+</CustomObject>

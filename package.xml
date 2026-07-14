@@ -336,6 +336,7 @@
         <members>PaymentLineInvoice</members>
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
+        <members>PG_Attachment__c</members>
         <members>PG_ReturnCodeThread__c</members>
         <members>PG_RiskFactor__c</members>
         <members>Pricebook2</members>
