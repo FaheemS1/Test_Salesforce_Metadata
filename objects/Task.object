@@ -230,6 +230,55 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
+    <fields>
+        <fullName>ConsentGiven__c</fullName>
+        <defaultValue>false</defaultValue>
+        <label>Consent Given</label>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>Duration__c</fullName>
+        <label>Duration</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Transcript__c</fullName>
+        <label>Transcript</label>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>8</visibleLines>
+    </fields>
+    <fields>
+        <fullName>RecordingRef__c</fullName>
+        <label>Recording Ref</label>
+        <length>255</length>
+        <required>false</required>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>AISummary__c</fullName>
+        <label>AI Summary</label>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>6</visibleLines>
+    </fields>
+    <fields>
+        <fullName>AISummary_ById__c</fullName>
+        <label>AI Summary Id</label>
+        <length>255</length>
+        <required>false</required>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>AISummary_ByName__c</fullName>
+        <label>AI Summary Name</label>
+        <length>255</length>
+        <required>false</required>
+        <type>Text</type>
+    </fields>
     <listViews>
         <fullName>CompletedTasks</fullName>
         <columns>SUBJECT</columns>
