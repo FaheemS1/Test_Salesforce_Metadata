@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>In Triage</fullName>
+        <default>true</default>
+        <label>In Triage</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Awaiting Info</fullName>
+        <default>false</default>
+        <label>Awaiting Info</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Active Examination</fullName>
+        <default>false</default>
+        <label>Active Examination</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Awaiting AG Sign-off</fullName>
+        <default>false</default>
+        <label>Awaiting AG Sign-off</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Forwarded to HR</fullName>
+        <default>false</default>
+        <label>Forwarded to HR</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed</fullName>
+        <default>false</default>
+        <label>Closed</label>
+        <closed>true</closed>
+    </standardValue>
+</StandardValueSet>

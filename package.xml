@@ -1295,6 +1295,12 @@
         <name>StandardValueSetTranslation</name>
     </types>
     <types>
+        <members>CaseOrigin</members>
+        <members>CasePriority</members>
+        <members>CaseStatus</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
         <members>Account</members>
         <members>Asset</members>
         <members>Campaign</members>
