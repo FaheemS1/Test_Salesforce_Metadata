@@ -128,25 +128,11 @@
         <type>Number</type>
     </fields>
     <fields>
-        <fullName>Transcript__c</fullName>
-        <label>Transcript</label>
-        <length>32768</length>
-        <type>LongTextArea</type>
-        <visibleLines>8</visibleLines>
-    </fields>
-    <fields>
         <fullName>RecordingRef__c</fullName>
         <label>Recording Ref</label>
         <length>255</length>
         <required>false</required>
         <type>Text</type>
-    </fields>
-    <fields>
-        <fullName>AISummary__c</fullName>
-        <label>AI Summary</label>
-        <length>32768</length>
-        <type>LongTextArea</type>
-        <visibleLines>6</visibleLines>
     </fields>
     <fields>
         <fullName>AISummary_ById__c</fullName>
