@@ -1298,6 +1298,7 @@
         <members>CaseOrigin</members>
         <members>CasePriority</members>
         <members>CaseStatus</members>
+        <members>TaskSubject</members>
         <name>StandardValueSet</name>
     </types>
     <types>
