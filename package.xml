@@ -819,6 +819,7 @@
         <members>Partner App Subscription User</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
+        <members>PG_Integration_User</members>
         <members>PlatformPortal</members>
         <members>Read Only</members>
         <members>Salesforce API Only System Integrations</members>
@@ -1258,6 +1259,13 @@
         <name>SharingRules</name>
     </types>
     <types>
+        <members>CaseOrigin</members>
+        <members>CasePriority</members>
+        <members>CaseStatus</members>
+        <members>TaskSubject</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
         <members>AddressCountryCode-da</members>
         <members>AddressCountryCode-de</members>
         <members>AddressCountryCode-es</members>
@@ -1293,13 +1301,6 @@
         <members>AddressStateCode-zh_CN</members>
         <members>AddressStateCode-zh_TW</members>
         <name>StandardValueSetTranslation</name>
-    </types>
-    <types>
-        <members>CaseOrigin</members>
-        <members>CasePriority</members>
-        <members>CaseStatus</members>
-        <members>TaskSubject</members>
-        <name>StandardValueSet</name>
     </types>
     <types>
         <members>Account</members>
