@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Profile xmlns="http://soap.sforce.com/2006/04/metadata">
     <custom>true</custom>
-    <description>Profile for Integration User supporting API-based read/write for the PG Object Model v1.1. UI access is restricted to API requirements only. Assignment must be limited to the Integration User account; human and anonymous assignment prohibited per deployment restrictions.</description>
+    <description>Profile for Integration User supporting API-based read/write for the PG Object Model.</description>
     <userLicense>Salesforce Integration</userLicense>
     <objectPermissions>
         <allowCreate>true</allowCreate>
