@@ -152,11 +152,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.HRDept__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>Case.IntakeLanguage__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -318,16 +313,6 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>Case.IntakeQA__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Case.CategoryDef__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Case.ProgramAreaDef__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
