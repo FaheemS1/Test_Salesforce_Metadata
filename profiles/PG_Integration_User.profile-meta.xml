@@ -537,11 +537,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>PG_Attachment__c.ScanStatus__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>PG_Attachment__c.ScanVerdict__c</field>
         <readable>true</readable>
     </fieldPermissions>
