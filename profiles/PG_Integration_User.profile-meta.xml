@@ -332,11 +332,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>PG_RiskFactor__c.Case__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>PG_RiskFactor__c.FactorKey__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -383,11 +378,6 @@
     <fieldPermissions>
         <editable>false</editable>
         <field>PG_RiskFactor__c.Edited__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>PG_ReturnCodeThread__c.Case__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
@@ -522,11 +512,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>PG_Attachment__c.Case__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>PG_Attachment__c.FileName__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -588,11 +573,6 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>PG_Attachment__c.UploadedByName__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>PG_CaseAction__c.Case__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
