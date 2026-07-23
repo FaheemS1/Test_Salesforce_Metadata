@@ -432,11 +432,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>EmailMessage.Incoming</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>EmailMessage.ParentId</field>
         <readable>true</readable>
     </fieldPermissions>
