@@ -76,11 +76,6 @@
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
     <fieldPermissions>
-        <editable>false</editable>
-        <field>Case.CaseNumber</field>
-        <readable>false</readable>
-    </fieldPermissions>
-    <fieldPermissions>
         <editable>true</editable>
         <field>Case.PGCaseNumber__c</field>
         <readable>true</readable>
