@@ -5,6 +5,8 @@
         <members>devedapp__DeveloperEditionUtilsTest</members>
         <members>devedapp__PostInstallScript</members>
         <members>devedapp__PostInstallScriptTest</members>
+        <members>PG_RiskFactorService</members>
+        <members>PG_RiskFactorServiceTest</members>
         <name>ApexClass</name>
     </types>
     <types>
