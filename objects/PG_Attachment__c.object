@@ -19,7 +19,7 @@
     <fields>
         <fullName>Case__c</fullName>
         <label>Case</label>
-        <description>Every PG Attachment record is linked to a single PeelGuard Case. Relationship is Master-Detail (Case), required, with Cascade Delete. Sharing is Controlled By Parent.</description>
+        <description>Every PG Attachment record is linked to a single PeelGuard Case.</description>
         <referenceTo>Case</referenceTo>
         <relationshipLabel>PG Attachments</relationshipLabel>
         <relationshipName>PG_Attachments</relationshipName>
