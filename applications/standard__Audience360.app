@@ -34,6 +34,7 @@
     <tabs>standard-Dashboard</tabs>
     <tabs>standard-UnstructuredData</tabs>
     <tabs>standard-DataObjSecondaryIndex</tabs>
+    <tabs>standard-SemanticContext</tabs>
     <tabs>standard-KnowledgeSpace</tabs>
     <tabs>standard-DataCleanRoom</tabs>
     <uiType>Lightning</uiType>
