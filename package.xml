@@ -752,6 +752,7 @@
     <types>
         <members>devedapp__Developer_Edition</members>
         <members>Experience_Profile_Manager</members>
+        <members>PG_API_Integration</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <name>PermissionSet</name>
     </types>
