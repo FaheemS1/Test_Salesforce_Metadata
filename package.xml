@@ -443,6 +443,10 @@
         <name>CustomTab</name>
     </types>
     <types>
+        <members>PeelGuard/PeelGuard_Compliance_Auditor_Summary_Dashboard</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
         <members>enablement/sfdcEnablement_EnablementWorkspace</members>
         <name>DigitalExperienceBundle</name>
     </types>
