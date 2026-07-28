@@ -849,6 +849,10 @@
         <name>RemoteSiteSetting</name>
     </types>
     <types>
+        <members>Compliance/Compliance_Export_Report</members>
+        <name>Report</name>
+    </types>
+    <types>
         <members>flow_orchestration_log_ootb_crt_two_four_eight</members>
         <members>flow_orchestration_run_ootb_crt_two_four_eight</members>
         <members>flow_orchestration_stage_run_ootb_crt_two_four_eight</members>
