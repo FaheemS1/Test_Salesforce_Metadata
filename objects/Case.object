@@ -642,6 +642,20 @@
         </valueSet>
     </fields>
     <fields>
+        <fullName>HRDept__c</fullName>
+        <description>Reporter-selected Peel department or team for HR-path PeelGuard cases. Single-select from global value set PG_HRDept (not free text). Department-group mapping for analytics is maintained in tenant config, not in Salesforce. Used on the HR path only.</description>
+        <label>HR Department</label>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetName>PG_HRDept</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
         <fullName>ContactOnFile__c</fullName>
         <defaultValue>false</defaultValue>
         <label>Contact On File</label>

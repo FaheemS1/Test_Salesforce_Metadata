@@ -1262,6 +1262,7 @@
     <types>
         <members>PG_Category</members>
         <members>PG_ProgramArea</members>
+        <members>PG_HRDept</members>
         <name>GlobalValueSet</name>
     </types>
     <types>
