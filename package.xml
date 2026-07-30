@@ -1260,6 +1260,10 @@
         <name>SharingRules</name>
     </types>
     <types>
+        <members>PG_Category</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
         <members>CaseOrigin</members>
         <members>CasePriority</members>
         <members>CaseStatus</members>

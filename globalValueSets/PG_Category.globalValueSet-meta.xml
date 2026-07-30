@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>PG Category</masterLabel>
+    <sorted>false</sorted>
+    <customValue>
+        <fullName>Theft, embezzlement, or misuse of Region funds or assets</fullName>
+        <default>false</default>
+        <label>Theft, embezzlement, or misuse of Region funds or assets</label>
+    </customValue>
+    <customValue>
+        <fullName>Falsifying records, invoices, or timesheets</fullName>
+        <default>false</default>
+        <label>Falsifying records, invoices, or timesheets</label>
+    </customValue>
+    <customValue>
+        <fullName>Procurement or contract fraud (vendor over-billing, change-order fraud, bid-rigging)</fullName>
+        <default>false</default>
+        <label>Procurement or contract fraud (vendor over-billing, change-order fraud, bid-rigging)</label>
+    </customValue>
+    <customValue>
+        <fullName>Kickbacks, bribery, gifts, or conflict of interest</fullName>
+        <default>false</default>
+        <label>Kickbacks, bribery, gifts, or conflict of interest</label>
+    </customValue>
+    <customValue>
+        <fullName>Misuse of Region property, equipment, vehicles, information, or time</fullName>
+        <default>false</default>
+        <label>Misuse of Region property, equipment, vehicles, information, or time</label>
+    </customValue>
+    <customValue>
+        <fullName>Gross waste or mismanagement of public funds</fullName>
+        <default>false</default>
+        <label>Gross waste or mismanagement of public funds</label>
+    </customValue>
+    <customValue>
+        <fullName>Abuse of authority or position for personal gain</fullName>
+        <default>false</default>
+        <label>Abuse of authority or position for personal gain</label>
+    </customValue>
+    <customValue>
+        <fullName>Misuse of Region grant or program funding</fullName>
+        <default>false</default>
+        <label>Misuse of Region grant or program funding</label>
+    </customValue>
+    <customValue>
+        <fullName>Violation of laws, regulations, or Region policies</fullName>
+        <default>false</default>
+        <label>Violation of laws, regulations, or Region policies</label>
+    </customValue>
+    <customValue>
+        <fullName>Reprisal or retaliation against someone who reported wrongdoing</fullName>
+        <default>false</default>
+        <label>Reprisal or retaliation against someone who reported wrongdoing</label>
+    </customValue>
+    <customValue>
+        <fullName>Health, safety, or environmental concern in Region operations</fullName>
+        <default>false</default>
+        <label>Health, safety, or environmental concern in Region operations</label>
+    </customValue>
+    <customValue>
+        <fullName>A suggestion for improvement, or an area you think should be audited</fullName>
+        <default>false</default>
+        <label>A suggestion for improvement, or an area you think should be audited</label>
+    </customValue>
+    <customValue>
+        <fullName>I'm not sure / not enough information to classify</fullName>
+        <default>false</default>
+        <label>I'm not sure / not enough information to classify</label>
+    </customValue>
+</GlobalValueSet>
