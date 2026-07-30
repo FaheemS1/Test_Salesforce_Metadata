@@ -627,6 +627,21 @@
         </valueSet>
     </fields>
     <fields>
+        <fullName>ProgramAreaDef__c</fullName>
+        <description>Reporter-selected program areas for the PeelGuard case, aligned to Peel Strategic Plan themes. Multi-select so reporters can choose more than one. Values come from global value set PG_ProgramArea; theme-to-value mapping for analytics rollup is maintained in tenant config, not in Salesforce.</description>
+        <label>Program Area</label>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>MultiselectPicklist</type>
+        <visibleLines>6</visibleLines>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetName>PG_ProgramArea</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
         <fullName>ContactOnFile__c</fullName>
         <defaultValue>false</defaultValue>
         <label>Contact On File</label>

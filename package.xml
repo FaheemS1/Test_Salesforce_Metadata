@@ -1261,6 +1261,7 @@
     </types>
     <types>
         <members>PG_Category</members>
+        <members>PG_ProgramArea</members>
         <name>GlobalValueSet</name>
     </types>
     <types>
