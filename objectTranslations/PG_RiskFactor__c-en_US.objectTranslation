@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>PG Risk Factor</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>PG Risk Factors</value>
+    </caseValues>
+    <fields>
+        <label><!-- AI Explanation --></label>
+        <name>AIExplanation__c</name>
+    </fields>
+    <fields>
+        <label><!-- AI Score --></label>
+        <name>AIScore__c</name>
+    </fields>
+    <fields>
+        <label><!-- Analyst By Id --></label>
+        <name>AnalystById__c</name>
+    </fields>
+    <fields>
+        <label><!-- Analyst By Name --></label>
+        <name>AnalystByName__c</name>
+    </fields>
+    <fields>
+        <label><!-- Analyst Explanation --></label>
+        <name>AnalystExplanation__c</name>
+    </fields>
+    <fields>
+        <label><!-- Analyst Score --></label>
+        <name>AnalystScore__c</name>
+    </fields>
+    <fields>
+        <label><!-- Case --></label>
+        <name>Case__c</name>
+        <relationshipLabel><!-- PG Risk Factors --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Edited --></label>
+        <name>Edited__c</name>
+    </fields>
+    <fields>
+        <label><!-- Factor Key --></label>
+        <name>FactorKey__c</name>
+        <picklistValues>
+            <masterLabel>Corroboration</masterLabel>
+            <translation><!-- Corroboration --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Credibility</masterLabel>
+            <translation><!-- Credibility --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Investigability</masterLabel>
+            <translation><!-- Investigability --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Loss Preventability</masterLabel>
+            <translation><!-- Loss Preventability --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Materiality</masterLabel>
+            <translation><!-- Materiality --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Public Trust</masterLabel>
+            <translation><!-- Public Trust --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Systemic</masterLabel>
+            <translation><!-- Systemic --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Reviewed At --></label>
+        <name>ReviewedAt__c</name>
+    </fields>
+    <fields>
+        <label><!-- Reviewed --></label>
+        <name>Reviewed__c</name>
+    </fields>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
