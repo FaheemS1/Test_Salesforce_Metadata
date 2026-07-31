@@ -130,14 +130,6 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
-        <fullName>AssociatedRegulation</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>ConsentDurationDayCount</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>DefaultAuthFormTextId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -169,15 +161,6 @@
     </fields>
     <listViews>
         <fullName>All_AuthorizationForms</fullName>
-        <columns>Name</columns>
-        <columns>RevisionNumber</columns>
-        <columns>EffectiveFromDate</columns>
-        <columns>EffectiveToDate</columns>
-        <columns>LastModifiedDate</columns>
-        <columns>LastModifiedBy</columns>
-        <columns>IsSignatureRequired</columns>
-        <columns>DefaultAuthFormText</columns>
-        <columns>Id</columns>
         <filterScope>Everything</filterScope>
         <label>All Authorization Forms</label>
     </listViews>
@@ -193,5 +176,5 @@
         <searchResultsAdditionalFields>LastModifiedDate</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>ReadWrite</sharingModel>
+    <sharingModel>Private</sharingModel>
 </CustomObject>

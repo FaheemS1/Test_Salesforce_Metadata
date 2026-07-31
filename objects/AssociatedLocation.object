@@ -156,15 +156,5 @@
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
-    <listViews>
-        <fullName>All_Associated_Locations</fullName>
-        <columns>Name</columns>
-        <columns>Location</columns>
-        <columns>Type</columns>
-        <columns>ActiveFrom</columns>
-        <columns>ActiveTo</columns>
-        <filterScope>Mine</filterScope>
-        <label>All Associated Locations</label>
-    </listViews>
     <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

@@ -173,27 +173,6 @@
         <fullName>HasResponded</fullName>
     </fields>
     <fields>
-        <fullName>HealthCloudGA__Account__c</fullName>
-        <deleteConstraint>SetNull</deleteConstraint>
-        <deprecated>false</deprecated>
-        <description>The individual account that represents the patient in Lightning Platform.</description>
-        <inlineHelpText>The individual account that represents the patient in Lightning Platform</inlineHelpText>
-        <label>Account</label>
-        <referenceTo>Account</referenceTo>
-        <relationshipLabel>Campaign Members</relationshipLabel>
-        <relationshipName>Campaign_Members</relationshipName>
-        <required>false</required>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>HealthCloudGA__isVisibleOnPatientCard__c</fullName>
-        <deprecated>false</deprecated>
-        <formula>Campaign.IsActive</formula>
-        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
-        <label>isVisibleOnPatientCard</label>
-        <type>Checkbox</type>
-    </fields>
-    <fields>
         <fullName>LastName</fullName>
     </fields>
     <fields>

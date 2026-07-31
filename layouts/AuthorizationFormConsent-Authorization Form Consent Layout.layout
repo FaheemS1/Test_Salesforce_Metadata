@@ -26,22 +26,6 @@
                 <behavior>Edit</behavior>
                 <field>DocumentVersionId</field>
             </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Email</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Location</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Browser</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Ip</field>
-            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
@@ -51,14 +35,6 @@
             <layoutItems>
                 <behavior>Edit</behavior>
                 <field>ConsentCapturedSource</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>InfoAuthRequestFormId</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>ConsentExpirationDateTime</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>

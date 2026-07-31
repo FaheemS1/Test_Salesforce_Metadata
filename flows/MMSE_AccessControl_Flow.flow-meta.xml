@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Flow xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>MMSE_AccessControl_Flow</fullName>
-    <label>MMSE Access Control</label>
-    <processType>Workflow</processType>
-    <status>Active</status>
-</Flow>

@@ -199,9 +199,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>AggregationStrategy</fullName>
-    </fields>
-    <fields>
         <fullName>BillingAddress</fullName>
         <trackHistory>true</trackHistory>
     </fields>
@@ -240,12 +237,6 @@
         <trackHistory>true</trackHistory>
     </fields>
     <fields>
-        <fullName>HasContractCotermination</fullName>
-    </fields>
-    <fields>
-        <fullName>IsPricingContract</fullName>
-    </fields>
-    <fields>
         <fullName>Name</fullName>
         <trackHistory>true</trackHistory>
     </fields>
@@ -264,37 +255,8 @@
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>PricingSource</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>RenewalTerm2</fullName>
-        <inlineHelpText>The default subscription term for renewals. For example, if the Renewal Term Unit is months and you want a 6-month term, set the Renewal Term to 6.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>RenewalTermUnit</fullName>
-        <inlineHelpText>The unit of time for a subscription term.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>SalesAgreementId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>ShippingAddress</fullName>
         <trackHistory>true</trackHistory>
-    </fields>
-    <fields>
-        <fullName>SourceOpportunityId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>SourceQuoteId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>SpecialTerms</fullName>
@@ -308,10 +270,6 @@
         <fullName>Status</fullName>
         <trackHistory>true</trackHistory>
         <type>Picklist</type>
-    </fields>
-    <fields>
-        <fullName>UnitPriceUplift</fullName>
-        <trackHistory>false</trackHistory>
     </fields>
     <listViews>
         <fullName>AllActivatedContracts</fullName>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="[View Link](http://soap.sforce.com/2006/04/metadata")>
-    <fullName>MMSE_IncompleteScoreValidation</fullName>
-    <active>true</active>
-    <description>Rejects submissions with incomplete required score fields for MMSE assessment.</description>
-    <errorConditionFormula>ISBLANK(Required_Score_Field__c)</errorConditionFormula>
-    <errorDisplayField>Required_Score_Field__c</errorDisplayField>
-    <errorMessage>All required score fields must be completed.</errorMessage>
-</ValidationRule>

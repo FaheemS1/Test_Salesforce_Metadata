@@ -6,7 +6,7 @@
     <doesSelectNoOpportunityOnConvertLead>false</doesSelectNoOpportunityOnConvertLead>
     <doesTrackHistory>false</doesTrackHistory>
     <enableConversionsOnMobile>true</enableConversionsOnMobile>
-    <enableOrgWideMergeAndDelete>false</enableOrgWideMergeAndDelete>
+    <enableOrgWideMergeAndDelete>true</enableOrgWideMergeAndDelete>
     <shouldLeadConvertRequireValidation>true</shouldLeadConvertRequireValidation>
     <shouldSendNotificationEmailWhenLeadOwnerUpdatesViaApexInLEX>false</shouldSendNotificationEmailWhenLeadOwnerUpdatesViaApexInLEX>
 </LeadConfigSettings>
