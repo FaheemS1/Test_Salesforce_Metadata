@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>MMSE_Alert_Rule.Score_Decrease_Alert</fullName>
-    <active>true</active>
-    <description>Alert when MMSE score decreases by 4 or more points</description>
-    <errorConditionFormula>Score__c - PRIORVALUE(Score__c) >= 4</errorConditionFormula>
-    <errorDisplayField>Score__c</errorDisplayField>
-    <errorMessage>MMSE score decreased by 4 or more points</errorMessage>
-</ValidationRule>
