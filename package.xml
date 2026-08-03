@@ -78,6 +78,7 @@
     </types>
     <types>
         <members>Case.PG_Category__c</members>
+        <members>MMSE_Assessment__c.Test__c</members>
         <name>CustomField</name>
     </types>
     <types>
