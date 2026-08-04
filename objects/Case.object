@@ -1249,6 +1249,20 @@
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
+    <validationRules>
+        <fullName>Sensitive_Disposition_Requires_AGSignoff</fullName>
+        <active>true</active>
+        <description>Block setting Disposition__c on a Sensitive case unless AGSignoff__c is checked. Rule does not fire on blank Disposition, non-sensitive cases, or when AGSignoff__c is TRUE. Does not fire on record creation.</description>
+        <errorConditionFormula>AND(
+ISCHANGED(Disposition__c),
+NOT(ISBLANK(Disposition__c)),
+Sensitive__c = TRUE,
+NOT(AGSignoff__c),
+NOT(ISNEW())
+)</errorConditionFormula>
+        <errorDisplayField>Disposition__c</errorDisplayField>
+        <errorMessage>Disposition cannot be set on a Sensitive case unless AG Sign-off is confirmed.</errorMessage>
+    </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>

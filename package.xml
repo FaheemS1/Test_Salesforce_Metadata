@@ -1355,7 +1355,7 @@
         <name>Translations</name>
     </types>
     <types>
-        <members>Case.Case_Sensitive_Disposition_Requires_AGSignoff_ValidationRule</members>
+        <members>Case.Sensitive_Disposition_Requires_AGSignoff</members>
         <name>ValidationRule</name>
     </types>
     <types>
