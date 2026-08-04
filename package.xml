@@ -539,6 +539,12 @@
         <name>FlowDefinition</name>
     </types>
     <types>
+        <members>PG_Category</members>
+        <members>PG_HRDept</members>
+        <members>PG_ProgramArea</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
         <members>DE Default</members>
         <name>HomePageLayout</name>
     </types>
@@ -1260,12 +1266,6 @@
         <name>SharingRules</name>
     </types>
     <types>
-        <members>PG_Category</members>
-        <members>PG_ProgramArea</members>
-        <members>PG_HRDept</members>
-        <name>GlobalValueSet</name>
-    </types>
-    <types>
         <members>CaseOrigin</members>
         <members>CasePriority</members>
         <members>CaseStatus</members>
@@ -1353,6 +1353,10 @@
     <types>
         <members>en_US</members>
         <name>Translations</name>
+    </types>
+    <types>
+        <members>Case.Case_Sensitive_Disposition_Requires_AGSignoff_ValidationRule</members>
+        <name>ValidationRule</name>
     </types>
     <types>
         <members>Case</members>
