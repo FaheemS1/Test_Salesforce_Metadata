@@ -1355,7 +1355,6 @@
         <name>Translations</name>
     </types>
     <types>
-        <members>Case.Sensitive_Disposition_Requires_AGSignoff</members>
         <members>Case.HR_Path_Requires_Named_Verified_Reporter</members>
         <members>Case.Close_Requires_Outcome_Rationale</members>
         <members>Case.Investigator_Requires_COI_Cleared</members>
