@@ -1249,48 +1249,6 @@
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
-    <validationRules>
-        <fullName>HR_Path_Requires_Named_Verified_Reporter</fullName>
-        <active>true</active>
-        <description>HR path requires a Named reporter with Contact On File confirmed. Blocks Fully Anonymous / Anonymous but Reachable and missing ContactOnFile__c (CASE-015).</description>
-        <errorConditionFormula>AND(
-ISPICKVAL(Path__c, "HR"),
-OR(
-NOT(ISPICKVAL(ReporterType__c, "Named")),
-NOT(ContactOnFile__c)
-)
-)</errorConditionFormula>
-        <errorDisplayField>Path__c</errorDisplayField>
-        <errorMessage>HR path requires a Named reporter with Contact On File confirmed.</errorMessage>
-    </validationRules>
-    <validationRules>
-        <fullName>Close_Requires_Outcome_Rationale</fullName>
-        <active>true</active>
-        <description>Outcome and Rationale are required when Disposition is Close (CASE-026).</description>
-        <errorConditionFormula>AND(
-ISPICKVAL(Disposition__c, "Close"),
-OR(
-ISBLANK(Outcome__c),
-ISBLANK(Rationale__c)
-)
-)</errorConditionFormula>
-        <errorDisplayField>Disposition__c</errorDisplayField>
-        <errorMessage>Outcome and Rationale are required before closing.</errorMessage>
-    </validationRules>
-    <validationRules>
-        <fullName>Investigator_Requires_COI_Cleared</fullName>
-        <active>true</active>
-        <description>COI must be cleared before an investigator can be assigned (CASE-028).</description>
-        <errorConditionFormula>AND(
-NOT(COICleared__c),
-OR(
-NOT(ISBLANK(AssignedInvestigatorId__c)),
-NOT(ISBLANK(AssignedInvestigatorName__c))
-)
-)</errorConditionFormula>
-        <errorDisplayField>AssignedInvestigatorId__c</errorDisplayField>
-        <errorMessage>COI must be cleared before an investigator can be assigned.</errorMessage>
-    </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>
