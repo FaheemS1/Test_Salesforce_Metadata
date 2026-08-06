@@ -340,6 +340,7 @@
         <members>PG_CaseAction__c</members>
         <members>PG_ReturnCodeThread__c</members>
         <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
