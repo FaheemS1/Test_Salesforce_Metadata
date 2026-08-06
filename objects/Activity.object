@@ -127,27 +127,6 @@
         <scale>0</scale>
         <type>Number</type>
     </fields>
-    <fields>
-        <fullName>RecordingRef__c</fullName>
-        <label>Recording Ref</label>
-        <length>255</length>
-        <required>false</required>
-        <type>Text</type>
-    </fields>
-    <fields>
-        <fullName>AISummary_ById__c</fullName>
-        <label>AI Summary Id</label>
-        <length>255</length>
-        <required>false</required>
-        <type>Text</type>
-    </fields>
-    <fields>
-        <fullName>AISummary_ByName__c</fullName>
-        <label>AI Summary Name</label>
-        <length>255</length>
-        <required>false</required>
-        <type>Text</type>
-    </fields>
     <listViews>
         <fullName>AllActivities</fullName>
         <filterScope>Team</filterScope>
