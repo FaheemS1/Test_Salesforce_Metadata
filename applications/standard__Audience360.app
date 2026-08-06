@@ -33,6 +33,7 @@
     <tabs>standard-report</tabs>
     <tabs>standard-Dashboard</tabs>
     <tabs>standard-UnstructuredData</tabs>
+    <tabs>standard-DataQuickAttribute</tabs>
     <tabs>standard-DataObjSecondaryIndex</tabs>
     <tabs>standard-SemanticContext</tabs>
     <tabs>standard-KnowledgeSpace</tabs>
