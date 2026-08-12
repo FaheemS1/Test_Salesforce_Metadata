@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>PG Attachment</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>PG Attachments</value>
+    </caseValues>
+    <fields>
+        <label><!-- AI Summary Generated At --></label>
+        <name>AISummaryGeneratedAt__c</name>
+    </fields>
+    <fields>
+        <label><!-- AI Summary --></label>
+        <name>AISummary__c</name>
+    </fields>
+    <fields>
+        <label><!-- Case --></label>
+        <name>Case__c</name>
+        <relationshipLabel><!-- PG Attachments --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- File Content Type --></label>
+        <name>ContentType__c</name>
+    </fields>
+    <fields>
+        <label><!-- Excerpt --></label>
+        <name>ExtractedExcerpt__c</name>
+    </fields>
+    <fields>
+        <label><!-- File Name --></label>
+        <name>FileName__c</name>
+    </fields>
+    <fields>
+        <label><!-- GCS Reference --></label>
+        <name>GCSRef__c</name>
+    </fields>
+    <fields>
+        <label><!-- Scan Status --></label>
+        <name>ScanStatus__c</name>
+        <picklistValues>
+            <masterLabel>Clean</masterLabel>
+            <translation><!-- Clean --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Failed</masterLabel>
+            <translation><!-- Failed --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Infected</masterLabel>
+            <translation><!-- Infected --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Pending</masterLabel>
+            <translation><!-- Pending --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Scanning</masterLabel>
+            <translation><!-- Scanning --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Verdict --></label>
+        <name>ScanVerdict__c</name>
+    </fields>
+    <fields>
+        <label><!-- File Size --></label>
+        <name>SizeBytes__c</name>
+    </fields>
+    <fields>
+        <label><!-- Source --></label>
+        <name>Source__c</name>
+        <picklistValues>
+            <masterLabel>Email</masterLabel>
+            <translation><!-- Email --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Investigator Upload</masterLabel>
+            <translation><!-- Investigator Upload --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Reporter Follow-up Addition</masterLabel>
+            <translation><!-- Reporter Follow-up Addition --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Voice</masterLabel>
+            <translation><!-- Voice --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Web Portal</masterLabel>
+            <translation><!-- Web Portal --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- File Uploaded At --></label>
+        <name>UploadedAt__c</name>
+    </fields>
+    <fields>
+        <label><!-- Uploaded By Id --></label>
+        <name>UploadedById__c</name>
+    </fields>
+    <fields>
+        <label><!-- Uploaded By Name --></label>
+        <name>UploadedByName__c</name>
+    </fields>
+    <layouts>
+        <layout>PG Attachment Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

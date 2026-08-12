@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>https://oauth.pstmn.io/v1/callback</callbackUrl>
+    <certificate>MIID4zCCAsugAwIBAgIUQUYHbW+KJPcrOQvIQ+2O+QgQCVowDQYJKoZIhvcNAQEL
+BQAwgYAxCzAJBgNVBAYTAkNBMQ0wCwYDVQQIDARwZWVsMRMwEQYDVQQKDAppVmVk
+aGEgSW5jMRMwEQYDVQQLDApzYWxlc2ZvcmNlMQwwCgYDVQQDDANORVgxKjAoBgkq
+hkiG9w0BCQEWG2RpbnVrYS5kdWxhbmphbmFAaXZlZGhhLmNvbTAeFw0yNjA3Mjgx
+NzMzMzFaFw0yNzA3MjgxNzMzMzFaMIGAMQswCQYDVQQGEwJDQTENMAsGA1UECAwE
+cGVlbDETMBEGA1UECgwKaVZlZGhhIEluYzETMBEGA1UECwwKc2FsZXNmb3JjZTEM
+MAoGA1UEAwwDTkVYMSowKAYJKoZIhvcNAQkBFhtkaW51a2EuZHVsYW5qYW5hQGl2
+ZWRoYS5jb20wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCYXPFR2xgd
+8/IKqI1ABY7pEUbRdsZ6l/N8Plzek8fpMLuJZcayALsaJ2ia3yMtN/mdXr2XYA2Q
+KzTD0dE8Xm24kx28zzAdx/VgY3OGvx/qdMj24TMrE/Ywci1sEc0uvxD4YxfVI6EW
+0XiFZPUE/43iHxxd3QQsu5E0LlcnqKqLWtLruRzMeCOBi2GQ+PKA02g/jfwNqxeY
+5LoSHIY9b+SImWnKCj1sITAfIX8syBYimXjcxhL2mnxBtKhh1IQtRClDEwoRVI1S
+c0h8zpKy2X1p+e53MAGds6/H4Nb8Z1f6wfl8h2kX0WqhwBUkLqcFZVQVG6l35IUx
+xaQMyDfLmuY9AgMBAAGjUzBRMB0GA1UdDgQWBBRO+bXk2QJwFE2j8Z4ebtv0l6ec
+dTAfBgNVHSMEGDAWgBRO+bXk2QJwFE2j8Z4ebtv0l6ecdTAPBgNVHRMBAf8EBTAD
+AQH/MA0GCSqGSIb3DQEBCwUAA4IBAQCQ8/BoqnfWWEDbvq+5IYRo8OA38kpmHQw8
+v15575lUkHo2T4OqipL58sT2Bgz3utei8a4k/+15HbgXqaTUKp/34EdWIU0JO7ez
+Af31j0ubD/ec3cGeZhWtxXOBfksyFPe/XxITeKB4YhpE5464BcjYKAiojXjoNm4O
+7vqafzQuFU3DPJt2tQZPpkRqpeNQ2moyiILB0rzUHeSGg3SiE+2UZzp9GF/g0SWs
+No42qjGqzUSKZZCWFu7BA3UDWTegA3NcRFdImHUFVflTCzU+niFIZzJTWKiL9Mei
+AV1u8ja8IlxAJVWWpPZw2k5kL4+4B9E70I3elPpSMwKMMItc/cG0</certificate>
+    <consumerKey>3MVG9GCMQoQ6rpzQwv5zOuNtAVCCxP7gs9o449xeF3NR_XZLeLPwFBiiYCkojIg3sux4N.JpKEepZxPDzJpuk</consumerKey>
+    <externalClientApplication>SpeakupNexIntegration</externalClientApplication>
+    <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>
+    <isCodeCredFlowEnabled>false</isCodeCredFlowEnabled>
+    <isCodeCredPostOnly>false</isCodeCredPostOnly>
+    <isConsumerSecretOptional>true</isConsumerSecretOptional>
+    <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
+    <isIntrospectAllTokens>false</isIntrospectAllTokens>
+    <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+    <isPkceRequired>false</isPkceRequired>
+    <isRefreshTokenRotationEnabled>true</isRefreshTokenRotationEnabled>
+    <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+    <isSecretRequiredForTokenExchange>true</isSecretRequiredForTokenExchange>
+    <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+    <label>SpeakupNexIntegration_glbloauth</label>
+    <shouldRotateConsumerKey>false</shouldRotateConsumerKey>
+    <shouldRotateConsumerSecret>false</shouldRotateConsumerSecret>
+</ExtlClntAppGlobalOauthSettings>

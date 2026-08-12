@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Task AI Details</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Task AI Details</value>
+    </caseValues>
+    <fields>
+        <label><!-- AISummaryGeneratedAt --></label>
+        <name>AISummaryGeneratedAt__c</name>
+    </fields>
+    <fields>
+        <label><!-- AISummaryId --></label>
+        <name>AISummaryId__c</name>
+    </fields>
+    <fields>
+        <label><!-- AISummaryName --></label>
+        <name>AISummaryName__c</name>
+    </fields>
+    <fields>
+        <label><!-- AISummary --></label>
+        <name>AISummary__c</name>
+    </fields>
+    <fields>
+        <label><!-- Activity Id --></label>
+        <name>Activity__c</name>
+    </fields>
+    <fields>
+        <label><!-- Case --></label>
+        <name>Case__c</name>
+        <relationshipLabel><!-- Task AI Details --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- RecordingRef --></label>
+        <name>RecordingRef__c</name>
+    </fields>
+    <fields>
+        <label><!-- Transcript --></label>
+        <name>Transcript__c</name>
+    </fields>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
