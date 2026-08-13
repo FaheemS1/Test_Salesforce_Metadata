@@ -884,6 +884,7 @@
         <name>ReportType</name>
     </types>
     <types>
+        <members>Auditor</members>
         <members>CEO</members>
         <members>CFO</members>
         <members>ChannelSalesTeam</members>
@@ -894,10 +895,13 @@
         <members>DirectorDirectSales</members>
         <members>EasternSalesTeam</members>
         <members>InstallationRepairServices</members>
+        <members>Investigator</members>
         <members>MarketingTeam</members>
+        <members>Senior_Investigator</members>
         <members>SVPCustomerServiceSupport</members>
         <members>SVPHumanResources</members>
         <members>SVPSalesMarketing</members>
+        <members>System_Admin</members>
         <members>VPInternationalSales</members>
         <members>VPMarketing</members>
         <members>VPNorthAmericanSales</members>
