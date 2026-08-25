@@ -142,6 +142,16 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>External_Reference__c</fullName>
+        <externalId>false</externalId>
+        <label>External Reference</label>
+        <length>100</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
         <fullName>MessagingChannelId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -163,7 +173,7 @@
     <listViews>
         <fullName>All_CommSubscriptionChannelTypes</fullName>
         <filterScope>Everything</filterScope>
-        <label>All Communication Subscription Channel Types (Dev)</label>
+        <label>All Communication Subscription Channel Types </label>
     </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>CommunicationSubscription</customTabListAdditionalFields>
