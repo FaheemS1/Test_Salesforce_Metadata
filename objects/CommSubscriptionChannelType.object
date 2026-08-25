@@ -163,7 +163,7 @@
     <listViews>
         <fullName>All_CommSubscriptionChannelTypes</fullName>
         <filterScope>Everything</filterScope>
-        <label>All Communication Subscription Channel Types</label>
+        <label>All Communication Subscription Channel Types (Dev)</label>
     </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>CommunicationSubscription</customTabListAdditionalFields>
