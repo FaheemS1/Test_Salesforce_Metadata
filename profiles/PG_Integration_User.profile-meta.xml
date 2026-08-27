@@ -152,11 +152,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.PG_ReporterIdentity__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>Case.Path__c</field>
         <readable>true</readable>
     </fieldPermissions>

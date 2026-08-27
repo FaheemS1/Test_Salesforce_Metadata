@@ -666,17 +666,6 @@
         <type>Checkbox</type>
     </fields>
     <fields>
-        <fullName>PG_ReporterIdentity__c</fullName>
-        <description>Gateway-encrypted reporter identity ciphertext. Plaintext is decrypted in the gateway only; Salesforce stores opaque ciphertext.</description>
-        <label>Reporter Identity</label>
-        <length>32768</length>
-        <trackFeedHistory>false</trackFeedHistory>
-        <trackHistory>false</trackHistory>
-        <trackTrending>false</trackTrending>
-        <type>LongTextArea</type>
-        <visibleLines>3</visibleLines>
-    </fields>
-    <fields>
         <fullName>Path__c</fullName>
         <label>Path</label>
         <required>false</required>
