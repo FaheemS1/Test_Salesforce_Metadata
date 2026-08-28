@@ -962,7 +962,8 @@
         </filters>
         <label>All Open Cases</label>
         <sharedTo>
-            <allInternalUsers></allInternalUsers>
+            <allInternalUsers>
+            </allInternalUsers>
         </sharedTo>
     </listViews>
     <listViews>
@@ -1061,7 +1062,8 @@
         </filters>
         <label>My Care Plans</label>
         <sharedTo>
-            <allCustomerPortalUsers></allCustomerPortalUsers>
+            <allCustomerPortalUsers>
+            </allCustomerPortalUsers>
         </sharedTo>
     </listViews>
     <listViews>
@@ -2204,7 +2206,7 @@
         <searchResultsAdditionalFields>CASES.CREATED_DATE</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>ReadWriteTransfer</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
     <webLinks>
         <fullName>HealthCloudGA__Apply_Care_Plan_Templates</fullName>
         <availability>online</availability>
@@ -2216,4 +2218,11 @@
         <page>HealthCloudGA__HcApplyCarePlanTemplate</page>
         <protected>false</protected>
     </webLinks>
+    <label>Case</label>
+    <pluralLabel>Cases</pluralLabel>
+    <nameField>
+        <label>Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
 </CustomObject>
