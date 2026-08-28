@@ -142,16 +142,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>FSL__Internal_SLR_HomeAddress_Geolocation__c</fullName>
-        <deprecated>false</deprecated>
-        <displayLocationInDecimal>true</displayLocationInDecimal>
-        <label>Internal SLR HomeAddress Geolocation</label>
-        <required>false</required>
-        <scale>6</scale>
-        <trackHistory>false</trackHistory>
-        <type>Location</type>
-    </fields>
-    <fields>
         <fullName>OperatingHoursId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -175,23 +165,6 @@
         <fullName>TerritoryType</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <fields>
-        <fullName>TravelModeId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <listViews>
-        <fullName>All_Service_Territory_Members</fullName>
-        <columns>Name</columns>
-        <columns>Role</columns>
-        <columns>ServiceTerritory</columns>
-        <columns>ServiceResource</columns>
-        <columns>TerritoryType</columns>
-        <columns>EffectiveStartDate</columns>
-        <columns>EffectiveEndDate</columns>
-        <filterScope>Everything</filterScope>
-        <label>All Service Territory Members</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ServiceResource</customTabListAdditionalFields>
         <customTabListAdditionalFields>ServiceTerritory</customTabListAdditionalFields>
@@ -219,27 +192,4 @@
         <searchResultsAdditionalFields>Role</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ControlledByParent</sharingModel>
-    <validationRules>
-        <fullName>FSL__Limit_STM_End_Date</fullName>
-        <active>true</active>
-        <errorConditionFormula>AND( NOT(ISBLANK(EffectiveEndDate)),
-                                EffectiveEndDate &gt; ADDMONTHS(NOW(),36) )</errorConditionFormula>
-        <errorMessage>End Date must be within 3 years from today</errorMessage>
-    </validationRules>
-    <validationRules>
-        <fullName>FSL__Secondary_STM</fullName>
-        <active>true</active>
-        <errorConditionFormula>(ISPICKVAL(TerritoryType, &quot;Secondary&quot;) &amp;&amp; 
-    ( ( ( ISCHANGED(Longitude) || ISCHANGED(Latitude) ) &amp;&amp; ( (NOT(ISBLANK(Longitude))) || (NOT(ISBLANK(Latitude))) )) || 
-      (NOT(ISBLANK(FSL__Internal_SLR_HomeAddress_Geolocation__Latitude__s))) || 
-      (NOT(ISBLANK(FSL__Internal_SLR_HomeAddress_Geolocation__Longitude__s))) || 
-      (NOT(ISBLANK( Street ))) || 
-      (NOT(ISBLANK( City ))) ||
-      (NOT(ISBLANK( Country ))) ||
-      (NOT(ISBLANK( State ))) || 
-      (NOT(ISBLANK(  PostalCode  )))
-    )
- )</errorConditionFormula>
-        <errorMessage>Cannot save Service Territory Member of type secondary with Operating Hours or Address</errorMessage>
-    </validationRules>
 </CustomObject>

@@ -100,7 +100,7 @@
     </actionOverrides>
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
-    <externalSharingModel>Read</externalSharingModel>
+    <externalSharingModel>ControlledByParent</externalSharingModel>
     <fields>
         <fullName>AccountId</fullName>
         <trackHistory>false</trackHistory>
@@ -121,23 +121,6 @@
     </fields>
     <fields>
         <fullName>AssetServicedById</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>AssetTypeId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>Availability</fullName>
-    </fields>
-    <fields>
-        <fullName>AverageUptimePerDay</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>BindingInstanceTargetId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
@@ -168,12 +151,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>CurrentQuantityUnitId</fullName>
-        <inlineHelpText>The current unit of measure for the quantity that&apos;s associated with the asset.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -181,10 +158,6 @@
         <fullName>DigitalAssetStatus</fullName>
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
-    </fields>
-    <fields>
-        <fullName>DoesAutomaticallyRenew</fullName>
-        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>ExternalIdentifier</fullName>
@@ -225,14 +198,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>MeanTimeBetweenFailures</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>MeanTimeToRepair</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -248,11 +213,6 @@
     </fields>
     <fields>
         <fullName>Price</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>PricingSource</fullName>
-        <inlineHelpText>Select the pricing source to use when amending or renewing an asset.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -279,19 +239,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>Reliability</fullName>
-    </fields>
-    <fields>
-        <fullName>RenewalTerm</fullName>
-        <inlineHelpText>The default subscription term for renewal quotes. For example, if the Renewal Term Unit is months and you want a 6-month term, set the Renewal Term to 6.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>RenewalTermUnit</fullName>
-        <inlineHelpText>The unit of time for a term.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>RootAssetId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -315,27 +262,7 @@
         <fullName>StockKeepingUnit</fullName>
     </fields>
     <fields>
-        <fullName>SumDowntime</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>SumUnplannedDowntime</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>TotalLifecycleAmount</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>UnitPriceUplift</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>UptimeRecordEnd</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>UptimeRecordStart</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -375,5 +302,5 @@
         <searchResultsAdditionalFields>ACCOUNT.NAME</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>CONTACT.NAME</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Read</sharingModel>
+    <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

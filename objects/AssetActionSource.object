@@ -140,15 +140,6 @@
         <type>MasterDetail</type>
     </fields>
     <fields>
-        <fullName>BillingReference</fullName>
-    </fields>
-    <fields>
-        <fullName>Discount</fullName>
-    </fields>
-    <fields>
-        <fullName>DiscountAmount</fullName>
-    </fields>
-    <fields>
         <fullName>EndDate</fullName>
     </fields>
     <fields>
@@ -161,47 +152,7 @@
         <fullName>ExternalReferenceDataSource</fullName>
     </fields>
     <fields>
-        <fullName>LegalEntityId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>ListPrice</fullName>
-    </fields>
-    <fields>
-        <fullName>NetUnitPrice</fullName>
-    </fields>
-    <fields>
-        <fullName>ObligatedAmount</fullName>
-    </fields>
-    <fields>
-        <fullName>OriginalLineNumber</fullName>
-    </fields>
-    <fields>
-        <fullName>PeriodBoundary</fullName>
-    </fields>
-    <fields>
-        <fullName>PeriodBoundaryDay</fullName>
-    </fields>
-    <fields>
-        <fullName>PeriodBoundaryStartMonth</fullName>
-    </fields>
-    <fields>
-        <fullName>PricebookEntryId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>PricingTermCount</fullName>
-    </fields>
-    <fields>
         <fullName>ProductAmount</fullName>
-    </fields>
-    <fields>
-        <fullName>ProductSellingModelId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>ProrationPolicyId</fullName>
-        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>Quantity</fullName>
@@ -217,20 +168,7 @@
         <fullName>Subtotal</fullName>
     </fields>
     <fields>
-        <fullName>TaxTreatmentId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>TotalLineAmount</fullName>
-    </fields>
-    <fields>
-        <fullName>TotalPrice</fullName>
-    </fields>
-    <fields>
         <fullName>TransactionDate</fullName>
-    </fields>
-    <fields>
-        <fullName>UnitPrice</fullName>
     </fields>
     <listViews>
         <fullName>AssetActionSource</fullName>

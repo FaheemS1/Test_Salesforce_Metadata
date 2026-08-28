@@ -148,18 +148,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
-        <fullName>IsActive</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>IsReadOnly</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
-        <fullName>LastActivationDateTime</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>Locale</fullName>
     </fields>
     <fields>
@@ -171,9 +159,9 @@
         <trackHistory>false</trackHistory>
     </fields>
     <listViews>
-        <fullName>All_AuthorizationFormTexts</fullName>
+        <fullName>All_AuthorizationFormText</fullName>
         <filterScope>Everything</filterScope>
-        <label>All Authorization Form Texts</label>
+        <label>All Authorization Form Text</label>
     </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>AuthorizationForm</customTabListAdditionalFields>

@@ -94,11 +94,6 @@
         <filterScope>Everything</filterScope>
         <label>All Calculated Insights</label>
     </listViews>
-    <listViews>
-        <fullName>My_MktCalculatedInsights</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Calculated Insights</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastRunTime</customTabListAdditionalFields>

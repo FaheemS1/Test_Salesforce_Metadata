@@ -95,36 +95,6 @@
         <filterScope>Everything</filterScope>
         <label>All Data Shares</label>
     </listViews>
-    <listViews>
-        <fullName>InboundDataShares</fullName>
-        <columns>Name</columns>
-        <columns>DataSpace</columns>
-        <columns>ObjectCount</columns>
-        <columns>DataShareStatus</columns>
-        <columns>CreatedDate</columns>
-        <filterScope>Everything</filterScope>
-        <filters>
-            <field>DataShareType</field>
-            <operation>equals</operation>
-            <value>Inbound</value>
-        </filters>
-        <label>Inbound Data Shares</label>
-    </listViews>
-    <listViews>
-        <fullName>OutboundDataShares</fullName>
-        <columns>Name</columns>
-        <columns>DataSpace</columns>
-        <columns>ObjectCount</columns>
-        <columns>DataShareStatus</columns>
-        <columns>CreatedDate</columns>
-        <filterScope>Everything</filterScope>
-        <filters>
-            <field>DataShareType</field>
-            <operation>equals</operation>
-            <value>Outbound</value>
-        </filters>
-        <label>Outbound Data Shares</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataShareStatus</customTabListAdditionalFields>
         <customTabListAdditionalFields>ObjectCount</customTabListAdditionalFields>

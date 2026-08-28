@@ -135,10 +135,6 @@
         <type>MasterDetail</type>
     </fields>
     <fields>
-        <fullName>Code</fullName>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -160,11 +156,6 @@
         <trackHistory>false</trackHistory>
     </fields>
     <listViews>
-        <fullName>All_ProductCategorys</fullName>
-        <filterScope>Everything</filterScope>
-        <label>AllCategories</label>
-    </listViews>
-    <listViews>
         <fullName>All_Product_Categories_List_View</fullName>
         <filterScope>Everything</filterScope>
         <label>All Categories</label>
@@ -178,8 +169,7 @@
     <listViews>
         <fullName>Org_ProductCategory_Hierarchy</fullName>
         <columns>Name</columns>
-        <columns>Description</columns>
-        <columns>SortOrder</columns>
+        <columns>IsNavigational</columns>
         <filterScope>Everything</filterScope>
         <label>Category Hierarchies</label>
     </listViews>

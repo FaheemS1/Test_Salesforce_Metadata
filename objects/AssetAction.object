@@ -165,10 +165,6 @@
         <fullName>QuantityChange</fullName>
     </fields>
     <fields>
-        <fullName>RolledBackAssetActionId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>SubtotalChange</fullName>
     </fields>
     <fields>

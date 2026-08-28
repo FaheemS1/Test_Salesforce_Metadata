@@ -136,11 +136,6 @@
         <filterScope>Everything</filterScope>
         <label>All Identity Resolutions</label>
     </listViews>
-    <listViews>
-        <fullName>My_IdentityResolutions</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Identity Resolutions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Suffix</customTabListAdditionalFields>
         <customTabListAdditionalFields>RootEntityLabel</customTabListAdditionalFields>

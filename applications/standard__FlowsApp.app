@@ -10,6 +10,7 @@
     <tabs>standard-home</tabs>
     <tabs>standard-FlowRecord</tabs>
     <tabs>standard-FlowOrchestration</tabs>
+    <tabs>standard-GlobalFlowResources</tabs>
     <tabs>standard-Monitor</tabs>
     <tabs>standard-EngagementSignal</tabs>
     <tabs>standard-ActionHub</tabs>

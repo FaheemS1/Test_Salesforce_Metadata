@@ -140,12 +140,12 @@
     <listViews>
         <fullName>All_DataQueryWorkspaces</fullName>
         <filterScope>Everything</filterScope>
-        <label>All Query Workspaces</label>
+        <label>Workspaces</label>
     </listViews>
     <listViews>
         <fullName>My_DataQueryWorkspaces</fullName>
         <filterScope>Mine</filterScope>
-        <label>My Query Workspaces</label>
+        <label>Workspaces</label>
     </listViews>
     <sharingModel>Private</sharingModel>
 </CustomObject>

@@ -135,11 +135,6 @@
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>AttendeeType</fullName>
-        <inlineHelpText>Specifies the role of an appointment attendee.</inlineHelpText>
-        <trackHistory>false</trackHistory>
-    </fields>
-    <fields>
         <fullName>Email</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -170,5 +165,5 @@
         <searchResultsAdditionalFields>ServiceAppointment</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Status</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>ReadWrite</sharingModel>
+    <sharingModel>Private</sharingModel>
 </CustomObject>

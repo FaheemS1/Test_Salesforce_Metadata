@@ -148,11 +148,6 @@
         <filterScope>Everything</filterScope>
         <label>All Data Streams</label>
     </listViews>
-    <listViews>
-        <fullName>My_DataStreams</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Data Streams</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataConnectorType</customTabListAdditionalFields>
         <customTabListAdditionalFields>StreamType</customTabListAdditionalFields>

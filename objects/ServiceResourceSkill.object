@@ -151,18 +151,6 @@
         <fullName>SkillLevel</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_Service_Resource_Skill</fullName>
-        <columns>Name</columns>
-        <columns>LastModifiedDate</columns>
-        <columns>LastModifiedBy</columns>
-        <columns>ServiceResource</columns>
-        <columns>SkillMasterLabel</columns>
-        <columns>SkillLevel</columns>
-        <columns>EffectiveStartDate</columns>
-        <filterScope>Mine</filterScope>
-        <label>All Service Resource Skill</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>SkillMasterLabel</customTabListAdditionalFields>
         <customTabListAdditionalFields>SkillLevel</customTabListAdditionalFields>

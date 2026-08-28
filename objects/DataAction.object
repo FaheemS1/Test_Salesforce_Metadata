@@ -94,11 +94,6 @@
         <filterScope>Everything</filterScope>
         <label>All Data Actions</label>
     </listViews>
-    <listViews>
-        <fullName>My_DataActions</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Data Actions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ActionStatus</customTabListAdditionalFields>
         <customTabListAdditionalFields>CreatedBy</customTabListAdditionalFields>

@@ -185,11 +185,6 @@
         <filterScope>Everything</filterScope>
         <label>All Segments</label>
     </listViews>
-    <listViews>
-        <fullName>My_MarketSegments</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Segments</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>PublishType</customTabListAdditionalFields>
         <customTabListAdditionalFields>SegmentStatus</customTabListAdditionalFields>

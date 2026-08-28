@@ -84,12 +84,12 @@
     <listViews>
         <fullName>All_MktMLModels</fullName>
         <filterScope>Everything</filterScope>
-        <label>All ML Models</label>
+        <label>All Models</label>
     </listViews>
     <listViews>
         <fullName>My_MktMLModels</fullName>
         <filterScope>Mine</filterScope>
-        <label>My ML Models</label>
+        <label>My Models</label>
     </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>MlModelApiName</customTabListAdditionalFields>

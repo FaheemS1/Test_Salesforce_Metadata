@@ -240,17 +240,6 @@
         <trackHistory>true</trackHistory>
     </fields>
     <fields>
-        <fullName>CaseId__c</fullName>
-        <deleteConstraint>SetNull</deleteConstraint>
-        <label>Case</label>
-        <referenceTo>Case</referenceTo>
-        <relationshipLabel>Orders</relationshipLabel>
-        <relationshipName>Orders</relationshipName>
-        <required>false</required>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>CompanyAuthorizedById</fullName>
         <trackHistory>true</trackHistory>
         <type>Lookup</type>
@@ -330,16 +319,6 @@
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>QuoteId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>SalesAgreementId</fullName>
-        <trackHistory>false</trackHistory>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>ShipToContactId</fullName>
         <trackHistory>true</trackHistory>
         <type>Lookup</type>
@@ -384,18 +363,7 @@
     </listViews>
     <listViews>
         <fullName>AllOrders</fullName>
-        <columns>ORDERS.ORDER_NUMBER</columns>
-        <columns>SALES.ACCOUNT.NAME</columns>
-        <columns>ORDERS.TOTAL_AMOUNT</columns>
-        <columns>ORDERS.EFFECTIVE_DATE</columns>
-        <columns>ORDERS.STATUS</columns>
-        <columns>CONTRACT.CONTRACT_NUMBER</columns>
         <filterScope>Everything</filterScope>
-        <filters>
-            <field>ORDERS.TYPE</field>
-            <operation>equals</operation>
-            <value>Sample</value>
-        </filters>
         <label>All Orders</label>
     </listViews>
     <searchLayouts>

@@ -61,7 +61,7 @@
         <securityRiskFileType>false</securityRiskFileType>
     </dispositions>
     <dispositions>
-        <behavior>EXECUTE_IN_BROWSER</behavior>
+        <behavior>HYBRID</behavior>
         <fileType>PDF</fileType>
         <securityRiskFileType>false</securityRiskFileType>
     </dispositions>

@@ -25,10 +25,6 @@
         <fullName>Order</fullName>
     </fields>
     <fields>
-        <fullName>ParticipantRoleId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>Pinned</fullName>
     </fields>
     <fields>

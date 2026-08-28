@@ -140,10 +140,6 @@
         <fullName>BillingFrequency</fullName>
     </fields>
     <fields>
-        <fullName>BindingInstanceTargetId</fullName>
-        <type>Lookup</type>
-    </fields>
-    <fields>
         <fullName>Discount</fullName>
     </fields>
     <fields>
@@ -158,10 +154,6 @@
     </fields>
     <fields>
         <fullName>Mrr</fullName>
-    </fields>
-    <fields>
-        <fullName>PriceRevisionPolicyId</fullName>
-        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>Quantity</fullName>

@@ -134,7 +134,7 @@
             <operation>equals</operation>
             <value>SFIS</value>
         </filters>
-        <label>Interaction Studio</label>
+        <label>Marketing Cloud Personalization</label>
     </listViews>
     <listViews>
         <fullName>My_S3_ActivationTargets</fullName>
