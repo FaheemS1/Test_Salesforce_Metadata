@@ -1236,6 +1236,53 @@
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
+    <validationRules>
+        <fullName>HR_Path_Requires_Named_Verified_Reporter</fullName>
+        <active>true</active>
+        <description>HR path requires a Named reporter with Contact On File confirmed. Blocks Fully Anonymous / Anonymous but Reachable and missing ContactOnFile__c (CASE-015).</description>
+        <errorConditionFormula>AND(
+ISPICKVAL(Path__c, "HR"),
+OR(
+NOT(ISPICKVAL(ReporterType__c, "Named")),
+NOT(ContactOnFile__c)
+)
+)</errorConditionFormula>
+        <errorDisplayField>Path__c</errorDisplayField>
+        <errorMessage>HR path requires a Named reporter with Contact On File confirmed.</errorMessage>
+    </validationRules>
+    <validationRules>
+        <fullName>Close_Requires_Rationale</fullName>
+        <active>true</active>
+        <description>Close disposition requires Rationale before save.</description>
+        <errorConditionFormula>AND(
+ISPICKVAL(Disposition__c, "Close"),
+ISBLANK(Rationale__c)
+)</errorConditionFormula>
+        <errorDisplayField>Disposition__c</errorDisplayField>
+        <errorMessage>Rationale is required before closing.</errorMessage>
+    </validationRules>
+    <validationRules>
+        <fullName>Disposition_Requires_COI_Cleared</fullName>
+        <active>true</active>
+        <description>COI must be cleared before recording any disposition.</description>
+        <errorConditionFormula>AND(
+NOT(ISBLANK(TEXT(Disposition__c))),
+NOT(COICleared__c)
+)</errorConditionFormula>
+        <errorDisplayField>Disposition__c</errorDisplayField>
+        <errorMessage>COI must be cleared before recording a disposition.</errorMessage>
+    </validationRules>
+    <validationRules>
+        <fullName>ConfirmedClass_Requires_RiskBand</fullName>
+        <active>true</active>
+        <description>Confirmed Classification requires Risk Band to be set (proxy for risk factor review).</description>
+        <errorConditionFormula>AND(
+ConfirmedClass__c = TRUE,
+ISBLANK(TEXT(RiskBand__c))
+)</errorConditionFormula>
+        <errorDisplayField>ConfirmedClass__c</errorDisplayField>
+        <errorMessage>Risk Band must be set before confirming classification.</errorMessage>
+    </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>

@@ -1357,6 +1357,13 @@
         <name>Translations</name>
     </types>
     <types>
+        <members>Case.HR_Path_Requires_Named_Verified_Reporter</members>
+        <members>Case.Close_Requires_Rationale</members>
+        <members>Case.Disposition_Requires_COI_Cleared</members>
+        <members>Case.ConfirmedClass_Requires_RiskBand</members>
+        <name>ValidationRule</name>
+    </types>
+    <types>
         <members>Case</members>
         <name>Workflow</name>
     </types>
