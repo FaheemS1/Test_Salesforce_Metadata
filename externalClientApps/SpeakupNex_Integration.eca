@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>madhawa.sumanarathna@ivedha.com</contactEmail>
+    <description>External Client App for SpeakupNex Salesforce integration</description>
+    <distributionState>Local</distributionState>
+    <isProtected>false</isProtected>
+    <label>SpeakupNexIntegration</label>
+    <orgScopedExternalApp>00DgK00000SXba9:SpeakupNex_Integration</orgScopedExternalApp>
+</ExternalClientApplication>
