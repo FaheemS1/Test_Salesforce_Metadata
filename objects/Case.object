@@ -551,6 +551,11 @@
                     <label>Hold Pending Information</label>
                 </value>
                 <value>
+                    <fullName>Forward to HR</fullName>
+                    <default>false</default>
+                    <label>Forward to HR</label>
+                </value>
+                <value>
                     <fullName>Close</fullName>
                     <default>false</default>
                     <label>Close</label>
