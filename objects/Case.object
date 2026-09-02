@@ -564,6 +564,15 @@
         </valueSet>
     </fields>
     <fields>
+        <fullName>DispositionAt__c</fullName>
+        <label>Disposition At</label>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
         <fullName>Substantiated__c</fullName>
         <label>Substantiated</label>
         <required>false</required>
