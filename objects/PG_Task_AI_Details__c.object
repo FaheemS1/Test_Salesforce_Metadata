@@ -16,6 +16,9 @@
         <referenceTo>Task</referenceTo>
         <relationshipName>Activity</relationshipName>
         <relationshipLabel>Activity</relationshipLabel>
+        <reparentableMasterDetail>false</reparentableMasterDetail>
+        <writeRequiresMasterRead>false</writeRequiresMasterRead>
+        <deleteConstraint>Cascade</deleteConstraint>
         <required>true</required>
     </fields>
     <fields>
@@ -25,6 +28,9 @@
         <referenceTo>Case</referenceTo>
         <relationshipName>Case</relationshipName>
         <relationshipLabel>Case</relationshipLabel>
+        <reparentableMasterDetail>false</reparentableMasterDetail>
+        <writeRequiresMasterRead>false</writeRequiresMasterRead>
+        <deleteConstraint>Cascade</deleteConstraint>
         <required>true</required>
     </fields>
     <fields>
