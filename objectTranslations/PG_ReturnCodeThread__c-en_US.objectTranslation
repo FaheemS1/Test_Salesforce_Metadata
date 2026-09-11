@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>PG Return Code Thread</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>PG Return Code Threads</value>
+    </caseValues>
+    <fields>
+        <label><!-- AI Drafted --></label>
+        <name>AIDrafted__c</name>
+    </fields>
+    <fields>
+        <label><!-- At --></label>
+        <name>At__c</name>
+    </fields>
+    <fields>
+        <label><!-- Body --></label>
+        <name>Body__c</name>
+    </fields>
+    <fields>
+        <label><!-- Case --></label>
+        <name>Case__c</name>
+        <relationshipLabel><!-- PG Return Code Threads --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Direction --></label>
+        <name>Direction__c</name>
+        <picklistValues>
+            <masterLabel>Inbound</masterLabel>
+            <translation><!-- Inbound --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Outbound</masterLabel>
+            <translation><!-- Outbound --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Return Code --></label>
+        <name>ReturnCode__c</name>
+    </fields>
+    <layouts>
+        <layout>PG Return Code Thread Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
