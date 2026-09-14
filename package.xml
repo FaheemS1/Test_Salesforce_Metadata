@@ -151,6 +151,7 @@
         <members>CartValidationOutput</members>
         <members>Case</members>
         <members>CaseContactRole</members>
+        <members>CaseIntakeValue__c</members>
         <members>CaseMilestone</members>
         <members>CaseRelatedIssue</members>
         <members>ChangeRequest</members>
@@ -284,6 +285,8 @@
         <members>Incident</members>
         <members>IncidentRelatedItem</members>
         <members>Individual</members>
+        <members>IntakeValue__c</members>
+        <members>IntakeValueLabel__c</members>
         <members>InventoryItemReservation</members>
         <members>InventoryReservation</members>
         <members>Invoice</members>
@@ -1357,10 +1360,10 @@
         <name>Translations</name>
     </types>
     <types>
-        <members>Case.HR_Path_Requires_Named_Verified_Reporter</members>
         <members>Case.Close_Requires_Rationale</members>
-        <members>Case.Disposition_Requires_COI_Cleared</members>
         <members>Case.ConfirmedClass_Requires_RiskBand</members>
+        <members>Case.Disposition_Requires_COI_Cleared</members>
+        <members>Case.HR_Path_Requires_Named_Verified_Reporter</members>
         <name>ValidationRule</name>
     </types>
     <types>

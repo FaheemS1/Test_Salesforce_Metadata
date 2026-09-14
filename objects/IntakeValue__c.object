@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IntakeValue__c</fullName>
+    <label>Intake Value</label>
+    <pluralLabel>Intake Values</pluralLabel>
+    <nameField>
+        <label>Intake Value Name</label>
+        <type>Text</type>
+        <length>80</length>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <enableReports>true</enableReports>
+    <enableActivities>true</enableActivities>
+    <searchable>true</searchable>
+    <description>Intake catalog/master data for classifying intake/case records.</description>
+    <fields>
+        <fullName>ExternalId__c</fullName>
+        <label>External Id</label>
+        <type>Text</type>
+        <length>64</length>
+        <required>true</required>
+        <description>Stable product-facing config id</description>
+    </fields>
+    <fields>
+        <fullName>Type__c</fullName>
+        <label>Type</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Category</fullName>
+                    <default>false</default>
+                    <label>Category</label>
+                </value>
+                <value>
+                    <fullName>Program</fullName>
+                    <default>false</default>
+                    <label>Program</label>
+                </value>
+                <value>
+                    <fullName>HRMatter</fullName>
+                    <default>false</default>
+                    <label>HRMatter</label>
+                </value>
+                <value>
+                    <fullName>HRDept</fullName>
+                    <default>false</default>
+                    <label>HRDept</label>
+                </value>
+                <value>
+                    <fullName>Relationship</fullName>
+                    <default>false</default>
+                    <label>Relationship</label>
+                </value>
+                <value>
+                    <fullName>Language</fullName>
+                    <default>false</default>
+                    <label>Language</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+        <description>Intake category type</description>
+    </fields>
+    <fields>
+        <fullName>CompositeKey__c</fullName>
+        <label>Composite Key</label>
+        <type>Text</type>
+        <length>80</length>
+        <required>true</required>
+        <unique>true</unique>
+        <externalId>true</externalId>
+        <description>Uniqueness enforced via CompositeKey__c</description>
+    </fields>
+    <fields>
+        <fullName>GroupName__c</fullName>
+        <label>Group Name</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+        <description>Canonical English group header.</description>
+    </fields>
+    <fields>
+        <fullName>LabelEn__c</fullName>
+        <label>English Label</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+        <description>English label only not used as foreign key.</description>
+    </fields>
+    <fields>
+        <fullName>SortOrder__c</fullName>
+        <label>Sort Order</label>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+        <required>false</required>
+        <defaultValue>0</defaultValue>
+        <description>Sort order in catalog.</description>
+    </fields>
+    <fields>
+        <fullName>Active__c</fullName>
+        <label>Active</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+        <description>Soft-retire flag.</description>
+    </fields>
+    <fields>
+        <fullName>Code__c</fullName>
+        <label>Code</label>
+        <type>Text</type>
+        <length>16</length>
+        <required>false</required>
+        <description>Used for Type = Language, usually equals ExternalId__c.</description>
+    </fields>
+</CustomObject>
