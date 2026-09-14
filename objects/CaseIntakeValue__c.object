@@ -37,39 +37,47 @@
     </fields>
     <fields>
         <fullName>Type__c</fullName>
-        <label>Type</label>
-        <type>Formula</type>
+        <description>Derived intake type for reporting;</description>
+        <externalId>false</externalId>
         <formula>TEXT(IntakeValue__r.Type__c)</formula>
         <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
-        <formulaReturnType>Text</formulaReturnType>
-        <description>Derived intake type for reporting;</description>
+        <label>Type</label>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
     <fields>
         <fullName>ExternalId__c</fullName>
-        <label>External Id</label>
-        <type>Formula</type>
+        <description>Derived intake external id;</description>
+        <externalId>false</externalId>
         <formula>IntakeValue__r.ExternalId__c</formula>
         <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
-        <formulaReturnType>Text</formulaReturnType>
-        <description>Derived intake external id;</description>
+        <label>External Id</label>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
     <fields>
         <fullName>CompositeKey__c</fullName>
-        <label>Composite Key</label>
-        <type>Formula</type>
+        <description>Derived catalog composite key;</description>
+        <externalId>false</externalId>
         <formula>IntakeValue__r.CompositeKey__c</formula>
         <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
-        <formulaReturnType>Text</formulaReturnType>
-        <description>Derived catalog composite key;</description>
+        <label>Composite Key</label>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
     <fields>
         <fullName>LabelEn__c</fullName>
-        <label>English Label</label>
-        <type>Formula</type>
+        <description>Convenience reporting label;</description>
+        <externalId>false</externalId>
         <formula>IntakeValue__r.LabelEn__c</formula>
         <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
-        <formulaReturnType>Text</formulaReturnType>
-        <description>Convenience reporting label;</description>
+        <label>English Label</label>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
     <fields>
         <fullName>Source__c</fullName>
