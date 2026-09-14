@@ -12,78 +12,79 @@
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>Private</sharingModel>
     <enableReports>true</enableReports>
+    <enableActivities>false</enableActivities>
+    <enableSearch>true</enableSearch>
     <description>Junction object linking Cases to intake classification values.</description>
     <fields>
         <fullName>Case__c</fullName>
-        <label>Case</label>
-        <type>Lookup</type>
-        <referenceTo>Case</referenceTo>
-        <required>true</required>
-        <relationshipName>Case_Intake_Values</relationshipName>
-        <relationshipLabel>Case Intake Values</relationshipLabel>
         <deleteConstraint>Cascade</deleteConstraint>
         <description>Junction to Case</description>
+        <label>Case</label>
+        <referenceTo>Case</referenceTo>
+        <relationshipLabel>Case Intake Values</relationshipLabel>
+        <relationshipName>Case_Intake_Values</relationshipName>
+        <required>true</required>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>IntakeValue__c</fullName>
-        <label>Intake Value</label>
-        <type>Lookup</type>
-        <referenceTo>IntakeValue__c</referenceTo>
-        <required>true</required>
-        <relationshipName>Case_Intake_Values</relationshipName>
-        <relationshipLabel>Case Intake Values</relationshipLabel>
         <deleteConstraint>Restrict</deleteConstraint>
         <description>Linked catalog value</description>
+        <label>Intake Value</label>
+        <referenceTo>IntakeValue__c</referenceTo>
+        <relationshipLabel>Case Intake Values</relationshipLabel>
+        <relationshipName>Case_Intake_Value_Links</relationshipName>
+        <required>true</required>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>Type__c</fullName>
-        <description>Derived intake type for reporting;</description>
+        <description>Derived intake type for reporting.</description>
         <externalId>false</externalId>
         <formula>TEXT(IntakeValue__r.Type__c)</formula>
-        <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
         <label>Type</label>
-        <required>false</required>
         <type>Text</type>
         <unique>false</unique>
     </fields>
     <fields>
         <fullName>ExternalId__c</fullName>
-        <description>Derived intake external id;</description>
+        <description>Derived intake external id.</description>
         <externalId>false</externalId>
         <formula>IntakeValue__r.ExternalId__c</formula>
-        <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
         <label>External Id</label>
-        <required>false</required>
         <type>Text</type>
         <unique>false</unique>
     </fields>
     <fields>
         <fullName>CompositeKey__c</fullName>
-        <description>Derived catalog composite key;</description>
+        <description>Derived catalog composite key.</description>
         <externalId>false</externalId>
         <formula>IntakeValue__r.CompositeKey__c</formula>
-        <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
         <label>Composite Key</label>
-        <required>false</required>
         <type>Text</type>
         <unique>false</unique>
     </fields>
     <fields>
         <fullName>LabelEn__c</fullName>
-        <description>Convenience reporting label;</description>
+        <description>Convenience reporting label.</description>
         <externalId>false</externalId>
         <formula>IntakeValue__r.LabelEn__c</formula>
-        <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
         <label>English Label</label>
-        <required>false</required>
         <type>Text</type>
         <unique>false</unique>
     </fields>
     <fields>
         <fullName>Source__c</fullName>
+        <description>Source of linkage.</description>
         <label>Source</label>
+        <required>false</required>
         <type>Picklist</type>
         <valueSet>
+            <restricted>false</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -102,16 +103,13 @@
                     <label>Analyst</label>
                 </value>
             </valueSetDefinition>
-            <restricted>false</restricted>
         </valueSet>
-        <required>false</required>
-        <description>Source of linkage;</description>
     </fields>
     <fields>
         <fullName>IsPrimary__c</fullName>
+        <defaultValue>false</defaultValue>
+        <description>Optional lead-program flag.</description>
         <label>Is Primary</label>
         <type>Checkbox</type>
-        <defaultValue>false</defaultValue>
-        <description>Optional lead-program flag;</description>
     </fields>
 </CustomObject>

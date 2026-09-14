@@ -10,33 +10,40 @@
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>ControlledByParent</sharingModel>
+    <enableReports>true</enableReports>
+    <enableActivities>false</enableActivities>
+    <enableSearch>false</enableSearch>
     <description>Localized child label rows for each intake value (non-English only).</description>
     <fields>
         <fullName>IntakeValue__c</fullName>
+        <description>Parent IntakeValue__c</description>
         <label>Intake Value</label>
-        <type>MasterDetail</type>
         <referenceTo>IntakeValue__c</referenceTo>
-        <relationshipName>Intake_Value_Labels</relationshipName>
         <relationshipLabel>Intake Value Labels</relationshipLabel>
+        <relationshipName>Intake_Value_Labels</relationshipName>
         <relationshipOrder>0</relationshipOrder>
         <reparentableMasterDetail>false</reparentableMasterDetail>
+        <type>MasterDetail</type>
         <writeRequiresMasterRead>false</writeRequiresMasterRead>
-        <description>Parent IntakeValue__c</description>
     </fields>
     <fields>
         <fullName>Locale__c</fullName>
+        <description>Locale code; e.g. fr, pa, ta.</description>
+        <externalId>false</externalId>
         <label>Locale</label>
-        <type>Text</type>
         <length>16</length>
         <required>true</required>
-        <description>Locale code; e.g. 'fr', 'pa', 'ta'.</description>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
     <fields>
         <fullName>Label__c</fullName>
+        <description>Localized label string.</description>
+        <externalId>false</externalId>
         <label>Label</label>
-        <type>Text</type>
         <length>255</length>
         <required>true</required>
-        <description>Localized label string.</description>
+        <type>Text</type>
+        <unique>false</unique>
     </fields>
 </CustomObject>
