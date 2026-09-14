@@ -16,12 +16,11 @@
         <label>Intake Value</label>
         <type>MasterDetail</type>
         <referenceTo>IntakeValue__c</referenceTo>
-        <required>true</required>
-        <relationshipName>IntakeValue</relationshipName>
-        <relationshipLabel>Intake Value</relationshipLabel>
+        <relationshipName>Intake_Value_Labels</relationshipName>
+        <relationshipLabel>Intake Value Labels</relationshipLabel>
+        <relationshipOrder>0</relationshipOrder>
         <reparentableMasterDetail>false</reparentableMasterDetail>
-        <writeRequiresMasterRead>true</writeRequiresMasterRead>
-        <deleteConstraint>Cascade</deleteConstraint>
+        <writeRequiresMasterRead>false</writeRequiresMasterRead>
         <description>Parent IntakeValue__c</description>
     </fields>
     <fields>

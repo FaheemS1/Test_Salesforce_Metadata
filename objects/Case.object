@@ -788,6 +788,20 @@
         </valueSet>
     </fields>
     <fields>
+        <fullName>IntakeLanguageValue__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <description>Lookup to IntakeValue__c catalog row where Type = Language. Replaces free-text/picklist IntakeLanguage__c for structured intake language.</description>
+        <label>Intake Language Value</label>
+        <referenceTo>IntakeValue__c</referenceTo>
+        <relationshipLabel>Cases (Intake Language)</relationshipLabel>
+        <relationshipName>Cases_IntakeLanguage</relationshipName>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>Relationship__c</fullName>
         <description>Reporter's relation to the matter.</description>
         <externalId>false</externalId>
@@ -799,6 +813,20 @@
         <trackTrending>false</trackTrending>
         <type>Text</type>
         <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>RelationshipValue__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <description>Lookup to IntakeValue__c catalog row where Type = Relationship. Replaces free-text Relationship__c for structured reporter relationship.</description>
+        <label>Relationship Value</label>
+        <referenceTo>IntakeValue__c</referenceTo>
+        <relationshipLabel>Cases (Relationship)</relationshipLabel>
+        <relationshipName>Cases_Relationship</relationshipName>
+        <required>false</required>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>RiskScore__c</fullName>

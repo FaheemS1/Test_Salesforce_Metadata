@@ -12,7 +12,7 @@
     <sharingModel>Private</sharingModel>
     <enableReports>true</enableReports>
     <enableActivities>true</enableActivities>
-    <searchable>true</searchable>
+    <enableSearch>true</enableSearch>
     <description>Intake catalog/master data for classifying intake/case records.</description>
     <fields>
         <fullName>ExternalId__c</fullName>

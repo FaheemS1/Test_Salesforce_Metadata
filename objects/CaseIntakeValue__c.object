@@ -19,9 +19,9 @@
         <type>Lookup</type>
         <referenceTo>Case</referenceTo>
         <required>true</required>
-        <relationshipName>Case</relationshipName>
-        <relationshipLabel>Case</relationshipLabel>
-        <deleteConstraint>Nullify</deleteConstraint>
+        <relationshipName>Case_Intake_Values</relationshipName>
+        <relationshipLabel>Case Intake Values</relationshipLabel>
+        <deleteConstraint>Cascade</deleteConstraint>
         <description>Junction to Case</description>
     </fields>
     <fields>
@@ -30,16 +30,16 @@
         <type>Lookup</type>
         <referenceTo>IntakeValue__c</referenceTo>
         <required>true</required>
-        <relationshipName>IntakeValue</relationshipName>
-        <relationshipLabel>Intake Value</relationshipLabel>
-        <deleteConstraint>Nullify</deleteConstraint>
+        <relationshipName>Case_Intake_Values</relationshipName>
+        <relationshipLabel>Case Intake Values</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
         <description>Linked catalog value</description>
     </fields>
     <fields>
         <fullName>Type__c</fullName>
         <label>Type</label>
         <type>Formula</type>
-        <formula>TEX T(IntakeValue__r.Type__c)</formula>
+        <formula>TEXT(IntakeValue__r.Type__c)</formula>
         <formulaTreatBlanksAs>BlankAsNull</formulaTreatBlanksAs>
         <formulaReturnType>Text</formulaReturnType>
         <description>Derived intake type for reporting;</description>
