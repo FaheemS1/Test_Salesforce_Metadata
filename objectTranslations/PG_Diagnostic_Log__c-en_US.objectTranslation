@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Diagnostic Log</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Diagnostic Logs</value>
+    </caseValues>
+    <fields>
+        <label><!-- Is Resolved --></label>
+        <name>IsResolved__c</name>
+    </fields>
+    <fields>
+        <label><!-- Log Level --></label>
+        <name>LogLevel__c</name>
+    </fields>
+    <fields>
+        <label><!-- Log Source --></label>
+        <name>LogSource__c</name>
+    </fields>
+    <fields>
+        <label><!-- Logged At --></label>
+        <name>LoggedAt__c</name>
+    </fields>
+    <fields>
+        <label><!-- Message --></label>
+        <name>Message__c</name>
+    </fields>
+    <fields>
+        <label><!-- Retry Count --></label>
+        <name>RetryCount__c</name>
+    </fields>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

@@ -1,0 +1,9 @@
+<apex:page showHeader="false" sidebar="false" standardStylesheets="false">
+  <script type="text/javascript">
+    // Top-level navigation — leaves Lightning. Not an iframe.
+    window.top.location.href = 'https://forcenex.dit2.ivedha.dev/';
+  </script>
+  <div style="font-family: sans-serif; padding: 2rem;">
+    Opening ForceNEX…
+  </div>
+</apex:page>

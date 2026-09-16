@@ -8,7 +8,7 @@
         <developerName>dinuka_dulanjana</developerName>
         <isActive>true</isActive>
         <localPart>dinuka.dulanjana</localPart>
-        <runAsUser>epic.eb23e7b9bbba@orgfarm.salesforce.com</runAsUser>
+        <runAsUser>epic.862786ae8aa1@orgfarm.salesforce.com</runAsUser>
     </emailServicesAddresses>
     <functionInactiveAction>Bounce</functionInactiveAction>
     <functionName>EmailToCase</functionName>

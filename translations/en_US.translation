@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Translations xmlns="http://soap.sforce.com/2006/04/metadata">
     <customApplications>
+        <label><!-- ForceNEX --></label>
+        <name>ForceNEX</name>
+    </customApplications>
+    <customApplications>
         <label><!-- Developer Edition --></label>
         <name>devedapp__Developer_Edition</name>
     </customApplications>
+    <customTabs>
+        <label><!-- ForceNEX --></label>
+        <name>ForceNEX</name>
+    </customTabs>
     <customTabs>
         <label><!-- Get Started with Agentforce --></label>
         <name>devedapp__Get_Started_Agentforce</name>

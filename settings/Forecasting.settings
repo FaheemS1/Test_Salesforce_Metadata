@@ -231,23 +231,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -292,11 +292,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -444,23 +444,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -505,11 +505,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -661,23 +661,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -723,11 +723,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -875,23 +875,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -936,11 +936,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -1092,23 +1092,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -1154,11 +1154,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -1306,23 +1306,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -1367,11 +1367,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -1523,23 +1523,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -1585,11 +1585,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -1737,23 +1737,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -1798,11 +1798,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -1954,23 +1954,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -2016,11 +2016,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -2168,23 +2168,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -2229,11 +2229,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -2385,23 +2385,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -2447,11 +2447,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>
@@ -2599,23 +2599,23 @@
             <label>Last Modified Date</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esx</field>
+            <field>00Ng500000HU0BB</field>
             <label>Current Generator(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esy</field>
+            <field>00Ng500000HU0BC</field>
             <label>Delivery/Installation Status</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5esz</field>
+            <field>00Ng500000HU0BD</field>
             <label>Main Competitor(s)</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et0</field>
+            <field>00Ng500000HU0BE</field>
             <label>Order Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BF</field>
             <label>Tracking Number</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
@@ -2660,11 +2660,11 @@
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
-            <field>00NdL00002I5esx</field>
-            <field>00NdL00002I5esy</field>
-            <field>00NdL00002I5esz</field>
-            <field>00NdL00002I5et0</field>
-            <field>00NdL00002I5et1</field>
+            <field>00Ng500000HU0BB</field>
+            <field>00Ng500000HU0BC</field>
+            <field>00Ng500000HU0BD</field>
+            <field>00Ng500000HU0BE</field>
+            <field>00Ng500000HU0BF</field>
             <field>OPPORTUNITY.LAST_STAGE_CHANGE</field>
             <field>OPPORTUNITY.PUSH_COUNT</field>
         </opportunityListFieldsUnselectedSettings>

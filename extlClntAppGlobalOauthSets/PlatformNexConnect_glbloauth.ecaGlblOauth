@@ -7,8 +7,13 @@ https://login.salesforce.com/services/authcallback/
 https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback
-cursor://anysphere.cursor-mcp/oauth/callback</callbackUrl>
-    <consumerKey>3MVG9GCMQoQ6rpzS_m.2aLWcGk1Wsmhne3j1pZSE4_.PRz6Mt3jPycbv_4eWjAZtKXw7JBrI0TvT14DRLgp6h</consumerKey>
+cursor://anysphere.cursor-mcp/oauth/callback
+https://forcenex.dit2.ivedha.dev/auth/salesforce/callback
+https://forcenex.dit1.ivedha.dev/auth/salesforce/callback
+https://forcenex.qa.ivedha.dev/auth/salesforce/callback
+https://forcenex.uat.ivedha.dev/auth/salesforce/callback
+https://forcenex.prod.ivedha.dev/auth/salesforce/callback</callbackUrl>
+    <consumerKey>3MVG97L7PWbPq6UzAth11LN5s1pkL1s3KDmTvVfiTpAbAzvVRAofZlkenygPOUwrZvl4oQlfOtZG4MMQ69Osd</consumerKey>
     <externalClientApplication>PlatformNexConnect</externalClientApplication>
     <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>
     <isCodeCredFlowEnabled>false</isCodeCredFlowEnabled>

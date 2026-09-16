@@ -109,11 +109,11 @@
         <type>CustomApplication</type>
     </appMenuItems>
     <appMenuItems>
-        <name>standard__LightningScheduler</name>
+        <name>standard__FlowsApp</name>
         <type>CustomApplication</type>
     </appMenuItems>
     <appMenuItems>
-        <name>standard__FlowsApp</name>
+        <name>standard__LightningScheduler</name>
         <type>CustomApplication</type>
     </appMenuItems>
     <appMenuItems>
@@ -125,7 +125,15 @@
         <type>CustomApplication</type>
     </appMenuItems>
     <appMenuItems>
+        <name>MCPServerCon</name>
+        <type>ExternalClientApplication</type>
+    </appMenuItems>
+    <appMenuItems>
         <name>PlatformNexConnect</name>
         <type>ExternalClientApplication</type>
+    </appMenuItems>
+    <appMenuItems>
+        <name>ForceNEX</name>
+        <type>CustomApplication</type>
     </appMenuItems>
 </AppMenu>
