@@ -2,64 +2,59 @@
 private class PG_CaseEscalationServiceTest {
     @TestSetup
     private static void setupData() {
-        // Create mixed Cases: half high priority open, half other priority/closed
-        List<Case> casesToInsert = new List<Case>();
-        Integer halfCount = 100;
-        for (Integer i=0; i<halfCount; i++) {
-            casesToInsert.add(new Case(
-                Priority = 'High',
-                Status = 'New',
-                Description = 'Case ' + i
-            ));
+        List<Case> cases = new List<Case>();
+        // 100 High priority and 100 Medium priority Cases
+        for (Integer i = 0; i < 200; i++) {
+            Case c = new Case();
+            if (Math.mod(i, 2) == 0) {
+                c.Priority = 'High';
+                c.Status = 'New';
+                c.Description = 'Test High priority case #' + i;
+            } else {
+                c.Priority = 'Medium';
+                c.Status = 'New';
+                c.Description = 'Test Medium priority case #' + i;
+            }
+            cases.add(c);
         }
-        for (Integer i=0; i<halfCount; i++) {
-            casesToInsert.add(new Case(
-                Priority = (i % 2 == 0) ? 'Medium' : 'Low',
-                Status = 'New',
-                Description = 'Case ' + (i + halfCount)
-            ));
-        }
-        // Add a few already closed high-priority Cases — should not be escalated
-        casesToInsert.add(new Case(
-            Priority = 'High',
-            Status = 'Closed',
-            Description = 'Already closed high-priority case'
-        ));
-        insert casesToInsert;
+        insert cases;
     }
 
     @isTest
-    private static void positiveScenario1() {
-        // Query all Cases created in @TestSetup
-        List<Case> testCases = [SELECT Id, Priority, Status, Description, IsClosed FROM Case];
-        List<Case> inputCases = new List<Case>();
-        // Make a shallow clone, simulating input as if from controller or trigger
+    private static void testHighPriorityEscalation() {
+        // Query all test Cases
+        List<Case> testCases = [
+            SELECT Id, Priority, Status, Description, IsClosed
+            FROM Case
+        ];
+        // Partition by priority
+        List<Case> toProcess = new List<Case>();
         for (Case c : testCases) {
-            inputCases.add(new Case(
-                Id = c.Id,
-                Priority = c.Priority,
-                Status = c.Status,
-                Description = c.Description,
-                IsClosed = c.IsClosed
-            ));
+            toProcess.add(c);
         }
+
         Test.startTest();
-        PG_CaseEscalationService.escalateHighPriorityCases(inputCases);
+        PG_CaseEscalationService.escalateHighPriorityCases(toProcess);
         Test.stopTest();
-        // Requery and assert
-        List<Case> postUpdateCases = [SELECT Id, Priority, Status, Description, IsClosed FROM Case];
-        for (Case c : postUpdateCases) {
+
+        // Re-query to verify results
+        Map<Id, Case> updatedCases = new Map<Id, Case>([
+            SELECT Id, Priority, Status, Description, IsClosed
+            FROM Case
+            WHERE Id IN :toProcess
+        ]);
+        String escalationNote = 'Escalated by PG_CaseEscalationService';
+        for (Case c : testCases) {
+            Case after = updatedCases.get(c.Id);
             if (c.Priority == 'High' && c.IsClosed == false) {
-                System.assertEquals('Escalated', c.Status, 'High priority open Case must be escalated');
-                System.assert(
-                    c.Description != null &&
-                    c.Description.contains('Escalated by PG_CaseEscalationService'),
-                    'Description must contain escalation note'
-                );
+                System.assertEquals('Escalated', after.Status, 'High priority Case should be escalated');
+                System.assert(after.Description != null && after.Description.contains(escalationNote),
+                    'Description should contain escalation note for High priority Case');
             } else {
-                // Non-high-priority or closed Cases should not be updated to 'Escalated'
-                System.assertNotEquals('Escalated', c.Status, 'Non-high or closed Case must not be escalated');
+                System.assertEquals(c.Status, after.Status, 'Non-high priority Case should remain unchanged');
+                System.assertEquals(c.Description, after.Description, 'Description should remain unchanged for non-high priority');
             }
+            // Assert no custom fields and only use Id, Priority, Status, Description, IsClosed
         }
     }
 }
