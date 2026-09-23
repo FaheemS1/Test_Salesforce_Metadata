@@ -1,34 +1,46 @@
 public with sharing class PG_CaseEscalationService {
+    /**
+     * Processes Cases in bulk: For each open Case (IsClosed = false) with Priority 'High',
+     * sets Status to 'Escalated' and appends escalation note to Description.
+     * Only uses Id, Priority, Status, Description, IsClosed fields.
+     * Performs a single bulk update using CRUD/FLS enforcement: SOQL WITH USER_MODE, DML AccessLevel.USER_MODE.
+     */
     public static void escalateHighPriorityCases(List<Case> cases) {
         if (cases == null || cases.isEmpty()) {
             return;
         }
-        // Collect Case IDs to re-query for fields with FLS enforcement
-        Set<Id> caseIds = new Set<Id>();
+        // Filter input for high-priority, open Cases with valid Id
+        Set<Id> candidateCaseIds = new Set<Id>();
         for (Case c : cases) {
-            if (c != null && c.Id != null) {
-                caseIds.add(c.Id);
+            if (c != null
+                    && c.Priority == 'High'
+                    && c.IsClosed == false
+                    && c.Id != null) {
+                candidateCaseIds.add(c.Id);
             }
         }
-        if (caseIds.isEmpty()) {
+        if (candidateCaseIds.isEmpty()) {
             return;
         }
-        // Re-query Cases with required fields and FLS/CRUD enforced
-        List<Case> queriedCases = [SELECT Id, Priority, PG_EscalationFlag__c, PG_SLADeadline__c FROM Case WHERE Id IN :caseIds WITH USER_MODE];
-        List<Case> casesToUpdate = new List<Case>();
-        for (Case c : queriedCases) {
-            if (c.Priority == 'High') {
-                c.PG_EscalationFlag__c = true;
-                c.PG_SLADeadline__c = System.now().addHours(4);
-                casesToUpdate.add(c);
+        // Query matching Cases enforcing FLS/CRUD
+        List<Case> casesToUpdate = [SELECT Id, Status, Description FROM Case WHERE Id IN :candidateCaseIds WITH USER_MODE];
+        for (Case c : casesToUpdate) {
+            // Set Status and append escalation note to Description
+            c.Status = 'Escalated';
+            if (String.isBlank(c.Description)) {
+                c.Description = 'Escalated by PG_CaseEscalationService';
+            } else {
+                c.Description += '\nEscalated by PG_CaseEscalationService';
             }
         }
+        // Bulk DML with AccessLevel.USER_MODE
         if (!casesToUpdate.isEmpty()) {
-            // Enforce FLS on update
-            SObjectAccessDecision accessDecision = Security.stripInaccessible(AccessType.UPDATABLE, casesToUpdate);
-            List<Case> updatableCases = (List<Case>)accessDecision.getRecords();
-            if (!updatableCases.isEmpty()) {
-                Database.update(updatableCases, AccessLevel.USER_MODE);
+            try {
+                Database.update(casesToUpdate, Database.AccessLevel.USER_MODE);
+            } catch (Exception ex) {
+                // GAP: exception handling — implementation was not supplied; error will propagate
+                // Exception is not swallowed as per requirements
+                throw ex;
             }
         }
     }

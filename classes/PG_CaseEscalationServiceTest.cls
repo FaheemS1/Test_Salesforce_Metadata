@@ -2,69 +2,64 @@
 private class PG_CaseEscalationServiceTest {
     @TestSetup
     private static void setupData() {
-        List<Case> testCases = new List<Case>();
-        // 100 High priority, 100 Medium priority
-        for (Integer i = 1; i <= 200; i++) {
-            Case c = new Case();
-            if (i <= 100) {
-                c.Priority = 'High';
-                c.PG_EscalationFlag__c = false;
+        // Create mixed Cases: half high priority open, half other priority/closed
+        List<Case> casesToInsert = new List<Case>();
+        Integer halfCount = 100;
+        for (Integer i=0; i<halfCount; i++) {
+            casesToInsert.add(new Case(
+                Priority = 'High',
+                Status = 'New',
+                Description = 'Case ' + i
+            ));
+        }
+        for (Integer i=0; i<halfCount; i++) {
+            casesToInsert.add(new Case(
+                Priority = (i % 2 == 0) ? 'Medium' : 'Low',
+                Status = 'New',
+                Description = 'Case ' + (i + halfCount)
+            ));
+        }
+        // Add a few already closed high-priority Cases — should not be escalated
+        casesToInsert.add(new Case(
+            Priority = 'High',
+            Status = 'Closed',
+            Description = 'Already closed high-priority case'
+        ));
+        insert casesToInsert;
+    }
+
+    @isTest
+    private static void positiveScenario1() {
+        // Query all Cases created in @TestSetup
+        List<Case> testCases = [SELECT Id, Priority, Status, Description, IsClosed FROM Case];
+        List<Case> inputCases = new List<Case>();
+        // Make a shallow clone, simulating input as if from controller or trigger
+        for (Case c : testCases) {
+            inputCases.add(new Case(
+                Id = c.Id,
+                Priority = c.Priority,
+                Status = c.Status,
+                Description = c.Description,
+                IsClosed = c.IsClosed
+            ));
+        }
+        Test.startTest();
+        PG_CaseEscalationService.escalateHighPriorityCases(inputCases);
+        Test.stopTest();
+        // Requery and assert
+        List<Case> postUpdateCases = [SELECT Id, Priority, Status, Description, IsClosed FROM Case];
+        for (Case c : postUpdateCases) {
+            if (c.Priority == 'High' && c.IsClosed == false) {
+                System.assertEquals('Escalated', c.Status, 'High priority open Case must be escalated');
+                System.assert(
+                    c.Description != null &&
+                    c.Description.contains('Escalated by PG_CaseEscalationService'),
+                    'Description must contain escalation note'
+                );
             } else {
-                c.Priority = 'Medium';
-                c.PG_EscalationFlag__c = false;
-            }
-            c.Subject = 'Test Case ' + i;
-            testCases.add(c);
-        }
-        insert testCases;
-    }
-
-    @isTest
-    private static void testHighPriorityCaseEscalation() {
-        List<Case> highCases = [SELECT Id, Priority, PG_EscalationFlag__c, PG_SLADeadline__c FROM Case WHERE Priority = 'High'];
-        Test.startTest();
-        PG_CaseEscalationService.escalateHighPriorityCases(highCases);
-        Test.stopTest();
-        List<Case> updatedCases = [SELECT PG_EscalationFlag__c, PG_SLADeadline__c FROM Case WHERE Priority = 'High'];
-        for (Case c : updatedCases) {
-            System.assertEquals(true, c.PG_EscalationFlag__c, 'PG_EscalationFlag__c should be true for High priority Case');
-            System.assertNotEquals(null, c.PG_SLADeadline__c, 'PG_SLADeadline__c should not be null for High priority Case');
-        }
-    }
-
-    @isTest
-    private static void testMediumPriorityCaseNotEscalated() {
-        List<Case> mediumCases = [SELECT Id, Priority, PG_EscalationFlag__c, PG_SLADeadline__c FROM Case WHERE Priority = 'Medium'];
-        Test.startTest();
-        PG_CaseEscalationService.escalateHighPriorityCases(mediumCases);
-        Test.stopTest();
-        List<Case> checkedCases = [SELECT PG_EscalationFlag__c, PG_SLADeadline__c FROM Case WHERE Priority = 'Medium'];
-        for (Case c : checkedCases) {
-            System.assertEquals(false, c.PG_EscalationFlag__c, 'PG_EscalationFlag__c should remain false for Medium priority Case');
-        }
-    }
-
-    @isTest
-    private static void testBulkEscalation() {
-        List<Case> allCases = [SELECT Id, Priority, PG_EscalationFlag__c, PG_SLADeadline__c FROM Case];
-        Test.startTest();
-        PG_CaseEscalationService.escalateHighPriorityCases(allCases);
-        Test.stopTest();
-        Integer highCount = 0;
-        Integer mediumCount = 0;
-        List<Case> updatedCases = [SELECT Priority, PG_EscalationFlag__c, PG_SLADeadline__c FROM Case];
-        for (Case c : updatedCases) {
-            if (c.Priority == 'High') {
-                highCount++;
-                System.assertEquals(true, c.PG_EscalationFlag__c, 'PG_EscalationFlag__c should be true in bulk for High priority');
-                System.assertNotEquals(null, c.PG_SLADeadline__c, 'PG_SLADeadline__c should not be null in bulk for High priority');
-            }
-            if (c.Priority == 'Medium') {
-                mediumCount++;
-                System.assertEquals(false, c.PG_EscalationFlag__c, 'PG_EscalationFlag__c should remain false in bulk for Medium priority');
+                // Non-high-priority or closed Cases should not be updated to 'Escalated'
+                System.assertNotEquals('Escalated', c.Status, 'Non-high or closed Case must not be escalated');
             }
         }
-        System.assertEquals(100, highCount, 'Should have 100 High priority cases');
-        System.assertEquals(100, mediumCount, 'Should have 100 Medium priority cases');
     }
 }
