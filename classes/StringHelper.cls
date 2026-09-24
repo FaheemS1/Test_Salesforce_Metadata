@@ -3,19 +3,17 @@ public with sharing class StringHelper {
         if (String.isBlank(input)) {
             return '';
         }
-        List<String> words = input.split(' ', false);
-        List<String> processedWords = new List<String>();
+        List<String> words = input.split(' ');
+        List<String> capitalizedWords = new List<String>();
         for (String word : words) {
-            if (word.length() == 0) {
-                processedWords.add('');
-            } else if (word.length() == 1) {
-                processedWords.add(word.substring(0, 1).toUpperCase());
-            } else {
-                String firstChar = word.substring(0, 1).toUpperCase();
-                String restChars = word.substring(1).toLowerCase();
-                processedWords.add(firstChar + restChars);
+            if (String.isBlank(word)) {
+                capitalizedWords.add('');
+                continue;
             }
+            String firstChar = word.substring(0, 1).toUpperCase();
+            String remainder = word.length() > 1 ? word.substring(1).toLowerCase() : '';
+            capitalizedWords.add(firstChar + remainder);
         }
-        return String.join(processedWords, ' ');
+        return String.join(capitalizedWords, ' ');
     }
 }
