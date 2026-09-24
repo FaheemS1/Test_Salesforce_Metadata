@@ -1,23 +1,19 @@
 public with sharing class StringHelper {
-    /**
-     * Returns an empty string if input is null or blank,
-     * otherwise returns the input with the first letter of each word capitalized.
-     *
-     * @param input The input string
-     * @return Capitalized string or an empty string if input is null/blank
-     */
     public static String capitalizeWords(String input) {
         if (String.isBlank(input)) {
             return '';
         }
-        List<String> words = input.trim().split('\\s+');
-        for (Integer i = 0; i < words.size(); i++) {
-            String word = words[i];
-            if (!String.isBlank(word)) {
-                words[i] = word.substring(0, 1).toUpperCase() +
-                    (word.length() > 1 ? word.substring(1).toLowerCase() : '');
+        List<String> words = input.split(' ');
+        List<String> result = new List<String>();
+        for (String word : words) {
+            if (word.length() == 0) {
+                result.add('');
+            } else if (word.length() == 1) {
+                result.add(word.substring(0,1).toUpperCase());
+            } else {
+                result.add(word.substring(0,1).toUpperCase() + word.substring(1).toLowerCase());
             }
         }
-        return String.join(words, ' ');
+        return String.join(result, ' ');
     }
 }
