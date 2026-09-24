@@ -1,46 +1,52 @@
 @isTest
 private class StringHelperTest {
-
     @isTest
     private static void testCapitalizeWords_nullInput() {
-        String result = StringHelper.capitalizeWords(null);
-        System.assertEquals('', result, 'Null input should return an empty string');
+        String input = null;
+        String expected = '';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Null input should return empty string');
     }
-
     @isTest
     private static void testCapitalizeWords_emptyString() {
-        String result = StringHelper.capitalizeWords('');
-        System.assertEquals('', result, 'Empty string should return an empty string');
+        String input = '';
+        String expected = '';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Empty string should return empty string');
     }
-
     @isTest
     private static void testCapitalizeWords_blankWhitespace() {
-        String result = StringHelper.capitalizeWords('    ');
-        // Four spaces is blank, should be treated as blank and return empty string
-        System.assertEquals('', result, 'Whitespace-only string should return an empty string');
+        String input = '   ';
+        String expected = '   ';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Whitespace-only input should return same string of spaces');
     }
-
     @isTest
     private static void testCapitalizeWords_singleWord() {
-        String result = StringHelper.capitalizeWords('salesforce');
-        System.assertEquals('Salesforce', result, 'Single word should be capitalized correctly');
+        String input = 'example';
+        String expected = 'Example';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Single word should capitalize first letter, lowercase rest');
     }
-
     @isTest
     private static void testCapitalizeWords_singleLetter() {
-        String result = StringHelper.capitalizeWords('a');
-        System.assertEquals('A', result, 'Single letter should be uppercased');
+        String input = 'x';
+        String expected = 'X';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Single letter should be uppercased');
     }
-
     @isTest
     private static void testCapitalizeWords_normalSentence() {
-        String result = StringHelper.capitalizeWords('the quick brown fox');
-        System.assertEquals('The Quick Brown Fox', result, 'Normal sentence not capitalized as expected');
+        String input = 'this is a test';
+        String expected = 'This Is A Test';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Each word in multi-word input should be capitalized');
     }
-
     @isTest
     private static void testCapitalizeWords_mixedCase() {
-        String result = StringHelper.capitalizeWords('saLESfoRce aPex ClAsS');
-        System.assertEquals('Salesforce Apex Class', result, 'Mixed case sentence not properly capitalized');
+        String input = 'sOMETIMES tHe cAse IS oDd';
+        String expected = 'Sometimes The Case Is Odd';
+        String actual = StringHelper.capitalizeWords(input);
+        System.assertEquals(expected, actual, 'Each word should be capitalized with rest lowercased');
     }
 }
