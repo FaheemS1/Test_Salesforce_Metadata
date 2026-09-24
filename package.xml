@@ -3,12 +3,22 @@
     <types>
         <members>CasePriorityService</members>
         <members>CasePriorityServiceTest</members>
+        <members>CaseUtility</members>
+        <members>CaseUtilityTest</members>
+        <members>ContactManager</members>
+        <members>ContactManagerTest</members>
         <members>devedapp__DeveloperEditionUtils</members>
         <members>devedapp__DeveloperEditionUtilsTest</members>
         <members>devedapp__PostInstallScript</members>
         <members>devedapp__PostInstallScriptTest</members>
         <members>GreetingUtil</members>
         <members>GreetingUtilTest</members>
+        <members>InvoiceGenerator</members>
+        <members>InvoiceGeneratorTest</members>
+        <members>LeadProcessor</members>
+        <members>LeadProcessorTest</members>
+        <members>OpportunityCalculator</members>
+        <members>OpportunityCalculatorTest</members>
         <members>PG_CaseEscalationService</members>
         <members>PG_CaseEscalationServiceTest</members>
         <members>StringHelper</members>
