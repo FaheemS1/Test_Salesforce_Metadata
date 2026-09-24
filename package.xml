@@ -11,6 +11,8 @@
         <members>GreetingUtilTest</members>
         <members>PG_CaseEscalationService</members>
         <members>PG_CaseEscalationServiceTest</members>
+        <members>StringHelper</members>
+        <members>StringHelperTest</members>
         <name>ApexClass</name>
     </types>
     <types>
