@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Regulatory_Deadline</fullName>
+    <active>true</active>
+    <errorConditionFormula>PG_RegulatoryCase__c = true &amp;&amp; ISBLANK(PG_RegulatoryDeadline__c)</errorConditionFormula>
+    <errorMessage>A regulatory deadline is required for a regulatory case.</errorMessage>
+    <errorDisplayField>PG_RegulatoryDeadline__c</errorDisplayField>
+    <description>Regulatory cases must have a regulatory deadline.</description>
+</ValidationRule>
