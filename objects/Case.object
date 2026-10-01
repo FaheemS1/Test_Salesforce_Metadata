@@ -669,7 +669,7 @@
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
     <validationRules>
-        <fullName>Case_Require_Review_Due_Date_ValidationRule</fullName>
+        <fullName>Require_Review_Due_Date_VR</fullName>
         <active>true</active>
         <description>Formal reviews must have a review due date.</description>
         <errorConditionFormula>PG_FormalReview__c = true &amp;&amp; ISBLANK(PG_ReviewDueDate__c)</errorConditionFormula>
@@ -677,7 +677,7 @@
         <errorDisplayField>PG_ReviewDueDate__c</errorDisplayField>
     </validationRules>
     <validationRules>
-        <fullName>Case_Require_Exposure_NonNegative_ValidationRule</fullName>
+        <fullName>Require_Exposure_NonNegative_VR</fullName>
         <active>true</active>
         <description>Exposure amount must be zero or greater when provided.</description>
         <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
