@@ -688,17 +688,17 @@
     <validationRules>
         <fullName>Case_Require_Exposure_NonNegative_ValidationRule</fullName>
         <active>true</active>
+        <description>Monetary exposure must be zero or greater when provided.</description>
         <errorConditionFormula>PG_MonetaryExposure__c &lt; 0</errorConditionFormula>
         <errorDisplayField>PG_MonetaryExposure__c</errorDisplayField>
         <errorMessage>Monetary exposure cannot be negative.</errorMessage>
-        <description>Monetary exposure must be zero or greater when provided.</description>
     </validationRules>
     <validationRules>
         <fullName>Case_Require_Regulatory_Deadline_ValidationRule</fullName>
         <active>true</active>
+        <description>Regulatory cases must have a regulatory deadline.</description>
         <errorConditionFormula>PG_RegulatoryCase__c = true &amp;&amp; ISBLANK(PG_RegulatoryDeadline__c)</errorConditionFormula>
         <errorDisplayField>PG_RegulatoryDeadline__c</errorDisplayField>
         <errorMessage>A regulatory deadline is required for a regulatory case.</errorMessage>
-        <description>Regulatory cases must have a regulatory deadline.</description>
     </validationRules>
 </CustomObject>
