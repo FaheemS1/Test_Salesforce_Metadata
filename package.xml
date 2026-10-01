@@ -1296,11 +1296,6 @@
         <name>Translations</name>
     </types>
     <types>
-        <members>Case.Case_Require_Exposure_NonNegative_ValidationRule</members>
-        <members>Case.Case_Require_Regulatory_Deadline_ValidationRule</members>
-        <name>ValidationRule</name>
-    </types>
-    <types>
         <members>Case</members>
         <name>Workflow</name>
     </types>
