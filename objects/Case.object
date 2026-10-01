@@ -515,6 +515,88 @@
         <trackTrending>false</trackTrending>
         <type>Picklist</type>
     </fields>
+    <fields>
+        <fullName>PG_AllegationSource__c</fullName>
+        <label>Allegation Source</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Employee</fullName>
+                    <default>false</default>
+                    <label>Employee</label>
+                </value>
+                <value>
+                    <fullName>Contractor</fullName>
+                    <default>false</default>
+                    <label>Contractor</label>
+                </value>
+                <value>
+                    <fullName>Client</fullName>
+                    <default>false</default>
+                    <label>Client</label>
+                </value>
+                <value>
+                    <fullName>Public</fullName>
+                    <default>false</default>
+                    <label>Public</label>
+                </value>
+                <value>
+                    <fullName>Anonymous</fullName>
+                    <default>false</default>
+                    <label>Anonymous</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>PG_ExposureAmount__c</fullName>
+        <label>Exposure Amount</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>PG_FormalReview__c</fullName>
+        <label>Formal Review</label>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>PG_ReviewDueDate__c</fullName>
+        <label>Review Due Date</label>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>PG_ReviewStage__c</fullName>
+        <label>Review Stage</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Intake</fullName>
+                    <default>false</default>
+                    <label>Intake</label>
+                </value>
+                <value>
+                    <fullName>Investigation</fullName>
+                    <default>false</default>
+                    <label>Investigation</label>
+                </value>
+                <value>
+                    <fullName>Decision</fullName>
+                    <default>false</default>
+                    <label>Decision</label>
+                </value>
+                <value>
+                    <fullName>Closed</fullName>
+                    <default>false</default>
+                    <label>Closed</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
     <listViews>
         <fullName>AllClosedCases</fullName>
         <columns>CASES.CASE_NUMBER</columns>
@@ -584,6 +666,22 @@
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
+    <validationRules>
+        <fullName>Case_Require_Review_Due_Date_ValidationRule</fullName>
+        <active>true</active>
+        <errorConditionFormula>PG_FormalReview__c = true &amp;&amp; ISBLANK(PG_ReviewDueDate__c)</errorConditionFormula>
+        <errorDisplayField>PG_ReviewDueDate__c</errorDisplayField>
+        <errorMessage>A review due date is required for a formal review.</errorMessage>
+        <description>Formal reviews must have a review due date.</description>
+    </validationRules>
+    <validationRules>
+        <fullName>Case_Require_Exposure_NonNegative_ValidationRule</fullName>
+        <active>true</active>
+        <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+        <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+        <errorMessage>Exposure amount cannot be negative.</errorMessage>
+        <description>Exposure amount must be zero or greater when provided.</description>
+    </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>
