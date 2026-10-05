@@ -1765,6 +1765,10 @@
         <name>TopicsForObjects</name>
     </types>
     <types>
+        <members>Case.PG_CategoryRequired_VR</members>
+        <name>ValidationRule</name>
+    </types>
+    <types>
         <members>CHANNEL_ORDERS__Partner_Contract_Terms__c</members>
         <members>CHANNEL_ORDERS__Service_Order__c</members>
         <members>CHANNEL_ORDERS__Service_Order_Detail__c</members>
