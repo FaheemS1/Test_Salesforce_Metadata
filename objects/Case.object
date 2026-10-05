@@ -517,87 +517,91 @@
     </fields>
     <fields>
         <fullName>PG_AllegationSource__c</fullName>
-        <label>Allegation Source</label>
+        <label>PG Allegation Source</label>
         <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
                     <fullName>Employee</fullName>
-                    <label>Employee</label>
                     <default>false</default>
+                    <label>Employee</label>
                 </value>
                 <value>
                     <fullName>Contractor</fullName>
-                    <label>Contractor</label>
                     <default>false</default>
+                    <label>Contractor</label>
                 </value>
                 <value>
                     <fullName>Client</fullName>
-                    <label>Client</label>
                     <default>false</default>
+                    <label>Client</label>
                 </value>
                 <value>
                     <fullName>Public</fullName>
-                    <label>Public</label>
                     <default>false</default>
+                    <label>Public</label>
                 </value>
                 <value>
                     <fullName>Anonymous</fullName>
-                    <label>Anonymous</label>
                     <default>false</default>
+                    <label>Anonymous</label>
                 </value>
             </valueSetDefinition>
         </valueSet>
+        <required>false</required>
     </fields>
     <fields>
         <fullName>PG_ExposureAmount__c</fullName>
-        <label>Exposure Amount</label>
+        <label>PG Exposure Amount</label>
         <type>Currency</type>
         <precision>18</precision>
         <scale>2</scale>
+        <required>false</required>
     </fields>
     <fields>
         <fullName>PG_FormalReview__c</fullName>
-        <label>Formal Review</label>
+        <label>PG Formal Review</label>
         <type>Checkbox</type>
         <defaultValue>false</defaultValue>
         <description>DefaultValue for Checkbox not specified by the business requirements; using false as the conventional safe default. Confirm if true is actually intended.</description>
     </fields>
     <fields>
         <fullName>PG_ReviewDueDate__c</fullName>
-        <label>Review Due Date</label>
+        <label>PG Review Due Date</label>
         <type>DateTime</type>
+        <required>false</required>
     </fields>
     <fields>
         <fullName>PG_ReviewStage__c</fullName>
-        <label>Review Stage</label>
+        <label>PG Review Stage</label>
         <type>Picklist</type>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
                     <fullName>Intake</fullName>
-                    <label>Intake</label>
                     <default>false</default>
+                    <label>Intake</label>
                 </value>
                 <value>
                     <fullName>Investigation</fullName>
-                    <label>Investigation</label>
                     <default>false</default>
+                    <label>Investigation</label>
                 </value>
                 <value>
                     <fullName>Decision</fullName>
-                    <label>Decision</label>
                     <default>false</default>
+                    <label>Decision</label>
                 </value>
                 <value>
                     <fullName>Closed</fullName>
-                    <label>Closed</label>
                     <default>false</default>
+                    <label>Closed</label>
                 </value>
             </valueSetDefinition>
         </valueSet>
+        <required>false</required>
     </fields>
     <listViews>
         <fullName>AllClosedCases</fullName>
@@ -683,6 +687,22 @@
         <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
         <errorMessage>Exposure amount cannot be negative.</errorMessage>
         <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+    </validationRules>
+    <validationRules>
+        <fullName>Case_ExposureNonNegative_ValidationRule</fullName>
+        <active>true</active>
+        <description>Exposure amount must be zero or greater when provided</description>
+        <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+        <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+        <errorMessage>Exposure amount cannot be negative.</errorMessage>
+    </validationRules>
+    <validationRules>
+        <fullName>Case_ReviewDueDateReqd_ValidationRule</fullName>
+        <active>true</active>
+        <description>Formal reviews must have a review due date.</description>
+        <errorConditionFormula>PG_FormalReview__c = true &amp;&amp; ISBLANK(PG_ReviewDueDate__c)</errorConditionFormula>
+        <errorDisplayField>PG_ReviewDueDate__c</errorDisplayField>
+        <errorMessage>A review due date is required for a formal review.</errorMessage>
     </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
