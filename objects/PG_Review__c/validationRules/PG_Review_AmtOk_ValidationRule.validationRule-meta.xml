@@ -2,8 +2,8 @@
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>AmtOk</fullName>
     <active>true</active>
+    <description>Amount must be zero or greater when provided; identifier: PG_Review_AmtOk; do not use standard Case object; do not invent additional objects or rules</description>
     <errorConditionFormula>PG_Amount__c &lt; 0</errorConditionFormula>
     <errorMessage>Amount cannot be negative.</errorMessage>
     <errorDisplayField>PG_Amount__c</errorDisplayField>
-    <description>Amount must be zero or greater when provided.</description>
 </ValidationRule>

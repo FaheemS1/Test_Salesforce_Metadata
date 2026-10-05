@@ -13,7 +13,7 @@
     <sharingModel>Private</sharingModel>
     <fields>
         <fullName>PG_Source__c</fullName>
-        <label>PG Source</label>
+        <label>Source</label>
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
@@ -39,7 +39,7 @@
     </fields>
     <fields>
         <fullName>PG_Amount__c</fullName>
-        <label>PG Amount</label>
+        <label>Amount</label>
         <type>Currency</type>
         <precision>18</precision>
         <scale>2</scale>
@@ -47,13 +47,13 @@
     </fields>
     <fields>
         <fullName>PG_DueDate__c</fullName>
-        <label>PG Due Date</label>
+        <label>Due Date</label>
         <type>Date</type>
         <required>false</required>
     </fields>
     <fields>
         <fullName>PG_Active__c</fullName>
-        <label>PG Active</label>
+        <label>Active</label>
         <type>Checkbox</type>
         <defaultValue>false</defaultValue>
     </fields>

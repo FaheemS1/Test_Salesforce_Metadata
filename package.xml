@@ -1297,6 +1297,7 @@
         <name>Translations</name>
     </types>
     <types>
+        <members>PG_Review__c.PG_Review__c_Prevent_Negative_Amount_ValidationRule</members>
         <members>PG_Review__c.PG_Review_AmtOk_ValidationRule</members>
         <name>ValidationRule</name>
     </types>

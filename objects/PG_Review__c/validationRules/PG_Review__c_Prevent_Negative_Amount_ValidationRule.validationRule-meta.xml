@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Validation rule blocks save when exposure amount is negative as required by business objective.</description>
+    <errorConditionFormula>PG_Amount__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>PG_Amount__c</errorDisplayField>
+    <errorMessage>Exposure amount cannot be negative.</errorMessage>
+    <fullName>Prevent_Negative_Amount</fullName>
+</ValidationRule>
