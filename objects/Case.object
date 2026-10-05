@@ -704,6 +704,22 @@
         <errorDisplayField>PG_ReviewDueDate__c</errorDisplayField>
         <errorMessage>A review due date is required for a formal review.</errorMessage>
     </validationRules>
+    <validationRules>
+        <fullName>Case_PG_ExposureAmount__c_NonNegative_ValidationRule</fullName>
+        <active>true</active>
+        <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+        <errorMessage>Exposure amount must not be negative</errorMessage>
+        <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+        <description>block save for negative values on PG_ExposureAmount__c</description>
+    </validationRules>
+    <validationRules>
+        <fullName>Case_Require_Exposure_NonNegative_ValidationRule</fullName>
+        <active>true</active>
+        <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+        <errorMessage>Exposure amount cannot be negative.</errorMessage>
+        <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+        <description>Exposure amount must be zero or greater when provided.</description>
+    </validationRules>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>
