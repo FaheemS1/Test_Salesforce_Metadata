@@ -1106,6 +1106,7 @@
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>Case_SLA_Calculation</members>
         <members>CHANNEL_ORDERS__Populate_Pricing_Fields</members>
         <members>KPIapp__GTM_PDF_Trusted_Site_Url_Activator</members>
         <members>MHolt__Org_Expiration_Notification</members>
