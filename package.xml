@@ -340,6 +340,7 @@
         <members>PendingServiceRouting</members>
         <members>PG_Attachment__c</members>
         <members>PG_Diagnostic_Log__c</members>
+        <members>PG_Review__c</members>
         <members>PG_RiskFactor__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
@@ -1359,6 +1360,10 @@
     <types>
         <members>en_US</members>
         <name>Translations</name>
+    </types>
+    <types>
+        <members>PG_Review__c.PG_Review_AmtOk</members>
+        <name>ValidationRule</name>
     </types>
     <types>
         <members>Case</members>
