@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>Supervisor</name>
+    <description>Salesforce role for Supervisor RBAC enforcement for case access.</description>
+</Role>
