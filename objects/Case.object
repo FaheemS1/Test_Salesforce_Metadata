@@ -583,7 +583,7 @@
         <searchResultsAdditionalFields>CASES.CREATED_DATE</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>ReadWriteTransfer</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
     <webLinks>
         <fullName>UpsellCrosssellOpportunity</fullName>
         <availability>online</availability>
@@ -603,4 +603,19 @@
         <showsStatus>true</showsStatus>
         <url>https://na1.salesforce.com/opp/oppedit.jsp?accid={!Account_ID}&amp;opp3=Up-sell+/+Cross-sell&amp;opp5=Existing+Customer&amp;opp6=Customer+Support</url>
     </webLinks>
+    <label>Case</label>
+    <pluralLabel>Cases</pluralLabel>
+    <nameField>
+        <label>Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <validationRules>
+        <fullName>ExpNonNegative</fullName>
+        <active>true</active>
+        <description>Exposure amount must be zero or greater when provided.</description>
+        <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+        <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+        <errorMessage>Exposure amount cannot be negative.</errorMessage>
+    </validationRules>
 </CustomObject>
