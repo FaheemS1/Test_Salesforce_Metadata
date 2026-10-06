@@ -31,6 +31,13 @@
         <description>When the notification is due to be sent.</description>
     </fields>
     <fields>
+        <fullName>IsScheduled__c</fullName>
+        <label>Scheduled</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Indicates whether the notification is scheduled.</description>
+    </fields>
+    <fields>
         <fullName>IsSent__c</fullName>
         <label>Is Sent</label>
         <type>Checkbox</type>
