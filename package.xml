@@ -1256,6 +1256,11 @@
         <name>SharingRules</name>
     </types>
     <types>
+        <members>CaseOrigin</members>
+        <members>CasePriority</members>
+        <name>StandardValueSet</name>
+    </types>
+    <types>
         <members>AddressCountryCode-da</members>
         <members>AddressCountryCode-de</members>
         <members>AddressCountryCode-es</members>
