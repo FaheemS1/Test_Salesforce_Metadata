@@ -7,6 +7,8 @@
         <members>devedapp__PostInstallScriptTest</members>
         <members>PG_AmountCheck</members>
         <members>PG_AmountCheckTest</members>
+        <members>PG_PriorityCheck</members>
+        <members>PG_PriorityCheckTest</members>
         <name>ApexClass</name>
     </types>
     <types>
