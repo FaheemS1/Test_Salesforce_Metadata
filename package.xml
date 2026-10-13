@@ -314,6 +314,7 @@
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
         <members>PG_Diagnostic_Log__c</members>
+        <members>PG_Event_Journal__c</members>
         <members>PG_Notification_Queue__c</members>
         <members>PG_Review__c</members>
         <members>Pricebook2</members>
