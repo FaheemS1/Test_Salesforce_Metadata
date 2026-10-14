@@ -333,6 +333,7 @@
         <members>PendingServiceRouting</members>
         <members>PG_Attachment__c</members>
         <members>PG_Diagnostic_Log__c</members>
+        <members>PG_Feedback_Entry__c</members>
         <members>PG_Notification_Queue__c</members>
         <members>PG_RiskFactor__c</members>
         <members>Pricebook2</members>
