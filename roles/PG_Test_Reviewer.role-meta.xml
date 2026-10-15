@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>Read</caseAccessLevel>
+    <contactAccessLevel>None</contactAccessLevel>
+    <description>Test role for pipeline validation</description>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>PG_Test_Reviewer</name>
+    <opportunityAccessLevel>None</opportunityAccessLevel>
+</Role>
