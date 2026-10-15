@@ -87,11 +87,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsQualityGate_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Quality Gates</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>

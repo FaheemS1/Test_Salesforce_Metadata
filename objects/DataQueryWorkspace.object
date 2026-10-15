@@ -137,15 +137,5 @@
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DataQueryWorkspaces</fullName>
-        <filterScope>Everything</filterScope>
-        <label>Workspaces</label>
-    </listViews>
-    <listViews>
-        <fullName>My_DataQueryWorkspaces</fullName>
-        <filterScope>Mine</filterScope>
-        <label>Workspaces</label>
-    </listViews>
     <sharingModel>Private</sharingModel>
 </CustomObject>

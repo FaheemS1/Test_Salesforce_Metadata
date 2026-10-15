@@ -123,10 +123,5 @@
         <fullName>WorkItemId</fullName>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_DevopsActivityLog_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Activity History</label>
-    </listViews>
     <sharingModel>Private</sharingModel>
 </CustomObject>

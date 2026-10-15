@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsTestSuite_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Test Suites</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>IsActive</customTabListAdditionalFields>
         <customTabListAdditionalFields>Environment</customTabListAdditionalFields>

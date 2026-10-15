@@ -228,11 +228,6 @@
         <fullName>VendorCallKey</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>My_VoiceCalls</fullName>
-        <filterScope>Mine</filterScope>
-        <label>MyVoiceCalls</label>
-    </listViews>
     <searchLayouts>
         <lookupDialogsAdditionalFields>CallStartDateTime</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>CallType</lookupDialogsAdditionalFields>

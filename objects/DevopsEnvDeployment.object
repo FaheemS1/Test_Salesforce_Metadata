@@ -143,6 +143,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>CheckDeployIdentifier</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>CheckDeployRequestInfoId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -187,6 +191,10 @@
     </fields>
     <fields>
         <fullName>RunTests</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>SelectedWorkItemIds</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>

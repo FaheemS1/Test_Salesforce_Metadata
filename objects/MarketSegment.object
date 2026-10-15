@@ -180,11 +180,6 @@
         <fullName>SegmentStatus</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_MarketSegments</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Segments</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>PublishType</customTabListAdditionalFields>
         <customTabListAdditionalFields>SegmentStatus</customTabListAdditionalFields>

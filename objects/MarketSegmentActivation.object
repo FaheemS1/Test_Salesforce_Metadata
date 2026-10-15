@@ -87,11 +87,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_MarketSegmentActivations</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Activations</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>MarketSegment</customTabListAdditionalFields>
         <customTabListAdditionalFields>ActivationTarget</customTabListAdditionalFields>

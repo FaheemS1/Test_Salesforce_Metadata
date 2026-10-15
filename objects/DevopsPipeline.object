@@ -94,11 +94,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_DevopsPipeline_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Devops Pipelines</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>SourceCodeRepository</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

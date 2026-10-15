@@ -89,11 +89,6 @@
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DataActions</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Data Actions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ActionStatus</customTabListAdditionalFields>
         <customTabListAdditionalFields>CreatedBy</customTabListAdditionalFields>

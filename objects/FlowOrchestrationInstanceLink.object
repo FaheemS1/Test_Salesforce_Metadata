@@ -3,22 +3,16 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
-        <fullName>ConversationEntryCopyId</fullName>
+        <fullName>FlowOrchestrationInstanceId</fullName>
         <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>Name</fullName>
     </fields>
     <fields>
         <fullName>OwnerId</fullName>
         <type>Lookup</type>
     </fields>
     <fields>
-        <fullName>RelatedRecordId</fullName>
+        <fullName>ReferenceRecordId</fullName>
         <type>Lookup</type>
-    </fields>
-    <fields>
-        <fullName>RelatedRecordObject</fullName>
     </fields>
     <sharingModel>Private</sharingModel>
 </CustomObject>

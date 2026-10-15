@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ControlledByParent</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsPipelineTestProvider_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Pipeline Test Providers</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>

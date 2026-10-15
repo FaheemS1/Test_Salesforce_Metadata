@@ -173,11 +173,6 @@
         <fullName>Status</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DevopsPipelineStage_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Devops Pipeline Stages</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>CreatedBy</customTabListAdditionalFields>
         <customTabListAdditionalFields>DevopsPipeline</customTabListAdditionalFields>

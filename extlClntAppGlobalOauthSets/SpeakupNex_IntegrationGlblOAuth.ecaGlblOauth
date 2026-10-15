@@ -7,7 +7,12 @@ https://login.salesforce.com/services/authcallback/
 https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback
-cursor://anysphere.cursor-mcp/oauth/callback</callbackUrl>
+cursor://anysphere.cursor-mcp/oauth/callback
+https://forcenex.dit2.ivedha.dev/auth/salesforce/callback
+https://forcenex.dit1.ivedha.dev/auth/salesforce/callback
+https://forcenex.qa.ivedha.dev/auth/salesforce/callback
+https://forcenex.uat.ivedha.dev/auth/salesforce/callback
+https://forcenex.prod.ivedha.dev/auth/salesforce/callback</callbackUrl>
     <consumerKey>3MVG9rZjd7MXFdLjRYFIqeBd7NGVzF0P3_.0EfNvP2jVVpC0YlGduqMRoubMQFMmenF4jFqpTg74zuTfDrd08</consumerKey>
     <externalClientApplication>SpeakupNex_Integration</externalClientApplication>
     <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>

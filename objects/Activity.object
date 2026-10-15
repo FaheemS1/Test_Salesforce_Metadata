@@ -113,20 +113,6 @@
         <type>Default</type>
     </actionOverrides>
     <enableFeeds>false</enableFeeds>
-    <fields>
-        <fullName>ConsentGiven__c</fullName>
-        <defaultValue>false</defaultValue>
-        <label>Consent Given</label>
-        <type>Checkbox</type>
-    </fields>
-    <fields>
-        <fullName>Duration__c</fullName>
-        <label>Duration</label>
-        <precision>18</precision>
-        <required>false</required>
-        <scale>0</scale>
-        <type>Number</type>
-    </fields>
     <listViews>
         <fullName>AllActivities</fullName>
         <filterScope>Team</filterScope>
