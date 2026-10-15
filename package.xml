@@ -261,6 +261,7 @@
         <members>Incident</members>
         <members>IncidentRelatedItem</members>
         <members>Individual</members>
+        <members>IntakeValue__c</members>
         <members>InventoryItemReservation</members>
         <members>InventoryReservation</members>
         <members>Invoice</members>

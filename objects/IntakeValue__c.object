@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IntakeValue__c</fullName>
+    <label>Intake Value</label>
+    <pluralLabel>Intake Values</pluralLabel>
+    <nameField>
+        <label>Intake Value Name</label>
+        <type>Text</type>
+        <length>80</length>
+    </nameField>
+    <enableReports>true</enableReports>
+    <enableActivities>false</enableActivities>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>ExternalId__c</fullName>
+        <label>External Id</label>
+        <type>Text</type>
+        <length>64</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Type__c</fullName>
+        <label>Type</label>
+        <type>Picklist</type>
+        <required>true</required>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Category</fullName>
+                    <default>false</default>
+                    <label>Category</label>
+                </value>
+                <value>
+                    <fullName>Program</fullName>
+                    <default>false</default>
+                    <label>Program</label>
+                </value>
+                <value>
+                    <fullName>HRMatter</fullName>
+                    <default>false</default>
+                    <label>HRMatter</label>
+                </value>
+                <value>
+                    <fullName>HRDept</fullName>
+                    <default>false</default>
+                    <label>HRDept</label>
+                </value>
+                <value>
+                    <fullName>Relationship</fullName>
+                    <default>false</default>
+                    <label>Relationship</label>
+                </value>
+                <value>
+                    <fullName>Language</fullName>
+                    <default>false</default>
+                    <label>Language</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>CompositeKey__c</fullName>
+        <label>Composite Key</label>
+        <type>Text</type>
+        <length>80</length>
+        <required>true</required>
+        <unique>true</unique>
+        <externalId>true</externalId>
+    </fields>
+    <fields>
+        <fullName>GroupName__c</fullName>
+        <label>Group Name</label>
+        <type>Text</type>
+        <length>255</length>
+    </fields>
+    <fields>
+        <fullName>LabelEn__c</fullName>
+        <label>Label (EN)</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>SortOrder__c</fullName>
+        <label>Sort Order</label>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+        <defaultValue>0</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Active__c</fullName>
+        <label>Active</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Code__c</fullName>
+        <label>Code</label>
+        <type>Text</type>
+        <length>16</length>
+    </fields>
+</CustomObject>
