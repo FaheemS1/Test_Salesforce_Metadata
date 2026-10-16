@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CaseIntakeValue__c</fullName>
+    <label>Case Intake Value</label>
+    <pluralLabel>Case Intake Values</pluralLabel>
+    <nameField>
+        <label>Case Intake Value Name</label>
+        <type>AutoNumber</type>
+        <displayFormat>CIV-{00000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <enableReports>true</enableReports>
+    <fields>
+        <fullName>Case__c</fullName>
+        <label>Case</label>
+        <type>Lookup</type>
+        <referenceTo>Case</referenceTo>
+        <relationshipName>Case</relationshipName>
+        <required>true</required>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <description>Required lookup to Case; restrict deletion of referenced Case.</description>
+    </fields>
+    <fields>
+        <fullName>IntakeValue__c</fullName>
+        <label>Intake Value</label>
+        <type>Lookup</type>
+        <referenceTo>IntakeValue__c</referenceTo>
+        <relationshipName>IntakeValue</relationshipName>
+        <required>true</required>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <description>Required lookup to IntakeValue__c; restrict deletion of referenced IntakeValue.</description>
+    </fields>
+    <fields>
+        <fullName>Type__c</fullName>
+        <label>Type</label>
+        <type>Text</type>
+        <formula>TEXT(IntakeValue__r.Type__c)</formula>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+        <description>Formula text: TEXT(IntakeValue__r.Type__c); read-only. Formula field is not stored; no &lt;calculated&gt; element included.</description>
+    </fields>
+    <fields>
+        <fullName>ExternalId__c</fullName>
+        <label>External Id</label>
+        <type>Text</type>
+        <formula>IntakeValue__r.ExternalId__c</formula>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+        <description>Formula text: IntakeValue__r.ExternalId__c; read-only. Formula field is not stored; no &lt;calculated&gt; element included.</description>
+    </fields>
+    <fields>
+        <fullName>CompositeKey__c</fullName>
+        <label>Composite Key</label>
+        <type>Text</type>
+        <formula>IntakeValue__r.CompositeKey__c</formula>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+        <description>Formula text: IntakeValue__r.CompositeKey__c; read-only. Formula field is not stored; no &lt;calculated&gt; element included.</description>
+    </fields>
+    <fields>
+        <fullName>LabelEn__c</fullName>
+        <label>Label En</label>
+        <type>Text</type>
+        <formula>IntakeValue__r.LabelEn__c</formula>
+        <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+        <description>Formula text: IntakeValue__r.LabelEn__c; read-only. Formula field is not stored; no &lt;calculated&gt; element included.</description>
+    </fields>
+    <fields>
+        <fullName>Source__c</fullName>
+        <label>Source</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Reporter</fullName>
+                    <default>false</default>
+                    <label>Reporter</label>
+                </value>
+                <value>
+                    <fullName>AISuggested</fullName>
+                    <default>false</default>
+                    <label>AISuggested</label>
+                </value>
+                <value>
+                    <fullName>Analyst</fullName>
+                    <default>false</default>
+                    <label>Analyst</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+        <description>Unrestricted picklist of Reporter, AISuggested, Analyst.</description>
+    </fields>
+    <fields>
+        <fullName>IsPrimary__c</fullName>
+        <label>Is Primary</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Indicates if this is the primary intake value for this Case. Default: false.</description>
+    </fields>
+</CustomObject>
