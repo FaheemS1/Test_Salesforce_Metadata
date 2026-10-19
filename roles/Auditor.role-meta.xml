@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Salesforce role for Auditor in the Security &amp; Access Model.</description>
+    <name>Auditor</name>
+    <parentRole>System_Admin</parentRole>
+</Role>
