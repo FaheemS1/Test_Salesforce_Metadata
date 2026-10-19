@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Inspection_Log__c</fullName>
+    <label>Inspection Log</label>
+    <pluralLabel>Inspection Logs</pluralLabel>
+    <nameField>
+        <label>Inspection Log Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>InspectorName__c</fullName>
+        <label>Inspector Name</label>
+        <type>Text</type>
+        <length>100</length>
+        <description>Name of the person who performed the inspection.</description>
+    </fields>
+    <fields>
+        <fullName>InspectorEmail__c</fullName>
+        <label>Inspector Email</label>
+        <type>Email</type>
+        <description>Email address of the inspector.</description>
+    </fields>
+    <fields>
+        <fullName>InspectorPhone__c</fullName>
+        <label>Inspector Phone</label>
+        <type>Phone</type>
+        <description>Contact phone number of the inspector.</description>
+    </fields>
+    <fields>
+        <fullName>ReportUrl__c</fullName>
+        <label>Report Url</label>
+        <type>Url</type>
+        <description>Link to the external inspection report.</description>
+    </fields>
+    <fields>
+        <fullName>InspectedAt__c</fullName>
+        <label>Inspected At</label>
+        <type>DateTime</type>
+        <description>When the inspection took place.</description>
+    </fields>
+    <fields>
+        <fullName>PassRate__c</fullName>
+        <label>Pass Rate</label>
+        <type>Percent</type>
+        <precision>5</precision>
+        <scale>2</scale>
+        <description>Percentage of checks passed.</description>
+    </fields>
+    <fields>
+        <fullName>IsPassed__c</fullName>
+        <label>Is Passed</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Overall pass or fail result.</description>
+    </fields>
+</CustomObject>

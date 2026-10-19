@@ -318,6 +318,7 @@
         <members>PG_Diagnostic_Log__c</members>
         <members>PG_Event_Journal__c</members>
         <members>PG_Feedback_Entry__c</members>
+        <members>PG_Inspection_Log__c</members>
         <members>PG_Notification_Queue__c</members>
         <members>PG_Review__c</members>
         <members>Pricebook2</members>
