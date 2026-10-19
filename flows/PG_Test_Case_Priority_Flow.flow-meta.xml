@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Test_Case_Priority_Flow</fullName>
+    <label>PG Test Case Priority Flow</label>
+    <processType>RecordBeforeSave</processType>
+    <status>Active</status>
+    <apiVersion>64.0</apiVersion>
+    <runInMode>DefaultMode</runInMode>
+    <start>
+        <locationX>100</locationX>
+        <locationY>100</locationY>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+        <filterFormula>ISBLANK({!$Record.Priority})</filterFormula>
+    </start>
+    <assignments>
+        <name>Assignment_Set_Priority_Medium</name>
+        <label>Set Priority to Medium</label>
+        <locationX>300</locationX>
+        <locationY>100</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Priority</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Medium</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+</Flow>
