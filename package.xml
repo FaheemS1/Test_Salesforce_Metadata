@@ -319,6 +319,7 @@
         <members>PG_Feedback_Entry__c</members>
         <members>PG_Notification_Queue__c</members>
         <members>PG_Review__c</members>
+        <members>PG_Safety_Incident__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
