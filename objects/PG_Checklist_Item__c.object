@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Checklist_Item__c</fullName>
+    <label>Checklist Item</label>
+    <pluralLabel>Checklist Items</pluralLabel>
+    <description>Checklist item for PeelGuard (SpeakUpNex) - standalone, no relationships - for deployment pipeline test.</description>
+    <nameField>
+        <label>Checklist Item Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Title__c</fullName>
+        <label>Title</label>
+        <type>Text</type>
+        <length>150</length>
+        <description>Short title of the checklist item</description>
+    </fields>
+    <fields>
+        <fullName>Instructions__c</fullName>
+        <label>Instructions</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>4</visibleLines>
+        <description>Stores instructions for the item</description>
+    </fields>
+    <fields>
+        <fullName>DueDate__c</fullName>
+        <label>Due Date</label>
+        <type>Date</type>
+        <description>Date the item is due</description>
+    </fields>
+    <fields>
+        <fullName>IsComplete__c</fullName>
+        <label>Is Complete</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Tracks completion status</description>
+    </fields>
+    <fields>
+        <fullName>EstimatedCost__c</fullName>
+        <label>Estimated Cost</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <description>Estimated cost</description>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Open</fullName>
+                    <default>false</default>
+                    <label>Open</label>
+                </value>
+                <value>
+                    <fullName>In Progress</fullName>
+                    <default>false</default>
+                    <label>In Progress</label>
+                </value>
+                <value>
+                    <fullName>Done</fullName>
+                    <default>false</default>
+                    <label>Done</label>
+                </value>
+                <value>
+                    <fullName>Cancelled</fullName>
+                    <default>false</default>
+                    <label>Cancelled</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+        <description>Status of the checklist item</description>
+    </fields>
+</CustomObject>

@@ -314,6 +314,7 @@
         <members>PaymentLineInvoice</members>
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
+        <members>PG_Checklist_Item__c</members>
         <members>PG_Diagnostic_Log__c</members>
         <members>PG_Event_Journal__c</members>
         <members>PG_Feedback_Entry__c</members>
