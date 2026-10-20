@@ -9,6 +9,8 @@
         <members>PG_AmountCheckTest</members>
         <members>PG_PriorityCheck</members>
         <members>PG_PriorityCheckTest</members>
+        <members>StringHelper</members>
+        <members>StringHelperTest</members>
         <name>ApexClass</name>
     </types>
     <types>
