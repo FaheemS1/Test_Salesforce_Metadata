@@ -512,6 +512,7 @@
         <name>FlexiPage</name>
     </types>
     <types>
+        <members>PG_Test_Case_Priority_Flow</members>
         <members>sfdc_default_ReportExport_Protection_Flow</members>
         <name>Flow</name>
     </types>
