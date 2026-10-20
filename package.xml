@@ -154,6 +154,7 @@
         <members>CartValidationOutput</members>
         <members>Case</members>
         <members>CaseContactRole</members>
+        <members>CaseIntakeValue__c</members>
         <members>CaseMilestone</members>
         <members>CaseRelatedIssue</members>
         <members>ChangeRequest</members>
