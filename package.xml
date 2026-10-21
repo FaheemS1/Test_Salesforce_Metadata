@@ -18,6 +18,8 @@
         <members>LeadProcessorTest</members>
         <members>OpportunityCalculator</members>
         <members>OpportunityCalculatorTest</members>
+        <members>StringHelper</members>
+        <members>StringHelperTest</members>
         <name>ApexClass</name>
     </types>
     <types>
