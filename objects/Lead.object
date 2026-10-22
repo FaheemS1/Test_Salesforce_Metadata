@@ -377,6 +377,149 @@
         <fullName>Website</fullName>
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
+    <fields>
+        <fullName>Work_Phone_Ext__c</fullName>
+        <label>Work Phone Extension</label>
+        <type>Text</type>
+        <length>10</length>
+    </fields>
+    <fields>
+        <fullName>Company_LinkedIn__c</fullName>
+        <label>Company LinkedIn</label>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>Personal_LinkedIn__c</fullName>
+        <label>Personal LinkedIn</label>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>Lead_Type__c</fullName>
+        <label>Lead Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Standard Lead</fullName>
+                    <default>false</default>
+                    <label>Standard Lead</label>
+                </value>
+                <value>
+                    <fullName>Warm Lead</fullName>
+                    <default>false</default>
+                    <label>Warm Lead</label>
+                </value>
+                <value>
+                    <fullName>Conversion</fullName>
+                    <default>false</default>
+                    <label>Conversion</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Lead_Rating__c</fullName>
+        <label>Lead Rating</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Warm</fullName>
+                    <default>false</default>
+                    <label>Warm</label>
+                </value>
+                <value>
+                    <fullName>Hot</fullName>
+                    <default>false</default>
+                    <label>Hot</label>
+                </value>
+                <value>
+                    <fullName>Cold</fullName>
+                    <default>false</default>
+                    <label>Cold</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Stage_Entered_Date__c</fullName>
+        <label>Stage Entered Date</label>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Lead_Score__c</fullName>
+        <label>Lead Score</label>
+        <type>Number</type>
+        <precision>2</precision>
+        <scale>0</scale>
+        <description>Stores values only from 0–10; do not invent a validation rule from this restriction.</description>
+    </fields>
+    <fields>
+        <fullName>Lead_Background__c</fullName>
+        <label>Lead Background</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Managed_By__c</fullName>
+        <label>Managed By</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Leads_Managed</relationshipName>
+        <relationshipLabel>Leads Managed</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Created_By_CRM__c</fullName>
+        <label>Created By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Leads_Created</relationshipName>
+        <relationshipLabel>Leads Created</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Last_Modified_By_CRM__c</fullName>
+        <label>Last Modified By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Leads_Modified</relationshipName>
+        <relationshipLabel>Leads Modified</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Matched_Account__c</fullName>
+        <label>Matched Account</label>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+        <relationshipName>Matched_Leads</relationshipName>
+        <relationshipLabel>Matched Leads</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Next_Step_Text__c</fullName>
+        <label>Next Step</label>
+        <type>Text</type>
+        <length>255</length>
+    </fields>
+    <fields>
+        <fullName>Next_Step_Date__c</fullName>
+        <label>Next Step Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Rolldog_Id__c</fullName>
+        <label>Rolldog ID</label>
+        <type>Text</type>
+        <length>255</length>
+        <unique>true</unique>
+        <externalId>true</externalId>
+    </fields>
     <listViews>
         <fullName>AllOpenLeads</fullName>
         <columns>FULL_NAME</columns>
