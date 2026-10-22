@@ -334,9 +334,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>Open</fullName>
                     <default>false</default>
@@ -371,9 +371,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>Existing client</fullName>
                     <default>false</default>
@@ -413,9 +413,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>Pricing</fullName>
                     <default>false</default>
@@ -464,9 +464,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>Aligned</fullName>
                     <default>false</default>
@@ -507,9 +507,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>OTC</fullName>
                     <default>false</default>
@@ -534,9 +534,9 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
-                <restricted>true</restricted>
                 <value>
                     <fullName>Monthly</fullName>
                     <default>false</default>
