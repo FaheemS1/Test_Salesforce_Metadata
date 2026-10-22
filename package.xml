@@ -223,6 +223,7 @@
         <members>PartnerRole</members>
         <members>PartyConsent</members>
         <members>PendingServiceRouting</members>
+        <members>Practice__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>Problem</members>
