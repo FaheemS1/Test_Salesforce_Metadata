@@ -461,6 +461,35 @@
         <fullName>TitleType</fullName>
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
+    <fields>
+        <fullName>Created_By_CRM__c</fullName>
+        <label>Created By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Contacts_Created</relationshipName>
+        <relationshipLabel>Contacts Created</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Last_Modified_By_CRM__c</fullName>
+        <label>Last Modified By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Contacts_Modified</relationshipName>
+        <relationshipLabel>Contacts Modified</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Rolldog_Id__c</fullName>
+        <label>Rolldog ID</label>
+        <type>Text</type>
+        <length>255</length>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <required>false</required>
+    </fields>
     <listViews>
         <fullName>AllContacts</fullName>
         <columns>FULL_NAME</columns>
