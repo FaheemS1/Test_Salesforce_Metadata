@@ -224,6 +224,7 @@
         <members>DataStream</members>
         <members>DataUseLegalBasis</members>
         <members>DataUsePurpose</members>
+        <members>Delivery_Link__c</members>
         <members>DeliveryEstimationSetup</members>
         <members>DevopsActivityLog</members>
         <members>DevopsEnvironment</members>
