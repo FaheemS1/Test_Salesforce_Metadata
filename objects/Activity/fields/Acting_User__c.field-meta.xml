@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity.Acting_User__c</fullName>
+    <label>Acting User</label>
+    <type>Lookup</type>
+    <referenceTo>CRM_User__c</referenceTo>
+    <relationshipName>Attributed_Activities</relationshipName>
+    <relationshipLabel>Attributed Activities</relationshipLabel>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <required>false</required>
+</CustomField>
