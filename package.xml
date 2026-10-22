@@ -90,6 +90,7 @@
     </types>
     <types>
         <members>Account</members>
+        <members>Account_Relationship__c</members>
         <members>AccountCleanInfo</members>
         <members>AccountContactRole</members>
         <members>ActivationTarget</members>
