@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_Audit_Event__c</fullName>
+    <label>CRM Audit Event</label>
+    <pluralLabel>CRM Audit Events</pluralLabel>
+    <nameField>
+        <label>CRM Audit Event Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Acting_User__c</fullName>
+        <label>Acting User</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>CRM_Audit_Events</relationshipName>
+        <relationshipLabel>CRM Audit Events</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Record_Id__c</fullName>
+        <label>Record ID</label>
+        <type>Text</type>
+        <length>18</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Channel__c</fullName>
+        <label>Channel</label>
+        <type>Text</type>
+        <length>40</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Action__c</fullName>
+        <label>Action</label>
+        <type>Text</type>
+        <length>120</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Request_Id__c</fullName>
+        <label>Request ID</label>
+        <type>Text</type>
+        <length>36</length>
+        <required>false</required>
+    </fields>
+</CustomObject>

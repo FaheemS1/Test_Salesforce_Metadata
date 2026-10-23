@@ -192,6 +192,7 @@
         <members>CreditMemo</members>
         <members>CreditMemoInvApplication</members>
         <members>CreditMemoLine</members>
+        <members>CRM_Audit_Event__c</members>
         <members>CRM_Group__c</members>
         <members>CRM_User__c</members>
         <members>Customer</members>
