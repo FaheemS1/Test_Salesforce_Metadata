@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Practice__c</fullName>
+    <label>Practice</label>
+    <pluralLabel>Practices</pluralLabel>
+    <nameField>
+        <label>Practice Name</label>
+        <type>Text</type>
+        <length>80</length>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <fields>
+        <fullName>Code__c</fullName>
+        <label>Code</label>
+        <type>Text</type>
+        <length>10</length>
+        <unique>true</unique>
+        <caseSensitive>false</caseSensitive>
+        <required>true</required>
+        <description>Short code for reports and integrations (e.g., AIML, MOPS, EPT, FDE)</description>
+    </fields>
+    <fields>
+        <fullName>Description__c</fullName>
+        <label>Description</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+        <description>What the practice offers; shown in pickers</description>
+    </fields>
+    <fields>
+        <fullName>Active__c</fullName>
+        <label>Active</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+        <description>Only active practices are offered in pickers</description>
+    </fields>
+    <fields>
+        <fullName>Sort_Order__c</fullName>
+        <label>Sort Order</label>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+        <description>Order of practices in pickers and reports</description>
+    </fields>
+    <fields>
+        <fullName>Practice_Lead__c</fullName>
+        <label>Practice Lead</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Practices_Led</relationshipName>
+        <relationshipLabel>Practices Led</relationshipLabel>
+        <required>false</required>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <description>Optional; receives practice-level digests</description>
+    </fields>
+</CustomObject>
