@@ -372,6 +372,7 @@
         <members>RecordMergeHistory</members>
         <members>Refund</members>
         <members>RefundLinePayment</members>
+        <members>Region_Of_Peel_Canada_Case__c</members>
         <members>ReportAnomalyEventStore</members>
         <members>ReportHierarchyObjectField</members>
         <members>ResourceAbsence</members>
