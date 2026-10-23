@@ -342,6 +342,7 @@
         <members>PG_Diagnostic_Log__c</members>
         <members>PG_Review__c</members>
         <members>PG_RiskFactor__c</members>
+        <members>Practice__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
