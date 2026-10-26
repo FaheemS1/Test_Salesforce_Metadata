@@ -339,6 +339,7 @@
         <members>ProblemRelatedItem</members>
         <members>ProcessException</members>
         <members>Product_Bundle__c</members>
+        <members>Product_Catalog_Item__c</members>
         <members>Product2</members>
         <members>ProductAttribute</members>
         <members>ProductAttributeSetProduct</members>

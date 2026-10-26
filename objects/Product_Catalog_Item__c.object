@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fields>
+        <fullName>Product__c</fullName>
+        <label>Product</label>
+        <type>Lookup</type>
+        <referenceTo>Product2</referenceTo>
+        <relationshipName>Catalog_Items</relationshipName>
+        <relationshipLabel>Catalog Items</relationshipLabel>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Sub_Category__c</fullName>
+        <label>Sub Category</label>
+        <type>Text</type>
+        <length>50</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Short_Description__c</fullName>
+        <label>Short Description</label>
+        <type>Text</type>
+        <length>120</length>
+        <required>false</required>
+    </fields>
+    <fullName>Product_Catalog_Item__c</fullName>
+    <label>Product Catalog Item</label>
+    <pluralLabel>Product Catalog Items</pluralLabel>
+    <description>Catalogue entry holding sub-category and short description details, linked to a Product2 record.</description>
+    <nameField>
+        <label>Product Catalog Item Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>
