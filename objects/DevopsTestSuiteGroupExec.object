@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsTestSuiteGroupExec_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Test Suite Group Executions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>QualityGateStatus</customTabListAdditionalFields>

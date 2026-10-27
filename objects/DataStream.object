@@ -143,11 +143,6 @@
         <fullName>TotalRowsProcessed</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DataStreams</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Data Streams</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataConnectorType</customTabListAdditionalFields>
         <customTabListAdditionalFields>StreamType</customTabListAdditionalFields>

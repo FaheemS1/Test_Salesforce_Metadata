@@ -143,6 +143,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>DataConfig</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>DevopsEnvDeploymentId</fullName>
         <trackHistory>false</trackHistory>
         <type>MasterDetail</type>

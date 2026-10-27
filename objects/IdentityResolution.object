@@ -131,11 +131,6 @@
         <fullName>UnifiedCount</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_IdentityResolutions</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Identity Resolutions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Suffix</customTabListAdditionalFields>
         <customTabListAdditionalFields>RootEntityLabel</customTabListAdditionalFields>

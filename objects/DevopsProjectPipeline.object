@@ -139,11 +139,6 @@
         <trackHistory>false</trackHistory>
         <type>MasterDetail</type>
     </fields>
-    <listViews>
-        <fullName>All_DevopsProjectPipeline_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Devops Project Pipelines</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DevopsProject</customTabListAdditionalFields>
         <customTabListAdditionalFields>DevopsPipeline</customTabListAdditionalFields>

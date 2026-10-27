@@ -89,11 +89,6 @@
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_MktCalculatedInsights</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Calculated Insights</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastRunTime</customTabListAdditionalFields>

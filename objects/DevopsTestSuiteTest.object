@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ControlledByParent</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsTestSuiteTest_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Test Suite Tests</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>

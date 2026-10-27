@@ -81,16 +81,6 @@
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_MktMLModels</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Models</label>
-    </listViews>
-    <listViews>
-        <fullName>My_MktMLModels</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Models</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>MlModelApiName</customTabListAdditionalFields>
         <customTabListAdditionalFields>AggregatedStatus</customTabListAdditionalFields>

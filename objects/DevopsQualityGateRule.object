@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ControlledByParent</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsQualityGateRule_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Quality Gate Rules</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DevopsQualityGate</customTabListAdditionalFields>
         <customTabListAdditionalFields>Rule</customTabListAdditionalFields>

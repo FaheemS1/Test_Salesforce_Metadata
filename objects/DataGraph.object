@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ReadWrite</externalSharingModel>
-    <listViews>
-        <fullName>All_DataGraphs</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Data Graphs</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataGraphApiName</customTabListAdditionalFields>
         <customTabListAdditionalFields>PrimaryDmo</customTabListAdditionalFields>

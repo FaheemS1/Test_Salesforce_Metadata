@@ -84,6 +84,10 @@
         <fullName>AdjustmentTargetType</fullName>
     </fields>
     <fields>
+        <fullName>AdjustmentTierId</fullName>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>AdjustmentType</fullName>
     </fields>
     <fields>

@@ -73,11 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_DevopsTestProviderSyncLog_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Test Provider Sync Logs</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>DevopsTestProvider</customTabListAdditionalFields>

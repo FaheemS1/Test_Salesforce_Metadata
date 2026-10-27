@@ -2,7 +2,7 @@
 <Role xmlns="http://soap.sforce.com/2006/04/metadata">
     <caseAccessLevel>Edit</caseAccessLevel>
     <contactAccessLevel>Edit</contactAccessLevel>
-    <description>Salesforce role for Senior Investigator in the Security and Access Model.</description>
+    <description>Salesforce role for Senior Investigator in the Security &amp; Access Model.</description>
     <mayForecastManagerShare>false</mayForecastManagerShare>
     <name>Senior Investigator</name>
     <opportunityAccessLevel>Edit</opportunityAccessLevel>

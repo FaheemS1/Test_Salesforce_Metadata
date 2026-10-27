@@ -89,11 +89,6 @@
         <fullName>PackageDirectory</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DevopsProject_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Devops Projects</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

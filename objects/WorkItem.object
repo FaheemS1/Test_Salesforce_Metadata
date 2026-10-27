@@ -107,6 +107,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>JiraExternalReference</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>LastSyncDate</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -142,11 +146,6 @@
         <fullName>Subject</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_WorkItem_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All WorkItems</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Subject</customTabListAdditionalFields>
         <customTabListAdditionalFields>DevopsProject</customTabListAdditionalFields>
