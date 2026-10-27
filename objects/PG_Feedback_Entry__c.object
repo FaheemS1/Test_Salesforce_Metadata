@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Feedback_Entry__c</fullName>
+    <label>Feedback Entry</label>
+    <pluralLabel>Feedback Entries</pluralLabel>
+    <nameField>
+        <label>Feedback Entry Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Subject__c</fullName>
+        <label>Subject</label>
+        <type>Text</type>
+        <length>120</length>
+        <description>Short summary of the feedback.</description>
+    </fields>
+    <fields>
+        <fullName>Comments__c</fullName>
+        <label>Comments</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+        <description>Holds the full feedback text.</description>
+    </fields>
+    <fields>
+        <fullName>SubmittedAt__c</fullName>
+        <label>Submitted At</label>
+        <type>DateTime</type>
+        <description>When the feedback was submitted.</description>
+    </fields>
+    <fields>
+        <fullName>IsFollowUpRequired__c</fullName>
+        <label>Is Follow Up Required</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Tracks whether a follow-up is needed.</description>
+    </fields>
+    <fields>
+        <fullName>Rating__c</fullName>
+        <label>Rating</label>
+        <type>Number</type>
+        <precision>2</precision>
+        <scale>0</scale>
+        <description>Numeric rating from 1 to 10.</description>
+    </fields>
+    <fields>
+        <fullName>Channel__c</fullName>
+        <label>Channel</label>
+        <type>Picklist</type>
+        <description>Submission channel, values in order: Web, Email, Phone, Chat.</description>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Web</fullName>
+                    <default>false</default>
+                    <label>Web</label>
+                </value>
+                <value>
+                    <fullName>Email</fullName>
+                    <default>false</default>
+                    <label>Email</label>
+                </value>
+                <value>
+                    <fullName>Phone</fullName>
+                    <default>false</default>
+                    <label>Phone</label>
+                </value>
+                <value>
+                    <fullName>Chat</fullName>
+                    <default>false</default>
+                    <label>Chat</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+</CustomObject>
