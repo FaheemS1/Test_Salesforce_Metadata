@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Target__c</fullName>
+    <label>Sales Target</label>
+    <pluralLabel>Sales Targets</pluralLabel>
+    <nameField>
+        <label>Sales Target Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>ST-{00000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <description>Quarterly sales targets and attainment actuals for one salesperson.</description>
+    <fields>
+        <fullName>CRM_User__c</fullName>
+        <label>CRM User</label>
+        <type>MasterDetail</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Sales_Targets</relationshipName>
+        <relationshipLabel>Sales Targets</relationshipLabel>
+        <required>true</required>
+    </fields>
+    <fields>
+        <fullName>Fiscal_Year__c</fullName>
+        <label>Fiscal Year</label>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Fiscal_Quarter__c</fullName>
+        <label>Fiscal Quarter</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Q1</fullName>
+                    <default>false</default>
+                    <label>Q1</label>
+                </value>
+                <value>
+                    <fullName>Q2</fullName>
+                    <default>false</default>
+                    <label>Q2</label>
+                </value>
+                <value>
+                    <fullName>Q3</fullName>
+                    <default>false</default>
+                    <label>Q3</label>
+                </value>
+                <value>
+                    <fullName>Q4</fullName>
+                    <default>false</default>
+                    <label>Q4</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Period_Start__c</fullName>
+        <label>Period Start</label>
+        <type>Date</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Period_End__c</fullName>
+        <label>Period End</label>
+        <type>Date</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Target_Key__c</fullName>
+        <label>Target Key</label>
+        <type>Text</type>
+        <length>80</length>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <caseSensitive>false</caseSensitive>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Meetings_Target__c</fullName>
+        <label>Meetings Target</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Leads_Target__c</fullName>
+        <label>Leads Target</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Opportunities_Target__c</fullName>
+        <label>Opportunities Target</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Pipeline_Target__c</fullName>
+        <label>Pipeline Target</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Closed_Won_Target__c</fullName>
+        <label>Closed Won Target</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Meetings_Actual__c</fullName>
+        <label>Meetings Actual</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Leads_Actual__c</fullName>
+        <label>Leads Actual</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Opportunities_Actual__c</fullName>
+        <label>Opportunities Actual</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Pipeline_Actual__c</fullName>
+        <label>Pipeline Actual</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Closed_Won_Actual__c</fullName>
+        <label>Closed Won Actual</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Actuals_As_Of__c</fullName>
+        <label>Actuals As Of</label>
+        <type>DateTime</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Draft</fullName>
+                    <default>true</default>
+                    <label>Draft</label>
+                </value>
+                <value>
+                    <fullName>Active</fullName>
+                    <default>false</default>
+                    <label>Active</label>
+                </value>
+                <value>
+                    <fullName>Closed</fullName>
+                    <default>false</default>
+                    <label>Closed</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Assigned_By__c</fullName>
+        <label>Assigned By</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Targets_Assigned</relationshipName>
+        <relationshipLabel>Targets Assigned</relationshipLabel>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Change_Reason__c</fullName>
+        <label>Change Reason</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+    </fields>
+</CustomObject>
