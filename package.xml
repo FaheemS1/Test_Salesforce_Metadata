@@ -346,6 +346,7 @@
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
         <members>PG_Feedback_Entry__c</members>
+        <members>PG_Inspection_Log__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
