@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Notification_Queue__c</fullName>
+    <label>Notification Queue</label>
+    <pluralLabel>Notification Queues</pluralLabel>
+    <nameField>
+        <label>Notification Queue Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Channel__c</fullName>
+        <label>Channel</label>
+        <type>Text</type>
+        <length>100</length>
+        <description>Identifies the delivery channel (e.g. email, SMS, webhook) for the notification.</description>
+    </fields>
+    <fields>
+        <fullName>Payload__c</fullName>
+        <label>Payload</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+        <description>Holds the notification content/body.</description>
+    </fields>
+    <fields>
+        <fullName>ScheduledAt__c</fullName>
+        <label>Scheduled At</label>
+        <type>DateTime</type>
+        <description>When the notification is due to be sent.</description>
+    </fields>
+    <fields>
+        <fullName>IsSent__c</fullName>
+        <label>Is Sent</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Tracks whether delivery has completed.</description>
+    </fields>
+    <fields>
+        <fullName>AttemptCount__c</fullName>
+        <label>Attempt Count</label>
+        <type>Number</type>
+        <precision>18</precision>
+        <scale>0</scale>
+        <description>Number of delivery attempts made.</description>
+    </fields>
+    <fields>
+        <fullName>Priority__c</fullName>
+        <label>Priority</label>
+        <type>Text</type>
+        <length>50</length>
+        <description>Free-text priority tag for queue ordering.</description>
+    </fields>
+    <description>This object is strictly standalone (no Lookup or Master-Detail relationships), has no picklist fields, and is intended for internal test/deployment validation in the PeelGuard (SpeakUpNex) program. All field API names and label values are preserved exactly as specified.</description>
+</CustomObject>
