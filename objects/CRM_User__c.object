@@ -37,4 +37,14 @@
         <type>Checkbox</type>
         <defaultValue>true</defaultValue>
     </fields>
+    <fields>
+        <fullName>Manager__c</fullName>
+        <label>Manager</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Direct_Reports</relationshipName>
+        <relationshipLabel>Direct Reports</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
 </CustomObject>
