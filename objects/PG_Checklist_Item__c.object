@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Checklist_Item__c</fullName>
+    <label>Checklist Item</label>
+    <pluralLabel>Checklist Items</pluralLabel>
+    <nameField>
+        <label>Checklist Item Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Title__c</fullName>
+        <label>Title</label>
+        <type>Text</type>
+        <length>150</length>
+        <description>Short title of the checklist item</description>
+    </fields>
+    <fields>
+        <fullName>Instructions__c</fullName>
+        <label>Instructions</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>4</visibleLines>
+        <description>Full instructions for the item</description>
+    </fields>
+    <fields>
+        <fullName>DueDate__c</fullName>
+        <label>Due Date</label>
+        <type>Date</type>
+        <description>The date the item is due</description>
+    </fields>
+    <fields>
+        <fullName>IsComplete__c</fullName>
+        <label>Is Complete</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>Tracks whether the item has been completed</description>
+    </fields>
+    <fields>
+        <fullName>EstimatedCost__c</fullName>
+        <label>Estimated Cost</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <description>Estimated cost to complete the item</description>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Open</fullName>
+                    <label>Open</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>In Progress</fullName>
+                    <label>In Progress</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Done</fullName>
+                    <label>Done</label>
+                    <default>false</default>
+                </value>
+                <value>
+                    <fullName>Cancelled</fullName>
+                    <label>Cancelled</label>
+                    <default>false</default>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+        <description>Lifecycle status, values in this order: Open, In Progress, Done, Cancelled</description>
+        <restrictedPicklist>true</restrictedPicklist>
+    </fields>
+</CustomObject>
