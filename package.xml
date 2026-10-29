@@ -915,6 +915,7 @@
         <members>EasternSalesTeam</members>
         <members>InstallationRepairServices</members>
         <members>MarketingTeam</members>
+        <members>PG_Test_Observer</members>
         <members>SVPCustomerServiceSupport</members>
         <members>SVPHumanResources</members>
         <members>SVPSalesMarketing</members>
