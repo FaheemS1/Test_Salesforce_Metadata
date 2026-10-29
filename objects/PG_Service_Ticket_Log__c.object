@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PG_Service_Ticket_Log__c</fullName>
+    <label>Service Ticket Log</label>
+    <pluralLabel>Service Ticket Logs</pluralLabel>
+    <nameField>
+        <label>Ticket Log Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>STL-{00000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <description>CustomObject for internal testing of deployed standalone service ticket logs. No Lookup or MasterDetail fields are defined in this CustomObject metadata (if any are later added they MUST include referenceTo and relationshipName and be listed in the description). Fields and value sets preserved as specified. No standard object changes. Fields include: Summary__c (Text, length 150), Resolution_Notes__c (Long Text Area, length 32768, visibleLines 5), Reported_At__c (DateTime), Reported_Time__c (Time), Is_Escalated__c (Checkbox, defaultValue false), Hours_Spent__c (Number, precision 5, scale 1), Billable_Amount__c (Currency, precision 18, scale 2), Site_Location__c (Location, scale 6, displayLocationInDecimal true), Ticket_Type__c (MultiselectPicklist). The Ticket_Type__c valueSet is defined inline with valueSetDefinition and restricted=true, with no sorted element anywhere under this CustomObject.</description>
+    <fields>
+        <fullName>Summary__c</fullName>
+        <label>Summary</label>
+        <type>Text</type>
+        <length>150</length>
+        <description>short summary of the ticket</description>
+    </fields>
+    <fields>
+        <fullName>Resolution_Notes__c</fullName>
+        <label>Resolution Notes</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>5</visibleLines>
+        <description>holds the resolution details</description>
+    </fields>
+    <fields>
+        <fullName>Reported_At__c</fullName>
+        <label>Reported At</label>
+        <type>DateTime</type>
+        <description>when the ticket was reported</description>
+    </fields>
+    <fields>
+        <fullName>Reported_Time__c</fullName>
+        <label>Reported Time</label>
+        <type>Time</type>
+        <description>time of day the issue was first noticed</description>
+    </fields>
+    <fields>
+        <fullName>Is_Escalated__c</fullName>
+        <label>Is Escalated</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>tracks whether the ticket was escalated</description>
+    </fields>
+    <fields>
+        <fullName>Hours_Spent__c</fullName>
+        <label>Hours Spent</label>
+        <type>Number</type>
+        <precision>5</precision>
+        <scale>1</scale>
+        <description>hours spent resolving the ticket</description>
+    </fields>
+    <fields>
+        <fullName>Billable_Amount__c</fullName>
+        <label>Billable Amount</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <description>amount billed for the ticket</description>
+    </fields>
+    <fields>
+        <fullName>Site_Location__c</fullName>
+        <label>Site Location</label>
+        <type>Location</type>
+        <scale>6</scale>
+        <displayLocationInDecimal>true</displayLocationInDecimal>
+        <description>latitude and longitude of the service site</description>
+    </fields>
+    <fields>
+        <fullName>Ticket_Type__c</fullName>
+        <label>Ticket Type</label>
+        <type>MultiselectPicklist</type>
+        <visibleLines>4</visibleLines>
+        <valueSet>
+            <valueSetDefinition>
+                <value>
+                    <fullName>Hardware</fullName>
+                    <default>false</default>
+                    <label>Hardware</label>
+                </value>
+                <value>
+                    <fullName>Software</fullName>
+                    <default>false</default>
+                    <label>Software</label>
+                </value>
+                <value>
+                    <fullName>Network</fullName>
+                    <default>false</default>
+                    <label>Network</label>
+                </value>
+                <value>
+                    <fullName>Access</fullName>
+                    <default>false</default>
+                    <label>Access</label>
+                </value>
+                <value>
+                    <fullName>Other</fullName>
+                    <default>false</default>
+                    <label>Other</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+        <description>ticket type/category with values defined inline, restricted to values listed herein; Hardware, Software, Network, Access, Other</description>
+    </fields>
+</CustomObject>
