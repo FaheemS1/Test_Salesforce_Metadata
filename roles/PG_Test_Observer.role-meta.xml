@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>PG_Test_Observer</name>
+    <description>Test observer role for pipeline validation. Reports to PG_Test_Coordinator.</description>
+    <parentRole>PG_Test_Coordinator</parentRole>
+</Role>
