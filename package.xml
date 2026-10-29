@@ -346,6 +346,7 @@
         <members>PaymentLineInvoice</members>
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
+        <members>PG_Diagnostic_Log__c</members>
         <members>PG_Service_Ticket_Log__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
