@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <commaSeparatedOauthScopes>Basic, Api, Full, RefreshToken, OpenID</commaSeparatedOauthScopes>
+    <externalClientApplication>PlatformNexConnect</externalClientApplication>
+    <isFirstPartyAppEnabled>false</isFirstPartyAppEnabled>
+    <label>PlatformNexConnect_oauth</label>
+    <oauthLink>00DAu00000L0fBn:888Au000000n5kv</oauthLink>
+</ExtlClntAppOauthSettings>
