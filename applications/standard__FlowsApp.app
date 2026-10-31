@@ -15,6 +15,11 @@
     <tabs>standard-EngagementSignal</tabs>
     <tabs>standard-ActionHub</tabs>
     <tabs>standard-FlowLogs</tabs>
+    <tabs>PG_Task_AI_Details__c</tabs>
+    <tabs>CaseIntakeValue__c</tabs>
+    <tabs>IntakeValue__c</tabs>
+    <tabs>IntakeValueLabel__c</tabs>
+    <tabs>standard-Tags</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>FlowsApp_UtilityBar</utilityBar>
 </CustomApplication>

@@ -135,10 +135,5 @@
     <fields>
         <fullName>Status</fullName>
     </fields>
-    <listViews>
-        <fullName>PaymentGateway</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All</label>
-    </listViews>
     <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

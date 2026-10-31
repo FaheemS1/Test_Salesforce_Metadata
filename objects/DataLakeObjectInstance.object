@@ -102,11 +102,6 @@
         <fullName>TotalRecords</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DataLakeObjectInstances</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Data Lake Objects</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Category</customTabListAdditionalFields>
         <customTabListAdditionalFields>Billable</customTabListAdditionalFields>

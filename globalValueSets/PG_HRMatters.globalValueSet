@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Bullying, harassment, or a poisoned work environment</fullName>
+        <default>false</default>
+        <label>Bullying, harassment, or a poisoned work environment</label>
+    </customValue>
+    <customValue>
+        <fullName>Sexual harassment</fullName>
+        <default>false</default>
+        <label>Sexual harassment</label>
+    </customValue>
+    <customValue>
+        <fullName>Discrimination (e.g., based on a protected ground)</fullName>
+        <default>false</default>
+        <label>Discrimination (e.g., based on a protected ground)</label>
+    </customValue>
+    <customValue>
+        <fullName>Workplace violence, threats, or intimidation</fullName>
+        <default>false</default>
+        <label>Workplace violence, threats, or intimidation</label>
+    </customValue>
+    <customValue>
+        <fullName>Code-of-conduct or professionalism concern between employees</fullName>
+        <default>false</default>
+        <label>Code-of-conduct or professionalism concern between employees</label>
+    </customValue>
+    <customValue>
+        <fullName>Conflict with a manager or supervisor</fullName>
+        <default>false</default>
+        <label>Conflict with a manager or supervisor</label>
+    </customValue>
+    <customValue>
+        <fullName>Conflict with a coworker</fullName>
+        <default>false</default>
+        <label>Conflict with a coworker</label>
+    </customValue>
+    <customValue>
+        <fullName>Discipline, performance management, or termination concern</fullName>
+        <default>false</default>
+        <label>Discipline, performance management, or termination concern</label>
+    </customValue>
+    <customValue>
+        <fullName>Pay, classification, hours, or scheduling concern</fullName>
+        <default>false</default>
+        <label>Pay, classification, hours, or scheduling concern</label>
+    </customValue>
+    <customValue>
+        <fullName>Accommodation (disability, religion, family status) or return-to-work</fullName>
+        <default>false</default>
+        <label>Accommodation (disability, religion, family status) or return-to-work</label>
+    </customValue>
+    <customValue>
+        <fullName>Workplace health &amp; safety concern</fullName>
+        <default>false</default>
+        <label>Workplace health &amp; safety concern</label>
+    </customValue>
+    <customValue>
+        <fullName>Another workplace concern</fullName>
+        <default>false</default>
+        <label>Another workplace concern</label>
+    </customValue>
+    <masterLabel>PG HR Matters</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

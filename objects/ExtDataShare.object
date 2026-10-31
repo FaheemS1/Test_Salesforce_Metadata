@@ -90,11 +90,6 @@
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_ExtDataShares</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Data Shares</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataShareStatus</customTabListAdditionalFields>
         <customTabListAdditionalFields>ObjectCount</customTabListAdditionalFields>

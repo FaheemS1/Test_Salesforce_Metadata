@@ -33,8 +33,14 @@
     <tabs>standard-report</tabs>
     <tabs>standard-Dashboard</tabs>
     <tabs>standard-UnstructuredData</tabs>
+    <tabs>standard-DataQuickAttribute</tabs>
     <tabs>standard-DataObjSecondaryIndex</tabs>
+    <tabs>standard-SemanticContext</tabs>
     <tabs>standard-KnowledgeSpace</tabs>
     <tabs>standard-DataCleanRoom</tabs>
+    <tabs>PG_Task_AI_Details__c</tabs>
+    <tabs>CaseIntakeValue__c</tabs>
+    <tabs>IntakeValue__c</tabs>
+    <tabs>IntakeValueLabel__c</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>

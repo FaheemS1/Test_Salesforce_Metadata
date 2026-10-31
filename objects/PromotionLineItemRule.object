@@ -3,6 +3,9 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
+        <fullName>AreSubcategoriesIncluded</fullName>
+    </fields>
+    <fields>
         <fullName>AssociatedReferenceId</fullName>
         <type>Lookup</type>
     </fields>

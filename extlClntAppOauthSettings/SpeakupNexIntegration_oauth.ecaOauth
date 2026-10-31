@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <commaSeparatedOauthScopes>Basic, Api, Full, RefreshToken, OpenID</commaSeparatedOauthScopes>
+    <externalClientApplication>SpeakupNexIntegration</externalClientApplication>
+    <isFirstPartyAppEnabled>false</isFirstPartyAppEnabled>
+    <label>SpeakupNexIntegration_oauth</label>
+    <oauthLink>00DdL0000105nFh:888dL000001pesT</oauthLink>
+</ExtlClntAppOauthSettings>

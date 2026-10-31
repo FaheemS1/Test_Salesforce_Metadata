@@ -8,7 +8,12 @@ https://platformnex-salesforce-frontend-dit1-174196373199.us-central1.run.app/au
 https://platformnex-salesforce-frontend-dit2-174196373199.us-central1.run.app/auth/salesforce/callback
 https://platformnex-salesforce-frontend-qa1-174196373199.us-central1.run.app/auth/salesforce/callback
 cursor://anysphere.cursor-mcp/oauth/callback
-http://localhost:4000/api/auth/callback</callbackUrl>
+http://localhost:4000/api/auth/callback
+https://forcenex.dit2.ivedha.dev/auth/salesforce/callback
+https://forcenex.dit1.ivedha.dev/auth/salesforce/callback
+https://forcenex.qa.ivedha.dev/auth/salesforce/callback
+https://forcenex.uat.ivedha.dev/auth/salesforce/callback
+https://forcenex.prod.ivedha.dev/auth/salesforce/callback</callbackUrl>
     <consumerKey>3MVG9GCMQoQ6rpzQwv5zOuNtAVEd7SLvxTuZOeb0lvC.o9UBF_7H_nsGNf9P36Xuqfc1yqPOYMgXyCExJsPea</consumerKey>
     <externalClientApplication>PlatformNexConnect</externalClientApplication>
     <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>

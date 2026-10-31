@@ -20,4 +20,12 @@
     <tabs>standard-Product2</tabs>
     <tabs>standard-report</tabs>
     <tabs>standard-Dashboard</tabs>
+    <tabs>PG_CaseAction__c</tabs>
+    <tabs>PG_Attachment__c</tabs>
+    <tabs>PG_ReturnCodeThread__c</tabs>
+    <tabs>PG_RiskFactor__c</tabs>
+    <tabs>PG_Task_AI_Details__c</tabs>
+    <tabs>CaseIntakeValue__c</tabs>
+    <tabs>IntakeValue__c</tabs>
+    <tabs>IntakeValueLabel__c</tabs>
 </CustomApplication>

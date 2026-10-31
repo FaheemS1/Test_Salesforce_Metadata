@@ -138,11 +138,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_Product_Catalogs_List_View</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Catalogs</label>
-    </listViews>
     <searchLayouts/>
     <sharingModel>Private</sharingModel>
 </CustomObject>

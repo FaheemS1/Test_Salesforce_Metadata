@@ -9,8 +9,24 @@
     <navType>Console</navType>
     <tabs>standard-WorkbenchHome</tabs>
     <tabs>standard-TestSuite</tabs>
+    <tabs>PG_Task_AI_Details__c</tabs>
+    <tabs>CaseIntakeValue__c</tabs>
+    <tabs>IntakeValue__c</tabs>
+    <tabs>IntakeValueLabel__c</tabs>
     <uiType>Lightning</uiType>
     <workspaceConfig>
+        <mappings>
+            <tab>CaseIntakeValue__c</tab>
+        </mappings>
+        <mappings>
+            <tab>IntakeValueLabel__c</tab>
+        </mappings>
+        <mappings>
+            <tab>IntakeValue__c</tab>
+        </mappings>
+        <mappings>
+            <tab>PG_Task_AI_Details__c</tab>
+        </mappings>
         <mappings>
             <tab>standard-TestSuite</tab>
         </mappings>

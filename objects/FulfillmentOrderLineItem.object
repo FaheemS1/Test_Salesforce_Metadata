@@ -95,10 +95,20 @@
     </fields>
     <fields>
         <fullName>FulfillmentOrderId</fullName>
+        <trackHistory>false</trackHistory>
         <type>MasterDetail</type>
     </fields>
     <fields>
+        <fullName>FulfillmentOrderLineItemNumber</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>GrossUnitPrice</fullName>
+    </fields>
+    <fields>
+        <fullName>InvoiceId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>IsReship</fullName>
@@ -113,6 +123,7 @@
     </fields>
     <fields>
         <fullName>OriginalQuantity</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>Product2Id</fullName>
@@ -120,16 +131,19 @@
     </fields>
     <fields>
         <fullName>Quantity</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>QuantityUnitOfMeasure</fullName>
     </fields>
     <fields>
         <fullName>RejectReason</fullName>
+        <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
     <fields>
         <fullName>RejectedQuantity</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>ReshipReason</fullName>
@@ -140,18 +154,21 @@
     </fields>
     <fields>
         <fullName>TotalAdjustmentAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalAdjustmentAmountWithTax</fullName>
     </fields>
     <fields>
         <fullName>TotalAdjustmentTaxAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalAmount</fullName>
     </fields>
     <fields>
         <fullName>TotalLineAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalLineAmountWithTax</fullName>

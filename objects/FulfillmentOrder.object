@@ -89,6 +89,7 @@
     <externalSharingModel>Private</externalSharingModel>
     <fields>
         <fullName>AccountId</fullName>
+        <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
     <fields>
@@ -106,6 +107,7 @@
     </fields>
     <fields>
         <fullName>FulfilledFromLocationId</fullName>
+        <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
     <fields>
@@ -122,6 +124,7 @@
     </fields>
     <fields>
         <fullName>InvoiceId</fullName>
+        <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
     <fields>
@@ -129,6 +132,7 @@
     </fields>
     <fields>
         <fullName>IsSuspended</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>ItemCount</fullName>
@@ -137,10 +141,15 @@
         <fullName>ProcessingTimeInMinutes</fullName>
     </fields>
     <fields>
+        <fullName>RoutingReference</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>StartFulfillmentDate</fullName>
     </fields>
     <fields>
         <fullName>Status</fullName>
+        <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
     <fields>
@@ -148,6 +157,7 @@
     </fields>
     <fields>
         <fullName>TotalAdjustmentAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalAdjustmentAmtWithTax</fullName>
@@ -157,9 +167,11 @@
     </fields>
     <fields>
         <fullName>TotalAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalDeliveryAdjustAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TotalDeliveryAdjustAmtWithTax</fullName>
@@ -187,21 +199,13 @@
     </fields>
     <fields>
         <fullName>TotalTaxAmount</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>Type</fullName>
+        <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
-    <listViews>
-        <fullName>all_fulfillment_orders</fullName>
-        <filterScope>Everything</filterScope>
-        <filters>
-            <field>IsArchived</field>
-            <operation>equals</operation>
-            <value>0</value>
-        </filters>
-        <label>All Fulfillment Orders</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>FulfilledToName</customTabListAdditionalFields>

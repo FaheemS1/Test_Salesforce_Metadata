@@ -27,6 +27,10 @@
         <fullName>AgentIntCapacityWhenDeclined</fullName>
     </fields>
     <fields>
+        <fullName>AgenticWorkerReferenceObjId</fullName>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>BotType</fullName>
     </fields>
     <fields>
@@ -49,6 +53,9 @@
     </fields>
     <fields>
         <fullName>DeclineReason</fullName>
+    </fields>
+    <fields>
+        <fullName>FinalStatusTime</fullName>
     </fields>
     <fields>
         <fullName>FlagIcon</fullName>
@@ -85,6 +92,9 @@
     </fields>
     <fields>
         <fullName>IsTransfer</fullName>
+    </fields>
+    <fields>
+        <fullName>IsTransferRequested</fullName>
     </fields>
     <fields>
         <fullName>LASessionId</fullName>
@@ -147,6 +157,9 @@
     </fields>
     <fields>
         <fullName>Status</fullName>
+    </fields>
+    <fields>
+        <fullName>StatusReason</fullName>
     </fields>
     <fields>
         <fullName>StatusSequence</fullName>

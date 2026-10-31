@@ -87,6 +87,20 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <fields>
+        <fullName>AIDrafted__c</fullName>
+        <defaultValue>false</defaultValue>
+        <description>AI drafts, analyst sends — never automatic</description>
+        <label>AI Drafted</label>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>AISummary__c</fullName>
+        <label>AI Summary</label>
+        <length>32768</length>
+        <type>LongTextArea</type>
+        <visibleLines>6</visibleLines>
+    </fields>
+    <fields>
         <fullName>AutomationType</fullName>
     </fields>
     <fields>

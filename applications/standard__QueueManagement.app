@@ -8,5 +8,9 @@
     <label>Queue Management</label>
     <navType>Standard</navType>
     <tabs>standard-Location</tabs>
+    <tabs>PG_Task_AI_Details__c</tabs>
+    <tabs>CaseIntakeValue__c</tabs>
+    <tabs>IntakeValue__c</tabs>
+    <tabs>IntakeValueLabel__c</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>
