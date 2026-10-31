@@ -1154,6 +1154,7 @@
         <members>CalendarView</members>
         <members>Campaign</members>
         <members>Case</members>
+        <members>CaseIntakeValue__c</members>
         <members>ChangeRequest</members>
         <members>CleanLeadBackup</members>
         <members>CommerceJobStatus</members>
@@ -1229,6 +1230,7 @@
         <members>Image</members>
         <members>Incident</members>
         <members>Individual</members>
+        <members>IntakeValue__c</members>
         <members>InventoryReservation</members>
         <members>Invoice</members>
         <members>Lead</members>
@@ -1368,15 +1370,23 @@
         <members>AssociatedLocation</members>
         <members>Campaign</members>
         <members>Case</members>
+        <members>CaseIntakeValue__c</members>
         <members>ChangeRequest</members>
         <members>Contact</members>
         <members>ContentDocument</members>
         <members>Contract</members>
         <members>Event</members>
         <members>Incident</members>
+        <members>IntakeValueLabel__c</members>
+        <members>IntakeValue__c</members>
         <members>Lead</members>
         <members>Opportunity</members>
         <members>Order</members>
+        <members>PG_Attachment__c</members>
+        <members>PG_CaseAction__c</members>
+        <members>PG_ReturnCodeThread__c</members>
+        <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <members>Problem</members>
         <members>ResourceAbsence</members>
         <members>ResourcePreference</members>
