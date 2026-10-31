@@ -288,8 +288,8 @@
         <members>Incident</members>
         <members>IncidentRelatedItem</members>
         <members>Individual</members>
-        <members>IntakeValueLabel__c</members>
         <members>IntakeValue__c</members>
+        <members>IntakeValueLabel__c</members>
         <members>InventoryItemReservation</members>
         <members>InventoryReservation</members>
         <members>Invoice</members>
@@ -336,11 +336,6 @@
         <members>OrgMetricScanSummary</members>
         <members>OutboundEngagementTemplate</members>
         <members>OutboundEngmtContentRsrc</members>
-        <members>PG_Attachment__c</members>
-        <members>PG_CaseAction__c</members>
-        <members>PG_ReturnCodeThread__c</members>
-        <members>PG_RiskFactor__c</members>
-        <members>PG_Task_AI_Details__c</members>
         <members>PartnerRole</members>
         <members>PartyConsent</members>
         <members>Payment</members>
@@ -354,6 +349,11 @@
         <members>PaymentLineInvoice</members>
         <members>PaymentMethod</members>
         <members>PendingServiceRouting</members>
+        <members>PG_Attachment__c</members>
+        <members>PG_CaseAction__c</members>
+        <members>PG_ReturnCodeThread__c</members>
+        <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <members>Pricebook2</members>
         <members>PricebookEntry</members>
         <members>PrivacyJobSession</members>
@@ -486,8 +486,8 @@
     </types>
     <types>
         <members>CaseIntakeValue__c-en_US</members>
-        <members>IntakeValueLabel__c-en_US</members>
         <members>IntakeValue__c-en_US</members>
+        <members>IntakeValueLabel__c-en_US</members>
         <members>PG_Attachment__c-en_US</members>
         <members>PG_CaseAction__c-en_US</members>
         <members>PG_ReturnCodeThread__c-en_US</members>
@@ -497,18 +497,18 @@
     </types>
     <types>
         <members>CaseIntakeValue__c</members>
-        <members>IntakeValueLabel__c</members>
-        <members>IntakeValue__c</members>
-        <members>PG_Attachment__c</members>
-        <members>PG_CaseAction__c</members>
-        <members>PG_ReturnCodeThread__c</members>
-        <members>PG_RiskFactor__c</members>
-        <members>PG_Task_AI_Details__c</members>
         <members>devedapp__Get_Started_Agentforce</members>
         <members>devedapp__Get_Started_Data_Cloud</members>
         <members>devedapp__Get_Started_MuleSoft</members>
         <members>devedapp__Get_Started_SFDX</members>
         <members>devedapp__Welcome</members>
+        <members>IntakeValue__c</members>
+        <members>IntakeValueLabel__c</members>
+        <members>PG_Attachment__c</members>
+        <members>PG_CaseAction__c</members>
+        <members>PG_ReturnCodeThread__c</members>
+        <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <name>CustomTab</name>
     </types>
     <types>
@@ -671,8 +671,8 @@
         <members>GuestUserAnomalyEventStore-Guest User Anomaly Event Store Layout</members>
         <members>Idea-Idea Layout</members>
         <members>Individual-Individual Layout</members>
-        <members>IntakeValueLabel__c-Intake Value Label Layout</members>
         <members>IntakeValue__c-Intake Value Layout</members>
+        <members>IntakeValueLabel__c-Intake Value Label Layout</members>
         <members>Invoice-Invoice Layout</members>
         <members>InvoiceLine-Invoice Line Layout</members>
         <members>Lead-Lead %28Marketing%29 Layout</members>
@@ -695,11 +695,6 @@
         <members>OpportunityLineItem-Opportunity Product Layout</members>
         <members>Order-Order Layout</members>
         <members>OrderItem-Order Product Layout</members>
-        <members>PG_Attachment__c-PG Attachment Layout</members>
-        <members>PG_CaseAction__c-PG Case Action Layout</members>
-        <members>PG_ReturnCodeThread__c-PG Return Code Thread Layout</members>
-        <members>PG_RiskFactor__c-PG Risk Factor Layout</members>
-        <members>PG_Task_AI_Details__c-Task AI Details Layout</members>
         <members>Payment-Payment Layout</members>
         <members>PaymentAuthAdjustment-Payment Authorization Adjustment Layout</members>
         <members>PaymentAuthorization-Payment Authorization Layout</members>
@@ -707,6 +702,11 @@
         <members>PaymentGatewayLog-Payment Gateway Log Layout</members>
         <members>PaymentGroup-Payment Group Layout</members>
         <members>PaymentLineInvoice-Payment Line Invoice Layout</members>
+        <members>PG_Attachment__c-PG Attachment Layout</members>
+        <members>PG_CaseAction__c-PG Case Action Layout</members>
+        <members>PG_ReturnCodeThread__c-PG Return Code Thread Layout</members>
+        <members>PG_RiskFactor__c-PG Risk Factor Layout</members>
+        <members>PG_Task_AI_Details__c-Task AI Details Layout</members>
         <members>Pricebook2-Price Book Layout</members>
         <members>PricebookEntry-Price Book Entry Layout</members>
         <members>ProcessException-Process Exception Layout</members>
@@ -875,10 +875,10 @@
         <members>MarketingProfile</members>
         <members>Minimum Access - API Only Integrations</members>
         <members>Minimum Access - Salesforce</members>
-        <members>PG_Integration_User</members>
         <members>Partner App Subscription User</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
+        <members>PG_Integration_User</members>
         <members>PlatformPortal</members>
         <members>Read Only</members>
         <members>Salesforce API Only System Integrations</members>
@@ -1377,8 +1377,8 @@
         <members>Contract</members>
         <members>Event</members>
         <members>Incident</members>
-        <members>IntakeValueLabel__c</members>
         <members>IntakeValue__c</members>
+        <members>IntakeValueLabel__c</members>
         <members>Lead</members>
         <members>Opportunity</members>
         <members>Order</members>

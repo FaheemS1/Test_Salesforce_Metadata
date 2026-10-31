@@ -1222,6 +1222,51 @@
         <type>LongTextArea</type>
         <visibleLines>5</visibleLines>
     </fields>
+    <fields>
+        <fullName>DetailsCorrected__c</fullName>
+        <label>Details Corrected</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>DetailsExtracted__c</fullName>
+        <label>Details Extracted</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>OutOfScope__c</fullName>
+        <label>Out Of Scope</label>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Yes</fullName>
+                    <default>false</default>
+                    <label>Yes</label>
+                </value>
+                <value>
+                    <fullName>No</fullName>
+                    <default>false</default>
+                    <label>No</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>OutOfScopeReason__c</fullName>
+        <label>Out Of Scope Reason</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>ValueOriginal__c</fullName>
+        <label>Value Original</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
     <listViews>
         <fullName>AllClosedCases</fullName>
         <columns>CASES.CASE_NUMBER</columns>
@@ -1296,9 +1341,9 @@
         <active>true</active>
         <description>Close disposition requires Rationale before save.</description>
         <errorConditionFormula>AND(
-ISPICKVAL(Disposition__c, &quot;Close&quot;),
-ISBLANK(Rationale__c)
-)</errorConditionFormula>
+        ISPICKVAL(Disposition__c, &quot;Close&quot;),
+        ISBLANK(Rationale__c)
+        )</errorConditionFormula>
         <errorDisplayField>Disposition__c</errorDisplayField>
         <errorMessage>Rationale is required before closing.</errorMessage>
     </validationRules>
@@ -1307,9 +1352,9 @@ ISBLANK(Rationale__c)
         <active>true</active>
         <description>Confirmed Classification requires Risk Band to be set (proxy for risk factor review).</description>
         <errorConditionFormula>AND(
-ConfirmedClass__c = TRUE,
-ISBLANK(TEXT(RiskBand__c))
-)</errorConditionFormula>
+        ConfirmedClass__c = TRUE,
+        ISBLANK(TEXT(RiskBand__c))
+        )</errorConditionFormula>
         <errorDisplayField>ConfirmedClass__c</errorDisplayField>
         <errorMessage>Risk Band must be set before confirming classification.</errorMessage>
     </validationRules>
@@ -1318,9 +1363,9 @@ ISBLANK(TEXT(RiskBand__c))
         <active>true</active>
         <description>COI must be cleared before recording any disposition.</description>
         <errorConditionFormula>AND(
-NOT(ISBLANK(TEXT(Disposition__c))),
-NOT(COICleared__c)
-)</errorConditionFormula>
+        NOT(ISBLANK(TEXT(Disposition__c))),
+        NOT(COICleared__c)
+        )</errorConditionFormula>
         <errorDisplayField>Disposition__c</errorDisplayField>
         <errorMessage>COI must be cleared before recording a disposition.</errorMessage>
     </validationRules>
@@ -1329,12 +1374,12 @@ NOT(COICleared__c)
         <active>true</active>
         <description>HR path requires a Named reporter with Contact On File confirmed. Blocks Fully Anonymous / Anonymous but Reachable and missing ContactOnFile__c (CASE-015).</description>
         <errorConditionFormula>AND(
-ISPICKVAL(Path__c, &quot;HR&quot;),
-OR(
-NOT(ISPICKVAL(ReporterType__c, &quot;Named&quot;)),
-NOT(ContactOnFile__c)
-)
-)</errorConditionFormula>
+        ISPICKVAL(Path__c, &quot;HR&quot;),
+        OR(
+        NOT(ISPICKVAL(ReporterType__c, &quot;Named&quot;)),
+        NOT(ContactOnFile__c)
+        )
+        )</errorConditionFormula>
         <errorDisplayField>Path__c</errorDisplayField>
         <errorMessage>HR path requires a Named reporter with Contact On File confirmed.</errorMessage>
     </validationRules>
