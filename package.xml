@@ -485,6 +485,25 @@
         <name>CustomObject</name>
     </types>
     <types>
+        <members>CaseIntakeValue__c-en_US</members>
+        <members>IntakeValueLabel__c-en_US</members>
+        <members>IntakeValue__c-en_US</members>
+        <members>PG_Attachment__c-en_US</members>
+        <members>PG_CaseAction__c-en_US</members>
+        <members>PG_ReturnCodeThread__c-en_US</members>
+        <members>PG_RiskFactor__c-en_US</members>
+        <members>PG_Task_AI_Details__c-en_US</members>
+        <name>CustomObjectTranslation</name>
+    </types>
+    <types>
+        <members>CaseIntakeValue__c</members>
+        <members>IntakeValueLabel__c</members>
+        <members>IntakeValue__c</members>
+        <members>PG_Attachment__c</members>
+        <members>PG_CaseAction__c</members>
+        <members>PG_ReturnCodeThread__c</members>
+        <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <members>devedapp__Get_Started_Agentforce</members>
         <members>devedapp__Get_Started_Data_Cloud</members>
         <members>devedapp__Get_Started_MuleSoft</members>
@@ -557,6 +576,13 @@
         <name>FlowDefinition</name>
     </types>
     <types>
+        <members>PG_Category</members>
+        <members>PG_HRDept</members>
+        <members>PG_HRMatters</members>
+        <members>PG_ProgramArea</members>
+        <name>GlobalValueSet</name>
+    </types>
+    <types>
         <members>DE Default</members>
         <name>HomePageLayout</name>
     </types>
@@ -603,6 +629,7 @@
         <members>Case-Case %28Support%29 Layout</members>
         <members>Case-Case Layout</members>
         <members>CaseClose-Close Case Layout</members>
+        <members>CaseIntakeValue__c-Case Intake Value Layout</members>
         <members>CaseMilestone-Case Milestone Layout</members>
         <members>CommunityMemberLayout-Community Member Layout</members>
         <members>ConsumptionRate-Consumption Rate Layout</members>
@@ -644,6 +671,8 @@
         <members>GuestUserAnomalyEventStore-Guest User Anomaly Event Store Layout</members>
         <members>Idea-Idea Layout</members>
         <members>Individual-Individual Layout</members>
+        <members>IntakeValueLabel__c-Intake Value Label Layout</members>
+        <members>IntakeValue__c-Intake Value Layout</members>
         <members>Invoice-Invoice Layout</members>
         <members>InvoiceLine-Invoice Line Layout</members>
         <members>Lead-Lead %28Marketing%29 Layout</members>
@@ -666,6 +695,11 @@
         <members>OpportunityLineItem-Opportunity Product Layout</members>
         <members>Order-Order Layout</members>
         <members>OrderItem-Order Product Layout</members>
+        <members>PG_Attachment__c-PG Attachment Layout</members>
+        <members>PG_CaseAction__c-PG Case Action Layout</members>
+        <members>PG_ReturnCodeThread__c-PG Return Code Thread Layout</members>
+        <members>PG_RiskFactor__c-PG Risk Factor Layout</members>
+        <members>PG_Task_AI_Details__c-Task AI Details Layout</members>
         <members>Payment-Payment Layout</members>
         <members>PaymentAuthAdjustment-Payment Authorization Adjustment Layout</members>
         <members>PaymentAuthorization-Payment Authorization Layout</members>

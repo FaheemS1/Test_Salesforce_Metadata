@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Case Intake Value</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Case Intake Values</value>
+    </caseValues>
+    <fields>
+        <label><!-- Case --></label>
+        <name>Case__c</name>
+        <relationshipLabel><!-- Case Intake Values --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Composite Key --></label>
+        <name>CompositeKey__c</name>
+    </fields>
+    <fields>
+        <label><!-- External Id --></label>
+        <name>ExternalId__c</name>
+    </fields>
+    <fields>
+        <label><!-- Intake Value --></label>
+        <name>IntakeValue__c</name>
+        <relationshipLabel><!-- Case Intake Values --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Is Primary --></label>
+        <name>IsPrimary__c</name>
+    </fields>
+    <fields>
+        <label><!-- English Label --></label>
+        <name>LabelEn__c</name>
+    </fields>
+    <fields>
+        <label><!-- Source --></label>
+        <name>Source__c</name>
+        <picklistValues>
+            <masterLabel>AISuggested</masterLabel>
+            <translation><!-- AISuggested --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Analyst</masterLabel>
+            <translation><!-- Analyst --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Reporter</masterLabel>
+            <translation><!-- Reporter --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Type --></label>
+        <name>Type__c</name>
+    </fields>
+    <layouts>
+        <layout>Case Intake Value Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
