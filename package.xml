@@ -152,6 +152,7 @@
         <members>CartValidationOutput</members>
         <members>Case</members>
         <members>CaseContactRole</members>
+        <members>CaseIntakeValue__c</members>
         <members>CaseMilestone</members>
         <members>CaseRelatedIssue</members>
         <members>ChangeRequest</members>
@@ -287,6 +288,8 @@
         <members>Incident</members>
         <members>IncidentRelatedItem</members>
         <members>Individual</members>
+        <members>IntakeValueLabel__c</members>
+        <members>IntakeValue__c</members>
         <members>InventoryItemReservation</members>
         <members>InventoryReservation</members>
         <members>Invoice</members>
@@ -333,6 +336,11 @@
         <members>OrgMetricScanSummary</members>
         <members>OutboundEngagementTemplate</members>
         <members>OutboundEngmtContentRsrc</members>
+        <members>PG_Attachment__c</members>
+        <members>PG_CaseAction__c</members>
+        <members>PG_ReturnCodeThread__c</members>
+        <members>PG_RiskFactor__c</members>
+        <members>PG_Task_AI_Details__c</members>
         <members>PartnerRole</members>
         <members>PartyConsent</members>
         <members>Payment</members>
@@ -765,6 +773,7 @@
         <members>devedapp__Developer_Edition</members>
         <members>Experience_Profile_Manager</members>
         <members>PG_API_Integration</members>
+        <members>PG_System_Admin_Read</members>
         <members>sfdcInternalInt__sfdc_platformmetabolism_slagent</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <name>PermissionSet</name>
@@ -832,6 +841,7 @@
         <members>MarketingProfile</members>
         <members>Minimum Access - API Only Integrations</members>
         <members>Minimum Access - Salesforce</members>
+        <members>PG_Integration_User</members>
         <members>Partner App Subscription User</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
