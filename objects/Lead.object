@@ -538,4 +538,12 @@
         <searchResultsAdditionalFields>CORE.USERS.ALIAS</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ReadWriteTransfer</sharingModel>
+    <validationRules>
+        <fullName>Lead_Email_Required_ValidationRule</fullName>
+        <active>true</active>
+        <description>Email is required on every Lead.</description>
+        <errorConditionFormula>ISBLANK(Email)</errorConditionFormula>
+        <errorDisplayField>Email</errorDisplayField>
+        <errorMessage>Email is required.</errorMessage>
+    </validationRules>
 </CustomObject>
