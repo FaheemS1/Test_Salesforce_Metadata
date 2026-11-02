@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_User__c</fullName>
+    <label>CRM User</label>
+    <pluralLabel>CRM Users</pluralLabel>
+    <nameField>
+        <label>CRM User Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Active__c</fullName>
+        <label>Active</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Email__c</fullName>
+        <label>Email</label>
+        <type>Email</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Entra_Object_Id__c</fullName>
+        <label>Entra Object ID</label>
+        <type>Text</type>
+        <length>36</length>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Role__c</fullName>
+        <label>Role</label>
+        <type>Text</type>
+        <length>80</length>
+        <required>false</required>
+    </fields>
+</CustomObject>
