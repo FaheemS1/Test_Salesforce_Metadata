@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
+        <members>CRM_StageTrackingHandler</members>
+        <members>CRM_StageTrackingHandlerTest</members>
         <members>devedapp__DeveloperEditionUtils</members>
         <members>devedapp__DeveloperEditionUtilsTest</members>
         <members>devedapp__PostInstallScript</members>
@@ -12,6 +14,11 @@
     <types>
         <members>apexEmailNotifications</members>
         <name>ApexEmailNotifications</name>
+    </types>
+    <types>
+        <members>CRM_LeadStageTrigger</members>
+        <members>CRM_OpportunityStageTrigger</members>
+        <name>ApexTrigger</name>
     </types>
     <types>
         <members>AppSwitcher</members>
