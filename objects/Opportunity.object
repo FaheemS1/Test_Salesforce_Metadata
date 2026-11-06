@@ -334,7 +334,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -371,7 +370,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -413,7 +411,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -464,7 +461,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -507,7 +503,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -534,7 +529,6 @@
         <type>Picklist</type>
         <required>false</required>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>

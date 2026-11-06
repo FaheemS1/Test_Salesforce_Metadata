@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Competitor__c</fullName>
+    <label>Opportunity Competitor</label>
+    <pluralLabel>Opportunity Competitors</pluralLabel>
+    <nameField>
+        <label>Opportunity Competitor Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Opportunity__c</fullName>
+        <label>Opportunity</label>
+        <type>Lookup</type>
+        <referenceTo>Opportunity</referenceTo>
+        <relationshipName>Competitor_Links</relationshipName>
+        <relationshipLabel>Competitor Links</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Competitor__c</fullName>
+        <label>Competitor</label>
+        <type>Lookup</type>
+        <referenceTo>Competitor__c</referenceTo>
+        <relationshipName>Opportunity_Links</relationshipName>
+        <relationshipLabel>Opportunity Links</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Outcome__c</fullName>
+        <label>Outcome</label>
+        <type>Text</type>
+        <length>80</length>
+        <required>false</required>
+    </fields>
+</CustomObject>

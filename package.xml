@@ -76,6 +76,7 @@
     </types>
     <types>
         <members>Account</members>
+        <members>Account_Relationship__c</members>
         <members>AccountContactRole</members>
         <members>Activity</members>
         <members>Address</members>
@@ -104,6 +105,7 @@
         <members>BatchJob</members>
         <members>BatchJobPart</members>
         <members>BatchJobPartFailedRecord</members>
+        <members>Bundle_Item__c</members>
         <members>BusinessBrand</members>
         <members>CalcMatrixColumnRange</members>
         <members>CalcProcStepRelationship</members>
@@ -132,6 +134,7 @@
         <members>CommSubscriptionChannelType</members>
         <members>CommSubscriptionConsent</members>
         <members>CommSubscriptionTiming</members>
+        <members>Competitor__c</members>
         <members>Contact</members>
         <members>ContactPointAddress</members>
         <members>ContactPointConsent</members>
@@ -145,11 +148,13 @@
         <members>Contract</members>
         <members>ContractContactRole</members>
         <members>ContractLineItem</members>
+        <members>CRM_Audit_Event__c</members>
         <members>CRM_Group__c</members>
         <members>CRM_User__c</members>
         <members>Customer</members>
         <members>DataUseLegalBasis</members>
         <members>DataUsePurpose</members>
+        <members>Delivery_Link__c</members>
         <members>DevopsActivityLog</members>
         <members>DevopsDeployComponent</members>
         <members>DevopsEnvDeployment</members>
@@ -188,6 +193,7 @@
         <members>ForecastingOwnerAdjustment</members>
         <members>ForecastingQuota</members>
         <members>ForecastingTypeToCategory</members>
+        <members>Group_Member__c</members>
         <members>Idea</members>
         <members>Image</members>
         <members>Incident</members>
@@ -211,6 +217,7 @@
         <members>MLModelFactor</members>
         <members>MLModelFactorComponent</members>
         <members>Opportunity</members>
+        <members>Opportunity_Competitor__c</members>
         <members>OpportunityCompetitor</members>
         <members>OpportunityContactRole</members>
         <members>OpportunityLineItem</members>
@@ -231,6 +238,7 @@
         <members>ProblemIncident</members>
         <members>ProblemRelatedItem</members>
         <members>ProcessException</members>
+        <members>Product_Bundle__c</members>
         <members>Product2</members>
         <members>ProductAttributeDefinition</members>
         <members>ProductCatalog</members>
@@ -255,6 +263,7 @@
         <members>ProfileSkillUser</members>
         <members>PromptAction</members>
         <members>PromptError</members>
+        <members>Qualification_Answer__c</members>
         <members>QuickText</members>
         <members>QuickTextUsage</members>
         <members>Quote</members>
@@ -266,9 +275,11 @@
         <members>RecordAlertActionableTarget</members>
         <members>RecordMergeHistory</members>
         <members>RelationshipGraphView</members>
+        <members>Report_Subscription__c</members>
         <members>ReportHierarchyObjectField</members>
         <members>RevenueAsyncOperation</members>
         <members>RevenueTransactionErrorLog</members>
+        <members>Sales_Target__c</members>
         <members>Scorecard</members>
         <members>ScorecardAssociation</members>
         <members>ScorecardMetric</members>

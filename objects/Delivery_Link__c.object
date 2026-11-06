@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Link__c</fullName>
+    <label>Delivery Link</label>
+    <pluralLabel>Delivery Links</pluralLabel>
+    <nameField>
+        <label>Delivery Link Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <fields>
+        <fullName>Account__c</fullName>
+        <label>Account</label>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+        <relationshipName>CRM_Delivery_Links</relationshipName>
+        <relationshipLabel>CRM Delivery Links</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Opportunity__c</fullName>
+        <label>Opportunity</label>
+        <type>Lookup</type>
+        <referenceTo>Opportunity</referenceTo>
+        <relationshipName>CRM_Delivery_Links</relationshipName>
+        <relationshipLabel>CRM Delivery Links</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>ServiceNex_Id__c</fullName>
+        <label>ServiceNex ID</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Text</type>
+        <length>80</length>
+        <required>false</required>
+    </fields>
+</CustomObject>

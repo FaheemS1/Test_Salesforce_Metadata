@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Target__c</fullName>
+    <label>Sales Target</label>
+    <pluralLabel>Sales Targets</pluralLabel>
+    <description>Quarterly sales targets and attainment actuals for one salesperson.</description>
+    <nameField>
+        <label>Sales Target Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>ST-{00000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <fields>
+        <fullName>CRM_User__c</fullName>
+        <label>CRM User</label>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipLabel>Sales Targets</relationshipLabel>
+        <relationshipName>Sales_Targets</relationshipName>
+        <type>MasterDetail</type>
+    </fields>
+    <fields>
+        <fullName>Fiscal_Year__c</fullName>
+        <label>Fiscal Year</label>
+        <precision>4</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Fiscal_Quarter__c</fullName>
+        <label>Fiscal Quarter</label>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Q1</fullName>
+                    <default>false</default>
+                    <label>Q1</label>
+                </value>
+                <value>
+                    <fullName>Q2</fullName>
+                    <default>false</default>
+                    <label>Q2</label>
+                </value>
+                <value>
+                    <fullName>Q3</fullName>
+                    <default>false</default>
+                    <label>Q3</label>
+                </value>
+                <value>
+                    <fullName>Q4</fullName>
+                    <default>false</default>
+                    <label>Q4</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Period_Start__c</fullName>
+        <label>Period Start</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Period_End__c</fullName>
+        <label>Period End</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Target_Key__c</fullName>
+        <caseSensitive>false</caseSensitive>
+        <externalId>true</externalId>
+        <label>Target Key</label>
+        <length>80</length>
+        <type>Text</type>
+        <unique>true</unique>
+    </fields>
+    <fields>
+        <fullName>Meetings_Target__c</fullName>
+        <label>Meetings Target</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Leads_Target__c</fullName>
+        <label>Leads Target</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Opportunities_Target__c</fullName>
+        <label>Opportunities Target</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Pipeline_Target__c</fullName>
+        <label>Pipeline Target</label>
+        <precision>18</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Closed_Won_Target__c</fullName>
+        <label>Closed Won Target</label>
+        <precision>18</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Meetings_Actual__c</fullName>
+        <label>Meetings Actual</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Leads_Actual__c</fullName>
+        <label>Leads Actual</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Opportunities_Actual__c</fullName>
+        <label>Opportunities Actual</label>
+        <precision>5</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Pipeline_Actual__c</fullName>
+        <label>Pipeline Actual</label>
+        <precision>18</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Closed_Won_Actual__c</fullName>
+        <label>Closed Won Actual</label>
+        <precision>18</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Actuals_As_Of__c</fullName>
+        <label>Actuals As Of</label>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Draft</fullName>
+                    <default>true</default>
+                    <label>Draft</label>
+                </value>
+                <value>
+                    <fullName>Active</fullName>
+                    <default>false</default>
+                    <label>Active</label>
+                </value>
+                <value>
+                    <fullName>Closed</fullName>
+                    <default>false</default>
+                    <label>Closed</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Assigned_By__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <label>Assigned By</label>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipLabel>Targets Assigned</relationshipLabel>
+        <relationshipName>Targets_Assigned</relationshipName>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Change_Reason__c</fullName>
+        <label>Change Reason</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+</CustomObject>
