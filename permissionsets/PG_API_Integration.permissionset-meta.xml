@@ -3,29 +3,38 @@
     <description>Permission set granting API access and object and field-level access across the PG Object Model.</description>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.ValueOriginal__c</field>
+        <field>Case.CallRecordings__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.OutOfScope__c</field>
+        <field>Case.CategoryHint__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.OutOfScopeReason__c</field>
+        <field>Case.MandateScreened__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.DetailsExtracted__c</field>
+        <field>Case.ProgramHint__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.DetailsCorrected__c</field>
+        <field>Case.ProgramsOriginal__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.TermsAccepted__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.WhenIsFuture__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <label>PG API Integration</label>
-    <license>SalesforceAPIIntegrationPsl</license>
 </PermissionSet>
