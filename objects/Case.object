@@ -819,6 +819,13 @@
             </valueSetDefinition>
         </valueSet>
     </fields>
+    <fields>
+        <fullName>DetailsSkipped__c</fullName>
+        <label>Details skipped by reporter</label>
+        <type>Text</type>
+        <length>255</length>
+        <description>semicolon-delimited list of topics the reporter skipped, for example when;who</description>
+    </fields>
     <listViews>
         <fullName>AllClosedCases</fullName>
         <columns>CASES.CASE_NUMBER</columns>
