@@ -10,18 +10,6 @@
     <deploymentStatus>Deployed</deploymentStatus>
     <sharingModel>Private</sharingModel>
     <fields>
-        <fullName>Active__c</fullName>
-        <label>Active</label>
-        <type>Checkbox</type>
-        <defaultValue>true</defaultValue>
-    </fields>
-    <fields>
-        <fullName>Email__c</fullName>
-        <label>Email</label>
-        <type>Email</type>
-        <required>false</required>
-    </fields>
-    <fields>
         <fullName>Entra_Object_Id__c</fullName>
         <label>Entra Object ID</label>
         <type>Text</type>
@@ -31,10 +19,32 @@
         <required>false</required>
     </fields>
     <fields>
+        <fullName>Email__c</fullName>
+        <label>Email</label>
+        <type>Email</type>
+        <required>false</required>
+    </fields>
+    <fields>
         <fullName>Role__c</fullName>
         <label>Role</label>
         <type>Text</type>
         <length>80</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Active__c</fullName>
+        <label>Active</label>
+        <type>Checkbox</type>
+        <defaultValue>true</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Manager__c</fullName>
+        <label>Manager</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Direct_Reports</relationshipName>
+        <relationshipLabel>Direct Reports</relationshipLabel>
+        <deleteConstraint>SetNull</deleteConstraint>
         <required>false</required>
     </fields>
 </CustomObject>
