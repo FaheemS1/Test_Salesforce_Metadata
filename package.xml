@@ -580,6 +580,7 @@
     </types>
     <types>
         <members>cases_Permisssion_Set</members>
+        <members>Internal_CRM_API_Integration</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
         <name>PermissionSet</name>
     </types>
