@@ -161,6 +161,7 @@
         <members>DevopsEnvDeploymentMbr</members>
         <members>DevopsEnvironment</members>
         <members>DevopsRequestInfo</members>
+        <members>Document_Link__c</members>
         <members>DuplicateRecordItem</members>
         <members>DuplicateRecordSet</members>
         <members>EmailMessage</members>
