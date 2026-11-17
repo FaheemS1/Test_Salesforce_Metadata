@@ -322,6 +322,316 @@
         <trackTrending>false</trackTrending>
         <type>Picklist</type>
     </fields>
+    <fields>
+        <fullName>Start_Date__c</fullName>
+        <label>Start Date</label>
+        <type>Date</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Deal_Status__c</fullName>
+        <label>Deal Status</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Open</fullName>
+                    <default>false</default>
+                    <label>Open</label>
+                </value>
+                <value>
+                    <fullName>Won</fullName>
+                    <default>false</default>
+                    <label>Won</label>
+                </value>
+                <value>
+                    <fullName>Lost</fullName>
+                    <default>false</default>
+                    <label>Lost</label>
+                </value>
+                <value>
+                    <fullName>Deferred</fullName>
+                    <default>false</default>
+                    <label>Deferred</label>
+                </value>
+                <value>
+                    <fullName>Archived</fullName>
+                    <default>false</default>
+                    <label>Archived</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Won_Reason__c</fullName>
+        <label>Won Reason</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Existing client</fullName>
+                    <default>false</default>
+                    <label>Existing client</label>
+                </value>
+                <value>
+                    <fullName>Partner supported</fullName>
+                    <default>false</default>
+                    <label>Partner supported</label>
+                </value>
+                <value>
+                    <fullName>Referral from other client</fullName>
+                    <default>false</default>
+                    <label>Referral from other client</label>
+                </value>
+                <value>
+                    <fullName>Pricing/terms</fullName>
+                    <default>false</default>
+                    <label>Pricing/terms</label>
+                </value>
+                <value>
+                    <fullName>Good relationship</fullName>
+                    <default>false</default>
+                    <label>Good relationship</label>
+                </value>
+                <value>
+                    <fullName>iVedha reputation</fullName>
+                    <default>false</default>
+                    <label>iVedha reputation</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Lost_Reason__c</fullName>
+        <label>Lost Reason</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Pricing</fullName>
+                    <default>false</default>
+                    <label>Pricing</label>
+                </value>
+                <value>
+                    <fullName>Could not meet client timeline</fullName>
+                    <default>false</default>
+                    <label>Could not meet client timeline</label>
+                </value>
+                <value>
+                    <fullName>Competition</fullName>
+                    <default>false</default>
+                    <label>Competition</label>
+                </value>
+                <value>
+                    <fullName>Lack of partner support</fullName>
+                    <default>false</default>
+                    <label>Lack of partner support</label>
+                </value>
+                <value>
+                    <fullName>Could not fulfil requirements</fullName>
+                    <default>false</default>
+                    <label>Could not fulfil requirements</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Stage_Entered_Date__c</fullName>
+        <label>Stage Entered Date</label>
+        <type>DateTime</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Score__c</fullName>
+        <label>Qualification Score</label>
+        <type>Number</type>
+        <precision>2</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Score_Alignment__c</fullName>
+        <label>Score Alignment</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Aligned</fullName>
+                    <default>false</default>
+                    <label>Aligned</label>
+                </value>
+                <value>
+                    <fullName>Ahead</fullName>
+                    <default>false</default>
+                    <label>Ahead</label>
+                </value>
+                <value>
+                    <fullName>Behind</fullName>
+                    <default>false</default>
+                    <label>Behind</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Section_Status_JSON__c</fullName>
+        <label>Section Status JSON</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Risk_Statements__c</fullName>
+        <label>Risk Statements</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Payment_Terms__c</fullName>
+        <label>Payment Terms</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>OTC</fullName>
+                    <default>false</default>
+                    <label>OTC</label>
+                </value>
+                <value>
+                    <fullName>MRC</fullName>
+                    <default>false</default>
+                    <label>MRC</label>
+                </value>
+                <value>
+                    <fullName>T&amp;M</fullName>
+                    <default>false</default>
+                    <label>T&amp;M</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Billing_Frequency__c</fullName>
+        <label>Billing Frequency</label>
+        <type>Picklist</type>
+        <required>false</required>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Monthly</fullName>
+                    <default>false</default>
+                    <label>Monthly</label>
+                </value>
+                <value>
+                    <fullName>Quarterly</fullName>
+                    <default>false</default>
+                    <label>Quarterly</label>
+                </value>
+                <value>
+                    <fullName>Annual</fullName>
+                    <default>false</default>
+                    <label>Annual</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Contract_Term_Months__c</fullName>
+        <label>Contract Term Months</label>
+        <type>Number</type>
+        <precision>6</precision>
+        <scale>0</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Recurring_Revenue_Amount__c</fullName>
+        <label>Recurring Revenue Amount</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Annual_Recurring_Revenue__c</fullName>
+        <label>Annual Recurring Revenue</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Deal_Registration__c</fullName>
+        <label>Deal Registration</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Managed_By__c</fullName>
+        <label>Managed By</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Opportunities_Managed</relationshipName>
+        <relationshipLabel>Opportunities Managed</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Created_By_CRM__c</fullName>
+        <label>Created By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Opportunities_Created</relationshipName>
+        <relationshipLabel>Opportunities Created</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Last_Modified_By_CRM__c</fullName>
+        <label>Last Modified By CRM</label>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Opportunities_Modified</relationshipName>
+        <relationshipLabel>Opportunities Modified</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Next_Step_Text__c</fullName>
+        <label>Next Step</label>
+        <type>Text</type>
+        <length>255</length>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Next_Step_Date__c</fullName>
+        <label>Next Step Date</label>
+        <type>Date</type>
+        <required>false</required>
+    </fields>
+    <fields>
+        <fullName>Rolldog_Id__c</fullName>
+        <label>Rolldog ID</label>
+        <type>Text</type>
+        <length>255</length>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <required>false</required>
+    </fields>
     <listViews>
         <fullName>AllOpportunities</fullName>
         <columns>OPPORTUNITY.NAME</columns>

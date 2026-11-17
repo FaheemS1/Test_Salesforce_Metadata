@@ -369,6 +369,137 @@
         <fullName>Website</fullName>
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
+    <fields>
+        <fullName>Account_Status__c</fullName>
+        <label>Account Status</label>
+        <required>false</required>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Active</fullName>
+                    <default>false</default>
+                    <label>Active</label>
+                </value>
+                <value>
+                    <fullName>Inactive</fullName>
+                    <default>false</default>
+                    <label>Inactive</label>
+                </value>
+            </valueSetDefinition>
+            <restricted>true</restricted>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Is_Individual__c</fullName>
+        <label>Is Individual</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Account_Background__c</fullName>
+        <label>Account Background</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Email__c</fullName>
+        <label>Email</label>
+        <required>false</required>
+        <type>Email</type>
+    </fields>
+    <fields>
+        <fullName>LinkedIn__c</fullName>
+        <label>LinkedIn</label>
+        <required>false</required>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>X__c</fullName>
+        <label>X</label>
+        <required>false</required>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>Facebook__c</fullName>
+        <label>Facebook</label>
+        <required>false</required>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>Instagram__c</fullName>
+        <label>Instagram</label>
+        <required>false</required>
+        <type>Url</type>
+    </fields>
+    <fields>
+        <fullName>Managed_By__c</fullName>
+        <label>Managed By</label>
+        <required>false</required>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Accounts_Managed</relationshipName>
+        <relationshipLabel>Accounts Managed</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Created_By_CRM__c</fullName>
+        <label>Created By CRM</label>
+        <required>false</required>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Accounts_Created</relationshipName>
+        <relationshipLabel>Accounts Created</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Last_Modified_By_CRM__c</fullName>
+        <label>Last Modified By CRM</label>
+        <required>false</required>
+        <type>Lookup</type>
+        <referenceTo>CRM_User__c</referenceTo>
+        <relationshipName>Accounts_Modified</relationshipName>
+        <relationshipLabel>Accounts Modified</relationshipLabel>
+        <deleteConstraint>Restrict</deleteConstraint>
+    </fields>
+    <fields>
+        <fullName>Total_Business_Won__c</fullName>
+        <label>Total Business Won</label>
+        <required>false</required>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+    </fields>
+    <fields>
+        <fullName>Last_Communication_Date__c</fullName>
+        <label>Last Communication Date</label>
+        <required>false</required>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Contract_Renewal_Date__c</fullName>
+        <label>Contract Renewal Date</label>
+        <required>false</required>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Contract_Terms__c</fullName>
+        <label>Contract Terms</label>
+        <type>LongTextArea</type>
+        <length>32768</length>
+        <visibleLines>6</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Rolldog_Id__c</fullName>
+        <label>Rolldog ID</label>
+        <required>false</required>
+        <type>Text</type>
+        <length>255</length>
+        <unique>true</unique>
+        <externalId>true</externalId>
+    </fields>
     <listViews>
         <fullName>AllAccounts</fullName>
         <columns>ACCOUNT.NAME</columns>
