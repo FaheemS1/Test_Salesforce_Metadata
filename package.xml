@@ -619,6 +619,7 @@
         <members>Customer Community Plus User</members>
         <members>Guest License User</members>
         <members>Identity User</members>
+        <members>Internal_CRM_API_Integration</members>
         <members>MarketingProfile</members>
         <members>Minimum Access - API Only Integrations</members>
         <members>Minimum Access - Salesforce</members>
