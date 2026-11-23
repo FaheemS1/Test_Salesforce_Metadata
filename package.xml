@@ -836,6 +836,7 @@
         <members>Partner App Subscription User</members>
         <members>Partner Community Login User</members>
         <members>Partner Community User</members>
+        <members>PG_Auditor</members>
         <members>PlatformPortal</members>
         <members>Read Only</members>
         <members>Salesforce API Only System Integrations</members>
