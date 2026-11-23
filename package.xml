@@ -1351,6 +1351,7 @@
         <name>Translations</name>
     </types>
     <types>
+        <members>Case.Case_ExpNonNegative_ValidationRule</members>
         <members>Case.Case_ReviewDueRequired_ValidationRule</members>
         <name>ValidationRule</name>
     </types>

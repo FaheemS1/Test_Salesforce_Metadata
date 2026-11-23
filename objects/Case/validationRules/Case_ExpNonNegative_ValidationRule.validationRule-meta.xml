@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Exposure amount must be zero or greater when provided.</description>
+    <errorConditionFormula>PG_ExposureAmount__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>PG_ExposureAmount__c</errorDisplayField>
+    <errorMessage>Exposure amount cannot be negative.</errorMessage>
+    <fullName>ExpNonNegative</fullName>
+</ValidationRule>
