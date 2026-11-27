@@ -546,4 +546,12 @@
         <errorDisplayField>Email</errorDisplayField>
         <errorMessage>Email is required.</errorMessage>
     </validationRules>
+    <validationRules>
+        <fullName>Lead_CRM_Lead_Type_Immutable_ValidationRule</fullName>
+        <active>true</active>
+        <description>Reject updates where Lead_Type__c is changed after record creation.</description>
+        <errorConditionFormula>AND(NOT(ISNEW()), ISCHANGED(Lead_Type__c))</errorConditionFormula>
+        <errorDisplayField>Lead_Type__c</errorDisplayField>
+        <errorMessage>Lead type cannot be changed after creation.</errorMessage>
+    </validationRules>
 </CustomObject>
