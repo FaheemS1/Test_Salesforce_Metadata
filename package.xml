@@ -1112,6 +1112,7 @@
         <members>CalendarView</members>
         <members>Campaign</members>
         <members>Case</members>
+        <members>Case.Intake_Queue_To_Investigators</members>
         <members>ChangeRequest</members>
         <members>CleanLeadBackup</members>
         <members>CommerceJobStatus</members>
