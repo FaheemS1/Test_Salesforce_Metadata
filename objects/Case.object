@@ -1354,6 +1354,27 @@
         <length>255</length>
         <description>Purpose: a semicolon-delimited list of topics the reporter skipped, for example when;who.</description>
     </fields>
+    <fields>
+        <fullName>DetailContradictions__c</fullName>
+        <label>Detail Contradictions</label>
+        <length>32768</length>
+        <trackFeedHistory>false</trackFeedHistory>
+        <trackHistory>false</trackHistory>
+        <type>LongTextArea</type>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>DetailsAcknowledged__c</fullName>
+        <label>Details Acknowledged</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>DetailsContradicted__c</fullName>
+        <label>Details Contradicted</label>
+        <length>255</length>
+        <type>Text</type>
+    </fields>
     <listViews>
         <fullName>AllClosedCases</fullName>
         <columns>CASES.CASE_NUMBER</columns>
