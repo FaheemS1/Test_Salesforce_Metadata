@@ -419,42 +419,36 @@
     </fields>
     <fields>
         <fullName>Existing_Client__c</fullName>
-        <defaultValue>false</defaultValue>
-        <description>set by the duplicate-match flow</description>
         <label>Existing Client</label>
         <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>set by the duplicate-match flow</description>
     </fields>
     <fields>
         <fullName>Lead_Score__c</fullName>
-        <description>set by the scoring flow</description>
         <label>Lead Score</label>
+        <type>Number</type>
         <precision>3</precision>
         <scale>0</scale>
-        <type>Number</type>
+        <description>set by the scoring flow</description>
     </fields>
     <fields>
         <fullName>Legal_Entity_Type__c</fullName>
         <label>Legal Entity Type</label>
         <type>Picklist</type>
-        <valueSet>
-            <valueSetName>Legal_Entity_Type</valueSetName>
-        </valueSet>
     </fields>
     <fields>
         <fullName>Product_Interest__c</fullName>
         <label>Product Interest</label>
         <type>MultiselectPicklist</type>
-        <valueSet>
-            <valueSetName>Product_Interest</valueSetName>
-        </valueSet>
         <visibleLines>4</visibleLines>
     </fields>
     <fields>
         <fullName>SMS_Opt_In__c</fullName>
-        <defaultValue>false</defaultValue>
-        <description>maps to Contact on conversion</description>
         <label>SMS Opt-In</label>
         <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>maps to Contact on conversion</description>
     </fields>
     <listViews>
         <fullName>AllOpenLeads</fullName>

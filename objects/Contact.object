@@ -534,24 +534,25 @@
     </fields>
     <fields>
         <fullName>SMS_Opt_In__c</fullName>
-        <defaultValue>false</defaultValue>
-        <description>required before any outbound SMS</description>
         <label>SMS Opt-In</label>
-        <trackHistory>true</trackHistory>
         <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <trackHistory>false</trackHistory>
+        <description>required before any outbound SMS</description>
     </fields>
     <fields>
         <fullName>SMS_Opt_In_Date__c</fullName>
-        <description>set by flow</description>
         <label>SMS Opt-In Date</label>
-        <trackHistory>true</trackHistory>
         <type>DateTime</type>
+        <trackHistory>false</trackHistory>
+        <description>set by flow</description>
     </fields>
     <fields>
         <fullName>SMS_Opt_In_Source__c</fullName>
         <label>SMS Opt-In Source</label>
-        <trackHistory>true</trackHistory>
         <type>Picklist</type>
+        <trackHistory>false</trackHistory>
+        <description>trackHistory: false</description>
         <valueSet>
             <valueSetDefinition>
                 <sorted>false</sorted>
@@ -580,10 +581,10 @@
     </fields>
     <fields>
         <fullName>Security_Phrase_Set__c</fullName>
-        <defaultValue>false</defaultValue>
-        <description>the phrase itself stays in the core system</description>
         <label>Security Phrase Set</label>
         <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>the phrase itself stays in the core system</description>
     </fields>
     <listViews>
         <fullName>AllContacts</fullName>
