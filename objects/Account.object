@@ -369,6 +369,170 @@
         <fullName>Website</fullName>
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
+    <fields>
+        <fullName>Client_Tier__c</fullName>
+        <label>Client Tier</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Business Banking</fullName>
+                    <default>false</default>
+                    <label>Business Banking</label>
+                </value>
+                <value>
+                    <fullName>Middle Market</fullName>
+                    <default>false</default>
+                    <label>Middle Market</label>
+                </value>
+                <value>
+                    <fullName>Corporate</fullName>
+                    <default>false</default>
+                    <label>Corporate</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Core_Customer_ID__c</fullName>
+        <externalId>true</externalId>
+        <label>Core Customer ID</label>
+        <length>20</length>
+        <type>Text</type>
+        <unique>true</unique>
+    </fields>
+    <fields>
+        <fullName>Customer_Risk_Rating__c</fullName>
+        <label>Customer Risk Rating</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetName>Risk_Rating</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Date_Established__c</fullName>
+        <label>Date Established</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Do_Not_Solicit__c</fullName>
+        <defaultValue>false</defaultValue>
+        <label>Do Not Solicit</label>
+        <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>KYC_Status__c</fullName>
+        <defaultValue>"Not Started"</defaultValue>
+        <description>set by flow only</description>
+        <label>KYC Status</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Not Started</fullName>
+                    <default>true</default>
+                    <label>Not Started</label>
+                </value>
+                <value>
+                    <fullName>In Review</fullName>
+                    <default>false</default>
+                    <label>In Review</label>
+                </value>
+                <value>
+                    <fullName>Approved</fullName>
+                    <default>false</default>
+                    <label>Approved</label>
+                </value>
+                <value>
+                    <fullName>Refresh Due</fullName>
+                    <default>false</default>
+                    <label>Refresh Due</label>
+                </value>
+                <value>
+                    <fullName>Rejected</fullName>
+                    <default>false</default>
+                    <label>Rejected</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Legal_Entity_Type__c</fullName>
+        <label>Legal Entity Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetName>Legal_Entity_Type</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Next_KYC_Review_Date__c</fullName>
+        <description>set by flow (High 12 months, Medium 24, Low 36)</description>
+        <label>Next KYC Review Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>OFAC_Screening_Status__c</fullName>
+        <label>OFAC Screening Status</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Not Screened</fullName>
+                    <default>false</default>
+                    <label>Not Screened</label>
+                </value>
+                <value>
+                    <fullName>Clear</fullName>
+                    <default>false</default>
+                    <label>Clear</label>
+                </value>
+                <value>
+                    <fullName>Potential Match</fullName>
+                    <default>false</default>
+                    <label>Potential Match</label>
+                </value>
+                <value>
+                    <fullName>Confirmed Match</fullName>
+                    <default>false</default>
+                    <label>Confirmed Match</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Open_Complaints__c</fullName>
+        <defaultValue>0</defaultValue>
+        <description>maintained by flow</description>
+        <label>Open Complaints</label>
+        <precision>4</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>State_of_Formation__c</fullName>
+        <label>State of Formation</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetName>US_States</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Tax_ID__c</fullName>
+        <description>DM1, DM8</description>
+        <label>Tax ID (EIN)</label>
+        <length>9</length>
+        <maskChar>asterisk</maskChar>
+        <maskType>lastFour</maskType>
+        <trackHistory>true</trackHistory>
+        <type>EncryptedText</type>
+    </fields>
     <listViews>
         <fullName>AllAccounts</fullName>
         <columns>ACCOUNT.NAME</columns>
