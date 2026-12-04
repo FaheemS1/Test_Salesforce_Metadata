@@ -405,6 +405,278 @@
         <trackTrending>false</trackTrending>
         <type>Picklist</type>
     </fields>
+    <fields>
+        <fullName>Caller_Verified__c</fullName>
+        <defaultValue>false</defaultValue>
+        <description>set only by the verification flow</description>
+        <label>Caller Verified</label>
+        <trackHistory>true</trackHistory>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>Complaint_Category__c</fullName>
+        <label>Complaint Category</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Fees and Pricing</fullName>
+                    <default>false</default>
+                    <label>Fees and Pricing</label>
+                </value>
+                <value>
+                    <fullName>Service Quality</fullName>
+                    <default>false</default>
+                    <label>Service Quality</label>
+                </value>
+                <value>
+                    <fullName>Product Disclosure</fullName>
+                    <default>false</default>
+                    <label>Product Disclosure</label>
+                </value>
+                <value>
+                    <fullName>Fair Lending</fullName>
+                    <default>false</default>
+                    <label>Fair Lending</label>
+                </value>
+                <value>
+                    <fullName>Privacy</fullName>
+                    <default>false</default>
+                    <label>Privacy</label>
+                </value>
+                <value>
+                    <fullName>Fraud Handling</fullName>
+                    <default>false</default>
+                    <label>Fraud Handling</label>
+                </value>
+                <value>
+                    <fullName>Other</fullName>
+                    <default>false</default>
+                    <label>Other</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Complaint_Source__c</fullName>
+        <label>Complaint Source</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Client Direct</fullName>
+                    <default>false</default>
+                    <label>Client Direct</label>
+                </value>
+                <value>
+                    <fullName>Regulator</fullName>
+                    <default>false</default>
+                    <label>Regulator</label>
+                </value>
+                <value>
+                    <fullName>Executive Office</fullName>
+                    <default>false</default>
+                    <label>Executive Office</label>
+                </value>
+                <value>
+                    <fullName>Social Media</fullName>
+                    <default>false</default>
+                    <label>Social Media</label>
+                </value>
+                <value>
+                    <fullName>Legal</fullName>
+                    <default>false</default>
+                    <label>Legal</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Monetary_Relief__c</fullName>
+        <label>Monetary Relief</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Regulatory_Complaint__c</fullName>
+        <defaultValue>false</defaultValue>
+        <description>true when Source = Regulator, set by flow</description>
+        <label>Regulatory Complaint</label>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>Resolution_Summary__c</fullName>
+        <label>Resolution Summary</label>
+        <length>5000</length>
+        <type>LongTextArea</type>
+        <visibleLines>5</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Root_Cause__c</fullName>
+        <label>Root Cause</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Bank Error</fullName>
+                    <default>false</default>
+                    <label>Bank Error</label>
+                </value>
+                <value>
+                    <fullName>Process Gap</fullName>
+                    <default>false</default>
+                    <label>Process Gap</label>
+                </value>
+                <value>
+                    <fullName>System Issue</fullName>
+                    <default>false</default>
+                    <label>System Issue</label>
+                </value>
+                <value>
+                    <fullName>Third Party</fullName>
+                    <default>false</default>
+                    <label>Third Party</label>
+                </value>
+                <value>
+                    <fullName>Client Misunderstanding</fullName>
+                    <default>false</default>
+                    <label>Client Misunderstanding</label>
+                </value>
+                <value>
+                    <fullName>No Error Found</fullName>
+                    <default>false</default>
+                    <label>No Error Found</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Sub_Type__c</fullName>
+        <label>Sub-Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Payments&gt;Wire Transfer</fullName>
+                    <default>false</default>
+                    <label>Payments&gt;Wire Transfer</label>
+                </value>
+                <value>
+                    <fullName>Payments&gt;ACH Return</fullName>
+                    <default>false</default>
+                    <label>Payments&gt;ACH Return</label>
+                </value>
+                <value>
+                    <fullName>Payments&gt;Stop Payment</fullName>
+                    <default>false</default>
+                    <label>Payments&gt;Stop Payment</label>
+                </value>
+                <value>
+                    <fullName>Account Maintenance&gt;Signer Change</fullName>
+                    <default>false</default>
+                    <label>Account Maintenance&gt;Signer Change</label>
+                </value>
+                <value>
+                    <fullName>Account Maintenance&gt;Address Change</fullName>
+                    <default>false</default>
+                    <label>Account Maintenance&gt;Address Change</label>
+                </value>
+                <value>
+                    <fullName>Account Maintenance&gt;Statement Copy</fullName>
+                    <default>false</default>
+                    <label>Account Maintenance&gt;Statement Copy</label>
+                </value>
+                <value>
+                    <fullName>Online Banking&gt;Password Reset</fullName>
+                    <default>false</default>
+                    <label>Online Banking&gt;Password Reset</label>
+                </value>
+                <value>
+                    <fullName>Online Banking&gt;User Entitlement</fullName>
+                    <default>false</default>
+                    <label>Online Banking&gt;User Entitlement</label>
+                </value>
+                <value>
+                    <fullName>Online Banking&gt;Token Issue</fullName>
+                    <default>false</default>
+                    <label>Online Banking&gt;Token Issue</label>
+                </value>
+                <value>
+                    <fullName>Treasury Service&gt;Positive Pay Exception</fullName>
+                    <default>false</default>
+                    <label>Treasury Service&gt;Positive Pay Exception</label>
+                </value>
+                <value>
+                    <fullName>Treasury Service&gt;Lockbox Query</fullName>
+                    <default>false</default>
+                    <label>Treasury Service&gt;Lockbox Query</label>
+                </value>
+                <value>
+                    <fullName>Treasury Service&gt;RDC Issue</fullName>
+                    <default>false</default>
+                    <label>Treasury Service&gt;RDC Issue</label>
+                </value>
+                <value>
+                    <fullName>Loan Servicing&gt;Payoff Quote</fullName>
+                    <default>false</default>
+                    <label>Loan Servicing&gt;Payoff Quote</label>
+                </value>
+                <value>
+                    <fullName>Loan Servicing&gt;Draw Request</fullName>
+                    <default>false</default>
+                    <label>Loan Servicing&gt;Draw Request</label>
+                </value>
+                <value>
+                    <fullName>Loan Servicing&gt;Payment Inquiry</fullName>
+                    <default>false</default>
+                    <label>Loan Servicing&gt;Payment Inquiry</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Suspected_Loss_Amount__c</fullName>
+        <label>Suspected Loss Amount</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Verification_Method__c</fullName>
+        <label>Verification Method</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Security Phrase</fullName>
+                    <default>false</default>
+                    <label>Security Phrase</label>
+                </value>
+                <value>
+                    <fullName>Callback to Number on File</fullName>
+                    <default>false</default>
+                    <label>Callback to Number on File</label>
+                </value>
+                <value>
+                    <fullName>Online Banking Authenticated</fullName>
+                    <default>false</default>
+                    <label>Online Banking Authenticated</label>
+                </value>
+                <value>
+                    <fullName>RM Confirmed</fullName>
+                    <default>false</default>
+                    <label>RM Confirmed</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
     <listViews>
         <fullName>AllOpenCases</fullName>
         <columns>CASES.CASE_NUMBER</columns>
@@ -462,7 +734,8 @@
         <label>Q1</label>
         <queue>Q1</queue>
         <sharedTo>
-            <allInternalUsers></allInternalUsers>
+            <allInternalUsers>
+            </allInternalUsers>
         </sharedTo>
     </listViews>
     <searchLayouts>

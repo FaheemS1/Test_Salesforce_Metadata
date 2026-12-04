@@ -268,6 +268,53 @@
         <fullName>Type</fullName>
         <type>Picklist</type>
     </fields>
+    <fields>
+        <fullName>Compliance_Approved__c</fullName>
+        <label>Compliance Approved</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+    </fields>
+    <fields>
+        <fullName>Compliance_Approved_By__c</fullName>
+        <label>Compliance Approved By</label>
+        <referenceTo>User</referenceTo>
+        <relationshipName>Campaigns_Compliance_Approved</relationshipName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Target_Product__c</fullName>
+        <label>Target Product</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetName>Product_Interest</valueSetName>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Target_Segment__c</fullName>
+        <label>Target Segment</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Business Banking</fullName>
+                    <default>false</default>
+                    <label>Business Banking</label>
+                </value>
+                <value>
+                    <fullName>Middle Market</fullName>
+                    <default>false</default>
+                    <label>Middle Market</label>
+                </value>
+                <value>
+                    <fullName>Corporate</fullName>
+                    <default>false</default>
+                    <label>Corporate</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
     <listViews>
         <fullName>AllActiveCampaigns</fullName>
         <columns>CAMPAIGN.NAME</columns>

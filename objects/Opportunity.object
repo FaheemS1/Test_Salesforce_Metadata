@@ -264,6 +264,41 @@
                 </value>
             </valueSetDefinition>
         </valueSet>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Pricing</fullName>
+                    <default>false</default>
+                    <label>Pricing</label>
+                </value>
+                <value>
+                    <fullName>Structure</fullName>
+                    <default>false</default>
+                    <label>Structure</label>
+                </value>
+                <value>
+                    <fullName>Competitor</fullName>
+                    <default>false</default>
+                    <label>Competitor</label>
+                </value>
+                <value>
+                    <fullName>Client Withdrew</fullName>
+                    <default>false</default>
+                    <label>Client Withdrew</label>
+                </value>
+                <value>
+                    <fullName>Declined by Credit</fullName>
+                    <default>false</default>
+                    <label>Declined by Credit</label>
+                </value>
+                <value>
+                    <fullName>Timing</fullName>
+                    <default>false</default>
+                    <label>Timing</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
     </fields>
     <fields>
         <fullName>Name</fullName>
@@ -321,6 +356,338 @@
         <trackFeedHistory>false</trackFeedHistory>
         <trackTrending>false</trackTrending>
         <type>Picklist</type>
+    </fields>
+    <fields>
+        <fullName>Adverse_Action_Notice_Sent__c</fullName>
+        <label>Adverse Action Notice Sent</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Collateral_Type__c</fullName>
+        <label>Collateral Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Real Estate</fullName>
+                    <default>false</default>
+                    <label>Real Estate</label>
+                </value>
+                <value>
+                    <fullName>Equipment</fullName>
+                    <default>false</default>
+                    <label>Equipment</label>
+                </value>
+                <value>
+                    <fullName>Accounts Receivable and Inventory</fullName>
+                    <default>false</default>
+                    <label>Accounts Receivable and Inventory</label>
+                </value>
+                <value>
+                    <fullName>Cash</fullName>
+                    <default>false</default>
+                    <label>Cash</label>
+                </value>
+                <value>
+                    <fullName>Unsecured</fullName>
+                    <default>false</default>
+                    <label>Unsecured</label>
+                </value>
+                <value>
+                    <fullName>Blanket Lien</fullName>
+                    <default>false</default>
+                    <label>Blanket Lien</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Credit_Decision__c</fullName>
+        <label>Credit Decision</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Pending</fullName>
+                    <default>false</default>
+                    <label>Pending</label>
+                </value>
+                <value>
+                    <fullName>Approved</fullName>
+                    <default>false</default>
+                    <label>Approved</label>
+                </value>
+                <value>
+                    <fullName>Approved with Conditions</fullName>
+                    <default>false</default>
+                    <label>Approved with Conditions</label>
+                </value>
+                <value>
+                    <fullName>Declined</fullName>
+                    <default>false</default>
+                    <label>Declined</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Credit_Decision_Date__c</fullName>
+        <description>set by the approval process</description>
+        <label>Credit Decision Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Decline_Reason__c</fullName>
+        <label>Decline Reason</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Insufficient Cash Flow</fullName>
+                    <default>false</default>
+                    <label>Insufficient Cash Flow</label>
+                </value>
+                <value>
+                    <fullName>Insufficient Collateral</fullName>
+                    <default>false</default>
+                    <label>Insufficient Collateral</label>
+                </value>
+                <value>
+                    <fullName>Credit History</fullName>
+                    <default>false</default>
+                    <label>Credit History</label>
+                </value>
+                <value>
+                    <fullName>Excessive Leverage</fullName>
+                    <default>false</default>
+                    <label>Excessive Leverage</label>
+                </value>
+                <value>
+                    <fullName>Incomplete Application</fullName>
+                    <default>false</default>
+                    <label>Incomplete Application</label>
+                </value>
+                <value>
+                    <fullName>Outside Policy</fullName>
+                    <default>false</default>
+                    <label>Outside Policy</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Expected_Annual_Fees__c</fullName>
+        <label>Expected Annual Fees</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Expected_Average_Balance__c</fullName>
+        <label>Expected Average Balance</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Loan_Purpose__c</fullName>
+        <label>Loan Purpose</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Working Capital</fullName>
+                    <default>false</default>
+                    <label>Working Capital</label>
+                </value>
+                <value>
+                    <fullName>Acquisition</fullName>
+                    <default>false</default>
+                    <label>Acquisition</label>
+                </value>
+                <value>
+                    <fullName>Real Estate Purchase</fullName>
+                    <default>false</default>
+                    <label>Real Estate Purchase</label>
+                </value>
+                <value>
+                    <fullName>Refinance</fullName>
+                    <default>false</default>
+                    <label>Refinance</label>
+                </value>
+                <value>
+                    <fullName>Equipment</fullName>
+                    <default>false</default>
+                    <label>Equipment</label>
+                </value>
+                <value>
+                    <fullName>Expansion</fullName>
+                    <default>false</default>
+                    <label>Expansion</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Loan_Type__c</fullName>
+        <label>Loan Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Term Loan</fullName>
+                    <default>false</default>
+                    <label>Term Loan</label>
+                </value>
+                <value>
+                    <fullName>Revolving Line of Credit</fullName>
+                    <default>false</default>
+                    <label>Revolving Line of Credit</label>
+                </value>
+                <value>
+                    <fullName>Commercial Real Estate</fullName>
+                    <default>false</default>
+                    <label>Commercial Real Estate</label>
+                </value>
+                <value>
+                    <fullName>Equipment Finance</fullName>
+                    <default>false</default>
+                    <label>Equipment Finance</label>
+                </value>
+                <value>
+                    <fullName>SBA 7(a)</fullName>
+                    <default>false</default>
+                    <label>SBA 7(a)</label>
+                </value>
+                <value>
+                    <fullName>Letter of Credit</fullName>
+                    <default>false</default>
+                    <label>Letter of Credit</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Pricing_Exception__c</fullName>
+        <defaultValue>false</defaultValue>
+        <label>Pricing Exception</label>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>Product_Interest__c</fullName>
+        <description>Lead conversion target (B7.1)</description>
+        <label>Product Interest</label>
+        <type>MultiselectPicklist</type>
+        <valueSet>
+            <valueSetName>Product_Interest</valueSetName>
+        </valueSet>
+        <visibleLines>4</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Rate_Type__c</fullName>
+        <label>Rate Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Fixed</fullName>
+                    <default>false</default>
+                    <label>Fixed</label>
+                </value>
+                <value>
+                    <fullName>Floating (SOFR)</fullName>
+                    <default>false</default>
+                    <label>Floating (SOFR)</label>
+                </value>
+                <value>
+                    <fullName>Floating (Prime)</fullName>
+                    <default>false</default>
+                    <label>Floating (Prime)</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Requested_Term_Months__c</fullName>
+        <label>Requested Term (Months)</label>
+        <precision>3</precision>
+        <scale>0</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Risk_Grade__c</fullName>
+        <label>Risk Grade</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>1</fullName>
+                    <default>false</default>
+                    <label>1</label>
+                </value>
+                <value>
+                    <fullName>2</fullName>
+                    <default>false</default>
+                    <label>2</label>
+                </value>
+                <value>
+                    <fullName>3</fullName>
+                    <default>false</default>
+                    <label>3</label>
+                </value>
+                <value>
+                    <fullName>4</fullName>
+                    <default>false</default>
+                    <label>4</label>
+                </value>
+                <value>
+                    <fullName>5</fullName>
+                    <default>false</default>
+                    <label>5</label>
+                </value>
+                <value>
+                    <fullName>6</fullName>
+                    <default>false</default>
+                    <label>6</label>
+                </value>
+                <value>
+                    <fullName>7</fullName>
+                    <default>false</default>
+                    <label>7</label>
+                </value>
+                <value>
+                    <fullName>8</fullName>
+                    <default>false</default>
+                    <label>8</label>
+                </value>
+                <value>
+                    <fullName>9</fullName>
+                    <default>false</default>
+                    <label>9</label>
+                </value>
+                <value>
+                    <fullName>10</fullName>
+                    <default>false</default>
+                    <label>10</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Spread_bps__c</fullName>
+        <label>Spread (bps)</label>
+        <precision>4</precision>
+        <scale>0</scale>
+        <type>Number</type>
     </fields>
     <listViews>
         <fullName>AllOpportunities</fullName>

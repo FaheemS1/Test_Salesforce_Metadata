@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>New</fullName>
+        <default>true</default>
+        <label>New</label>
+    </standardValue>
+    <standardValue>
+        <fullName>In Progress</fullName>
+        <default>false</default>
+        <label>In Progress</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting on Client</fullName>
+        <default>false</default>
+        <label>Waiting on Client</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting on Internal Team</fullName>
+        <default>false</default>
+        <label>Waiting on Internal Team</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Acknowledged</fullName>
+        <default>false</default>
+        <label>Acknowledged</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Investigating</fullName>
+        <default>false</default>
+        <label>Investigating</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Pending Compliance Review</fullName>
+        <default>false</default>
+        <label>Pending Compliance Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Containment</fullName>
+        <default>false</default>
+        <label>Containment</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Recovery</fullName>
+        <default>false</default>
+        <label>Recovery</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Resolved</fullName>
+        <default>false</default>
+        <label>Resolved</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed</fullName>
+        <default>false</default>
+        <label>Closed</label>
+    </standardValue>
+</StandardValueSet>

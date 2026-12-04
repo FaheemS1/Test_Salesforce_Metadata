@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Commercial Term Loan</fullName>
+        <default>false</default>
+        <label>Commercial Term Loan</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Line of Credit</fullName>
+        <default>false</default>
+        <label>Line of Credit</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Commercial Real Estate</fullName>
+        <default>false</default>
+        <label>Commercial Real Estate</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Equipment Finance</fullName>
+        <default>false</default>
+        <label>Equipment Finance</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Treasury Management</fullName>
+        <default>false</default>
+        <label>Treasury Management</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Deposits</fullName>
+        <default>false</default>
+        <label>Deposits</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Commercial Card</fullName>
+        <default>false</default>
+        <label>Commercial Card</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Merchant Services</fullName>
+        <default>false</default>
+        <label>Merchant Services</label>
+        <isActive>true</isActive>
+    </customValue>
+    <masterLabel>Product Interest</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

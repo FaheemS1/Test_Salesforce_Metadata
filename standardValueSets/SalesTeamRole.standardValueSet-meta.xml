@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Relationship Manager</fullName>
+        <default>false</default>
+        <label>Relationship Manager</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Treasury Officer</fullName>
+        <default>false</default>
+        <label>Treasury Officer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Credit Analyst</fullName>
+        <default>false</default>
+        <label>Credit Analyst</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Onboarding Specialist</fullName>
+        <default>false</default>
+        <label>Onboarding Specialist</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Service Lead</fullName>
+        <default>false</default>
+        <label>Service Lead</label>
+    </standardValue>
+</StandardValueSet>

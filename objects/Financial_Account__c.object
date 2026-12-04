@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Financial_Account__c</fullName>
+    <label>Financial Account</label>
+    <pluralLabel>Financial Accounts</pluralLabel>
+    <nameField>
+        <label>Financial Account Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <trackHistory>true</trackHistory>
+    <enableReports>true</enableReports>
+    <allowActivities>true</allowActivities>
+    <searchable>true</searchable>
+    <fields>
+        <fullName>Account__c</fullName>
+        <label>Account</label>
+        <referenceTo>Account</referenceTo>
+        <relationshipName>Financial_Accounts</relationshipName>
+        <relationshipLabel>Financial Accounts</relationshipLabel>
+        <reparentableMasterDetail>false</reparentableMasterDetail>
+        <type>MasterDetail</type>
+    </fields>
+    <fields>
+        <fullName>Account_Last_4__c</fullName>
+        <label>Account Number (Last 4)</label>
+        <length>4</length>
+        <type>Text</type>
+        <description>never store the full number</description>
+    </fields>
+    <fields>
+        <fullName>Commitment_Amount__c</fullName>
+        <label>Commitment Amount</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Core_Account_ID__c</fullName>
+        <label>Core Account ID</label>
+        <length>30</length>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <caseSensitive>false</caseSensitive>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Current_Balance__c</fullName>
+        <label>Current Balance</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Interest_Rate__c</fullName>
+        <label>Interest Rate</label>
+        <precision>5</precision>
+        <scale>3</scale>
+        <type>Percent</type>
+    </fields>
+    <fields>
+        <fullName>Maturity_Date__c</fullName>
+        <label>Maturity Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Monthly_Fee__c</fullName>
+        <label>Monthly Fee</label>
+        <precision>16</precision>
+        <scale>2</scale>
+        <type>Currency</type>
+    </fields>
+    <fields>
+        <fullName>Open_Date__c</fullName>
+        <label>Open Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Primary_Signer__c</fullName>
+        <label>Primary Signer</label>
+        <referenceTo>Contact</referenceTo>
+        <relationshipName>Financial_Accounts_Signed</relationshipName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Product__c</fullName>
+        <label>Product</label>
+        <referenceTo>Product2</referenceTo>
+        <relationshipName>Financial_Accounts</relationshipName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Source_Opportunity__c</fullName>
+        <label>Source Opportunity</label>
+        <referenceTo>Opportunity</referenceTo>
+        <relationshipName>Financial_Accounts</relationshipName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Pending</fullName>
+                    <default>false</default>
+                    <label>Pending</label>
+                </value>
+                <value>
+                    <fullName>Open</fullName>
+                    <default>false</default>
+                    <label>Open</label>
+                </value>
+                <value>
+                    <fullName>Dormant</fullName>
+                    <default>false</default>
+                    <label>Dormant</label>
+                </value>
+                <value>
+                    <fullName>Frozen</fullName>
+                    <default>false</default>
+                    <label>Frozen</label>
+                </value>
+                <value>
+                    <fullName>Closed</fullName>
+                    <default>false</default>
+                    <label>Closed</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+</CustomObject>

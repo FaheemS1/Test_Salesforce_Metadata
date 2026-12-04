@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Lending</fullName>
+        <default>false</default>
+        <label>Lending</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Deposits</fullName>
+        <default>false</default>
+        <label>Deposits</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Treasury</fullName>
+        <default>false</default>
+        <label>Treasury</label>
+    </standardValue>
+</StandardValueSet>

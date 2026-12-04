@@ -461,6 +461,131 @@
         <fullName>TitleType</fullName>
         <trackFeedHistory>false</trackFeedHistory>
     </fields>
+    <fields>
+        <fullName>Banking_Role__c</fullName>
+        <label>Banking Role</label>
+        <type>MultiselectPicklist</type>
+        <visibleLines>4</visibleLines>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Authorized Signer</fullName>
+                    <default>false</default>
+                    <label>Authorized Signer</label>
+                </value>
+                <value>
+                    <fullName>Online Banking Admin</fullName>
+                    <default>false</default>
+                    <label>Online Banking Admin</label>
+                </value>
+                <value>
+                    <fullName>Treasury User</fullName>
+                    <default>false</default>
+                    <label>Treasury User</label>
+                </value>
+                <value>
+                    <fullName>Accounts Payable</fullName>
+                    <default>false</default>
+                    <label>Accounts Payable</label>
+                </value>
+                <value>
+                    <fullName>Executive</fullName>
+                    <default>false</default>
+                    <label>Executive</label>
+                </value>
+                <value>
+                    <fullName>Guarantor</fullName>
+                    <default>false</default>
+                    <label>Guarantor</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Preferred_Channel__c</fullName>
+        <label>Preferred Channel</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Phone</fullName>
+                    <default>false</default>
+                    <label>Phone</label>
+                </value>
+                <value>
+                    <fullName>Email</fullName>
+                    <default>false</default>
+                    <label>Email</label>
+                </value>
+                <value>
+                    <fullName>SMS</fullName>
+                    <default>false</default>
+                    <label>SMS</label>
+                </value>
+                <value>
+                    <fullName>RM</fullName>
+                    <default>false</default>
+                    <label>RM</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>SMS_Opt_In__c</fullName>
+        <label>SMS Opt-In</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <trackHistory>false</trackHistory>
+        <description>required before any outbound SMS</description>
+    </fields>
+    <fields>
+        <fullName>SMS_Opt_In_Date__c</fullName>
+        <label>SMS Opt-In Date</label>
+        <type>DateTime</type>
+        <trackHistory>false</trackHistory>
+        <description>set by flow</description>
+    </fields>
+    <fields>
+        <fullName>SMS_Opt_In_Source__c</fullName>
+        <label>SMS Opt-In Source</label>
+        <type>Picklist</type>
+        <trackHistory>false</trackHistory>
+        <description>trackHistory: false</description>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Web Form</fullName>
+                    <default>false</default>
+                    <label>Web Form</label>
+                </value>
+                <value>
+                    <fullName>Keyword</fullName>
+                    <default>false</default>
+                    <label>Keyword</label>
+                </value>
+                <value>
+                    <fullName>Verbal (recorded line)</fullName>
+                    <default>false</default>
+                    <label>Verbal (recorded line)</label>
+                </value>
+                <value>
+                    <fullName>Paper Form</fullName>
+                    <default>false</default>
+                    <label>Paper Form</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Security_Phrase_Set__c</fullName>
+        <label>Security Phrase Set</label>
+        <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
+        <description>the phrase itself stays in the core system</description>
+    </fields>
     <listViews>
         <fullName>AllContacts</fullName>
         <columns>FULL_NAME</columns>

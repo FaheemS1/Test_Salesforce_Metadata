@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Covenant__c</fullName>
+    <label>Covenant</label>
+    <pluralLabel>Covenants</pluralLabel>
+    <nameField>
+        <label>Covenant Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>COV-{00000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <trackHistory>true</trackHistory>
+    <enableReports>true</enableReports>
+    <allowActivities>true</allowActivities>
+    <searchable>true</searchable>
+    <fields>
+        <fullName>Compliance_Status__c</fullName>
+        <label>Compliance Status</label>
+        <defaultValue>"Not Yet Tested"</defaultValue>
+        <trackHistory>true</trackHistory>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Not Yet Tested</fullName>
+                    <default>true</default>
+                    <label>Not Yet Tested</label>
+                </value>
+                <value>
+                    <fullName>In Compliance</fullName>
+                    <default>false</default>
+                    <label>In Compliance</label>
+                </value>
+                <value>
+                    <fullName>Watch</fullName>
+                    <default>false</default>
+                    <label>Watch</label>
+                </value>
+                <value>
+                    <fullName>Breach</fullName>
+                    <default>false</default>
+                    <label>Breach</label>
+                </value>
+                <value>
+                    <fullName>Waived</fullName>
+                    <default>false</default>
+                    <label>Waived</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Covenant_Type__c</fullName>
+        <label>Covenant Type</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Debt Service Coverage Ratio</fullName>
+                    <default>false</default>
+                    <label>Debt Service Coverage Ratio</label>
+                </value>
+                <value>
+                    <fullName>Leverage Ratio</fullName>
+                    <default>false</default>
+                    <label>Leverage Ratio</label>
+                </value>
+                <value>
+                    <fullName>Minimum Liquidity</fullName>
+                    <default>false</default>
+                    <label>Minimum Liquidity</label>
+                </value>
+                <value>
+                    <fullName>Financial Statement Delivery</fullName>
+                    <default>false</default>
+                    <label>Financial Statement Delivery</label>
+                </value>
+                <value>
+                    <fullName>Borrowing Base Certificate</fullName>
+                    <default>false</default>
+                    <label>Borrowing Base Certificate</label>
+                </value>
+                <value>
+                    <fullName>Insurance Certificate</fullName>
+                    <default>false</default>
+                    <label>Insurance Certificate</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Financial_Account__c</fullName>
+        <label>Financial Account</label>
+        <referenceTo>Financial_Account__c</referenceTo>
+        <relationshipName>Covenants</relationshipName>
+        <relationshipLabel>Covenants</relationshipLabel>
+        <type>MasterDetail</type>
+    </fields>
+    <fields>
+        <fullName>Last_Test_Date__c</fullName>
+        <label>Last Test Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Last_Tested_Value__c</fullName>
+        <label>Last Tested Value</label>
+        <length>50</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Next_Test_Date__c</fullName>
+        <label>Next Test Date</label>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Test_Frequency__c</fullName>
+        <label>Test Frequency</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Monthly</fullName>
+                    <default>false</default>
+                    <label>Monthly</label>
+                </value>
+                <value>
+                    <fullName>Quarterly</fullName>
+                    <default>false</default>
+                    <label>Quarterly</label>
+                </value>
+                <value>
+                    <fullName>Semi-Annual</fullName>
+                    <default>false</default>
+                    <label>Semi-Annual</label>
+                </value>
+                <value>
+                    <fullName>Annual</fullName>
+                    <default>false</default>
+                    <label>Annual</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Threshold__c</fullName>
+        <label>Threshold</label>
+        <length>50</length>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Waiver_Expiration__c</fullName>
+        <label>Waiver Expiration</label>
+        <type>Date</type>
+    </fields>
+</CustomObject>

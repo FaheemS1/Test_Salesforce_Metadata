@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Call</fullName>
+        <default>false</default>
+        <label>Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting</fullName>
+        <default>false</default>
+        <label>Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Site Visit</fullName>
+        <default>false</default>
+        <label>Site Visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Document Request</fullName>
+        <default>false</default>
+        <label>Document Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>KYC Follow-Up</fullName>
+        <default>false</default>
+        <label>KYC Follow-Up</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Covenant Review</fullName>
+        <default>false</default>
+        <label>Covenant Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Callback</fullName>
+        <default>false</default>
+        <label>Callback</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Annual Review</fullName>
+        <default>false</default>
+        <label>Annual Review</label>
+    </standardValue>
+</StandardValueSet>

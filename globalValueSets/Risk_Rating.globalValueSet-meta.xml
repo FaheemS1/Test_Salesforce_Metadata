@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Low</fullName>
+        <default>false</default>
+        <label>Low</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Medium</fullName>
+        <default>false</default>
+        <label>Medium</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>High</fullName>
+        <default>false</default>
+        <label>High</label>
+        <isActive>true</isActive>
+    </customValue>
+    <customValue>
+        <fullName>Prohibited</fullName>
+        <default>false</default>
+        <label>Prohibited</label>
+        <isActive>true</isActive>
+    </customValue>
+    <masterLabel>Risk Rating</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>
