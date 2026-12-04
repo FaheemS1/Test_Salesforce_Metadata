@@ -374,6 +374,7 @@
         <label>Client Tier</label>
         <type>Picklist</type>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -396,20 +397,16 @@
     </fields>
     <fields>
         <fullName>Core_Customer_ID__c</fullName>
-        <externalId>true</externalId>
         <label>Core Customer ID</label>
-        <length>20</length>
         <type>Text</type>
+        <length>20</length>
+        <externalId>true</externalId>
         <unique>true</unique>
     </fields>
     <fields>
         <fullName>Customer_Risk_Rating__c</fullName>
         <label>Customer Risk Rating</label>
-        <trackHistory>true</trackHistory>
         <type>Picklist</type>
-        <valueSet>
-            <valueSetName>Risk_Rating</valueSetName>
-        </valueSet>
     </fields>
     <fields>
         <fullName>Date_Established__c</fullName>
@@ -418,19 +415,17 @@
     </fields>
     <fields>
         <fullName>Do_Not_Solicit__c</fullName>
-        <defaultValue>false</defaultValue>
         <label>Do Not Solicit</label>
-        <trackHistory>true</trackHistory>
         <type>Checkbox</type>
+        <defaultValue>false</defaultValue>
     </fields>
     <fields>
         <fullName>KYC_Status__c</fullName>
-        <defaultValue>"Not Started"</defaultValue>
-        <description>set by flow only</description>
         <label>KYC Status</label>
-        <trackHistory>true</trackHistory>
         <type>Picklist</type>
+        <description>set by flow only</description>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -465,22 +460,19 @@
         <fullName>Legal_Entity_Type__c</fullName>
         <label>Legal Entity Type</label>
         <type>Picklist</type>
-        <valueSet>
-            <valueSetName>Legal_Entity_Type</valueSetName>
-        </valueSet>
     </fields>
     <fields>
         <fullName>Next_KYC_Review_Date__c</fullName>
-        <description>set by flow (High 12 months, Medium 24, Low 36)</description>
         <label>Next KYC Review Date</label>
         <type>Date</type>
+        <description>set by flow (High 12 months, Medium 24, Low 36)</description>
     </fields>
     <fields>
         <fullName>OFAC_Screening_Status__c</fullName>
         <label>OFAC Screening Status</label>
-        <trackHistory>true</trackHistory>
         <type>Picklist</type>
         <valueSet>
+            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>
@@ -508,30 +500,26 @@
     </fields>
     <fields>
         <fullName>Open_Complaints__c</fullName>
-        <defaultValue>0</defaultValue>
-        <description>maintained by flow</description>
         <label>Open Complaints</label>
+        <type>Number</type>
         <precision>4</precision>
         <scale>0</scale>
-        <type>Number</type>
+        <defaultValue>0</defaultValue>
+        <description>maintained by flow</description>
     </fields>
     <fields>
         <fullName>State_of_Formation__c</fullName>
         <label>State of Formation</label>
         <type>Picklist</type>
-        <valueSet>
-            <valueSetName>US_States</valueSetName>
-        </valueSet>
     </fields>
     <fields>
         <fullName>Tax_ID__c</fullName>
-        <description>DM1, DM8</description>
         <label>Tax ID (EIN)</label>
+        <type>EncryptedText</type>
         <length>9</length>
         <maskChar>asterisk</maskChar>
         <maskType>lastFour</maskType>
-        <trackHistory>true</trackHistory>
-        <type>EncryptedText</type>
+        <description>DM1, DM8</description>
     </fields>
     <listViews>
         <fullName>AllAccounts</fullName>
